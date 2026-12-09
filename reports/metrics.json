@@ -1,0 +1,634 @@
+{
+  "data": {
+    "raw_item_rows": 180519,
+    "orders_total": 65752,
+    "orders_cancelled_excluded": 2855,
+    "first_order": "2015-01-01 00:00:00",
+    "last_order": "2018-01-31 23:38:00",
+    "split": {
+      "valid_start": "2017-01-01",
+      "test_start": "2017-05-01",
+      "test_end": "2017-10-01"
+    },
+    "sizes": {
+      "train": 39950,
+      "valid": 6599,
+      "test": 8305,
+      "after": 8043
+    },
+    "late_rate": {
+      "train": 0.5739,
+      "valid": 0.5637,
+      "test": 0.5736
+    },
+    "post_order_columns_dropped": [
+      "Days for shipping (real)",
+      "Benefit per order",
+      "Delivery Status",
+      "Order Item Profit Ratio",
+      "Order Profit Per Order",
+      "Order Status",
+      "shipping date (DateOrders)"
+    ],
+    "features": [
+      "shipping_mode",
+      "market",
+      "order_region",
+      "order_country",
+      "customer_segment",
+      "payment_type",
+      "main_department",
+      "scheduled_days",
+      "n_lines",
+      "total_qty",
+      "order_value",
+      "mean_discount_rate",
+      "max_unit_price",
+      "n_departments",
+      "store_lat",
+      "store_lon",
+      "order_hour",
+      "order_dow",
+      "order_month",
+      "is_weekend",
+      "customer_prior_orders",
+      "customer_prior_known",
+      "customer_late_rate",
+      "lane_prior_known",
+      "lane_late_rate"
+    ]
+  },
+  "costs_assumed": {
+    "check_cost": 7.5,
+    "missed_late_cost": 60.0,
+    "mitigation_rate": 0.5
+  },
+  "diagnosis": {
+    "First Class": {
+      "orders": 9602,
+      "late_rate": 1.0,
+      "promised_days": [
+        1
+      ],
+      "actual_days_share": {
+        "2": 1.0
+      }
+    },
+    "Same Day": {
+      "orders": 3407,
+      "late_rate": 0.4837,
+      "promised_days": [
+        0
+      ],
+      "actual_days_share": {
+        "0": 0.5163,
+        "1": 0.4837
+      },
+      "late_rate_before_noon": 0.0,
+      "late_rate_from_noon": 1.0
+    },
+    "Second Class": {
+      "orders": 12256,
+      "late_rate": 0.7999,
+      "promised_days": [
+        2
+      ],
+      "actual_days_share": {
+        "2": 0.2001,
+        "3": 0.1976,
+        "4": 0.2018,
+        "5": 0.2001,
+        "6": 0.2004
+      }
+    },
+    "Standard Class": {
+      "orders": 37632,
+      "late_rate": 0.3985,
+      "promised_days": [
+        4
+      ],
+      "actual_days_share": {
+        "2": 0.2022,
+        "3": 0.1998,
+        "4": 0.1996,
+        "5": 0.1982,
+        "6": 0.2003
+      }
+    },
+    "share_of_late_orders_by_mode": {
+      "Standard Class": 0.416,
+      "Second Class": 0.2719,
+      "First Class": 0.2664,
+      "Same Day": 0.0457
+    }
+  },
+  "leakage_experiments": [
+    {
+      "setup": "Leaky columns, random split",
+      "n": 10971,
+      "late_rate": 0.5727,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "brier": 0.0,
+      "log_loss": 0.0,
+      "accuracy_at_0.5": 1.0
+    },
+    {
+      "setup": "Order-time columns, random split",
+      "n": 10971,
+      "late_rate": 0.5727,
+      "roc_auc": 0.7633,
+      "pr_auc": 0.8476,
+      "brier": 0.1797,
+      "log_loss": 0.516,
+      "accuracy_at_0.5": 0.7111
+    }
+  ],
+  "models": {
+    "rule_lane_late_rate": {
+      "valid": {
+        "n": 6599,
+        "late_rate": 0.5637,
+        "roc_auc": 0.7398,
+        "pr_auc": 0.8278,
+        "brier": 0.1903,
+        "log_loss": 0.5489,
+        "accuracy_at_0.5": 0.6937
+      },
+      "test": {
+        "n": 8305,
+        "late_rate": 0.5736,
+        "roc_auc": 0.7435,
+        "pr_auc": 0.8353,
+        "brier": 0.1887,
+        "log_loss": 0.5433,
+        "accuracy_at_0.5": 0.6951
+      }
+    },
+    "logistic_regression": {
+      "valid": {
+        "n": 6599,
+        "late_rate": 0.5637,
+        "roc_auc": 0.7461,
+        "pr_auc": 0.8325,
+        "brier": 0.1896,
+        "log_loss": 0.542,
+        "accuracy_at_0.5": 0.706
+      },
+      "test": {
+        "n": 8305,
+        "late_rate": 0.5736,
+        "roc_auc": 0.7504,
+        "pr_auc": 0.8399,
+        "brier": 0.1882,
+        "log_loss": 0.5382,
+        "accuracy_at_0.5": 0.7061
+      }
+    },
+    "lightgbm_uncalibrated": {
+      "valid": {
+        "n": 6599,
+        "late_rate": 0.5637,
+        "roc_auc": 0.771,
+        "pr_auc": 0.8492,
+        "brier": 0.1781,
+        "log_loss": 0.5133,
+        "accuracy_at_0.5": 0.7183
+      },
+      "test": {
+        "n": 8305,
+        "late_rate": 0.5736,
+        "roc_auc": 0.7778,
+        "pr_auc": 0.8583,
+        "brier": 0.1758,
+        "log_loss": 0.507,
+        "accuracy_at_0.5": 0.7213
+      }
+    },
+    "lightgbm_calibrated": {
+      "test": {
+        "n": 8305,
+        "late_rate": 0.5736,
+        "roc_auc": 0.7787,
+        "pr_auc": 0.8387,
+        "brier": 0.1745,
+        "log_loss": 0.501,
+        "accuracy_at_0.5": 0.7238
+      },
+      "after_window": {
+        "n": 8043,
+        "late_rate": 0.5764,
+        "roc_auc": 0.7828,
+        "pr_auc": 0.8411,
+        "brier": 0.1737,
+        "log_loss": 0.4976,
+        "accuracy_at_0.5": 0.7247
+      }
+    }
+  },
+  "gain_explained_by_same_day": {
+    "same_day_test_orders": 460,
+    "same_day_roc_auc_logreg": 0.8892,
+    "same_day_roc_auc_lightgbm": 1.0,
+    "logreg_roc_auc_with_lightgbm_same_day_scores": 0.7756
+  },
+  "lightgbm": {
+    "best_iteration": 158
+  },
+  "calibration": {
+    "method": "isotonic",
+    "cv_brier_on_valid": {
+      "sigmoid": 0.17813534017621194,
+      "isotonic": 0.176717949620593
+    }
+  },
+  "threshold": {
+    "chosen_on": "validation",
+    "threshold": 0.005,
+    "breakeven_probability": 0.25,
+    "valid_cost_per_1000": 24204.8,
+    "test": {
+      "recall": 1.0,
+      "precision": 0.5886,
+      "flag_rate": 0.9746,
+      "cost_per_1000_model": 24518.36,
+      "cost_per_1000_flag_none": 34417.82,
+      "cost_per_1000_flag_all": 24708.91,
+      "cost_per_1000_rule": 24708.91
+    },
+    "rule_threshold": 0.0
+  },
+  "capacity": [
+    {
+      "checked_share": 0.05,
+      "orders_checked": 415,
+      "precision": 1.0,
+      "recall": 0.0871,
+      "random_pick_precision": 0.5736
+    },
+    {
+      "checked_share": 0.1,
+      "orders_checked": 830,
+      "precision": 1.0,
+      "recall": 0.1742,
+      "random_pick_precision": 0.5736
+    },
+    {
+      "checked_share": 0.2,
+      "orders_checked": 1661,
+      "precision": 0.9747,
+      "recall": 0.3398,
+      "random_pick_precision": 0.5736
+    },
+    {
+      "checked_share": 0.3,
+      "orders_checked": 2492,
+      "precision": 0.9201,
+      "recall": 0.4813,
+      "random_pick_precision": 0.5736
+    },
+    {
+      "checked_share": 0.5,
+      "orders_checked": 4152,
+      "precision": 0.7789,
+      "recall": 0.6788,
+      "random_pick_precision": 0.5736
+    }
+  ],
+  "cost_sensitivity": [
+    {
+      "check_cost": 3.75,
+      "missed_late_cost": 30.0,
+      "threshold": 0.005,
+      "flag_rate": 0.9746,
+      "recall": 1.0,
+      "cost_model": 12259.18,
+      "cost_flag_none": 17208.91,
+      "cost_flag_all": 12354.46
+    },
+    {
+      "check_cost": 7.5,
+      "missed_late_cost": 30.0,
+      "threshold": 0.43,
+      "flag_rate": 0.3757,
+      "recall": 0.5867,
+      "cost_model": 14978.33,
+      "cost_flag_none": 17208.91,
+      "cost_flag_all": 16104.46
+    },
+    {
+      "check_cost": 15.0,
+      "missed_late_cost": 30.0,
+      "threshold": 0.805,
+      "flag_rate": 0.1833,
+      "recall": 0.3186,
+      "cost_model": 17216.13,
+      "cost_flag_none": 17208.91,
+      "cost_flag_all": 23604.46
+    },
+    {
+      "check_cost": 3.75,
+      "missed_late_cost": 60.0,
+      "threshold": 0.005,
+      "flag_rate": 0.9746,
+      "recall": 1.0,
+      "cost_model": 20863.64,
+      "cost_flag_none": 34417.82,
+      "cost_flag_all": 20958.91
+    },
+    {
+      "check_cost": 7.5,
+      "missed_late_cost": 60.0,
+      "threshold": 0.005,
+      "flag_rate": 0.9746,
+      "recall": 1.0,
+      "cost_model": 24518.36,
+      "cost_flag_none": 34417.82,
+      "cost_flag_all": 24708.91
+    },
+    {
+      "check_cost": 15.0,
+      "missed_late_cost": 60.0,
+      "threshold": 0.43,
+      "flag_rate": 0.3757,
+      "recall": 0.5867,
+      "cost_model": 29956.65,
+      "cost_flag_none": 34417.82,
+      "cost_flag_all": 32208.91
+    },
+    {
+      "check_cost": 3.75,
+      "missed_late_cost": 120.0,
+      "threshold": 0.005,
+      "flag_rate": 0.9746,
+      "recall": 1.0,
+      "cost_model": 38072.55,
+      "cost_flag_none": 68835.64,
+      "cost_flag_all": 38167.82
+    },
+    {
+      "check_cost": 7.5,
+      "missed_late_cost": 120.0,
+      "threshold": 0.005,
+      "flag_rate": 0.9746,
+      "recall": 1.0,
+      "cost_model": 41727.27,
+      "cost_flag_none": 68835.64,
+      "cost_flag_all": 41917.82
+    },
+    {
+      "check_cost": 15.0,
+      "missed_late_cost": 120.0,
+      "threshold": 0.005,
+      "flag_rate": 0.9746,
+      "recall": 1.0,
+      "cost_model": 49036.72,
+      "cost_flag_none": 68835.64,
+      "cost_flag_all": 49417.82
+    }
+  ],
+  "weak_segments": [
+    {
+      "segment": "shipping_mode",
+      "level": "Second Class",
+      "n": 1609,
+      "roc_auc": 0.4882
+    },
+    {
+      "segment": "shipping_mode",
+      "level": "Standard Class",
+      "n": 4974,
+      "roc_auc": 0.5132
+    }
+  ],
+  "drift": {
+    "test_period_vs_train": {
+      "status": "alert",
+      "alerting_features": [
+        "market",
+        "order_region",
+        "order_country",
+        "customer_late_rate",
+        "lane_late_rate"
+      ],
+      "shipping_features": [
+        {
+          "feature": "predicted_risk",
+          "kind": "score",
+          "psi": 0.0422,
+          "status": "ok"
+        },
+        {
+          "feature": "shipping_mode",
+          "kind": "categorical",
+          "psi": 0.0001,
+          "status": "ok"
+        },
+        {
+          "feature": "scheduled_days",
+          "kind": "numeric",
+          "psi": 0.0001,
+          "status": "ok"
+        }
+      ],
+      "top": [
+        {
+          "feature": "market",
+          "kind": "categorical",
+          "psi": 4.8603,
+          "status": "alert"
+        },
+        {
+          "feature": "order_month",
+          "kind": "numeric",
+          "psi": 4.5414,
+          "status": "info"
+        },
+        {
+          "feature": "order_region",
+          "kind": "categorical",
+          "psi": 4.2208,
+          "status": "alert"
+        },
+        {
+          "feature": "order_country",
+          "kind": "categorical",
+          "psi": 4.024,
+          "status": "alert"
+        },
+        {
+          "feature": "lane_prior_known",
+          "kind": "numeric",
+          "psi": 3.0661,
+          "status": "info"
+        },
+        {
+          "feature": "customer_prior_orders",
+          "kind": "numeric",
+          "psi": 1.835,
+          "status": "info"
+        }
+      ]
+    },
+    "simulated_first_class_shift": {
+      "status": "alert",
+      "alerting_features": [
+        "market",
+        "order_region",
+        "order_country",
+        "predicted_risk",
+        "shipping_mode",
+        "scheduled_days",
+        "customer_late_rate",
+        "lane_late_rate"
+      ],
+      "shipping_features": [
+        {
+          "feature": "predicted_risk",
+          "kind": "score",
+          "psi": 0.8901,
+          "status": "alert"
+        },
+        {
+          "feature": "shipping_mode",
+          "kind": "categorical",
+          "psi": 0.8355,
+          "status": "alert"
+        },
+        {
+          "feature": "scheduled_days",
+          "kind": "numeric",
+          "psi": 0.8355,
+          "status": "alert"
+        }
+      ],
+      "top": [
+        {
+          "feature": "market",
+          "kind": "categorical",
+          "psi": 4.8603,
+          "status": "alert"
+        },
+        {
+          "feature": "order_month",
+          "kind": "numeric",
+          "psi": 4.5414,
+          "status": "info"
+        },
+        {
+          "feature": "order_region",
+          "kind": "categorical",
+          "psi": 4.2208,
+          "status": "alert"
+        },
+        {
+          "feature": "order_country",
+          "kind": "categorical",
+          "psi": 4.024,
+          "status": "alert"
+        },
+        {
+          "feature": "lane_prior_known",
+          "kind": "numeric",
+          "psi": 3.0661,
+          "status": "info"
+        },
+        {
+          "feature": "customer_prior_orders",
+          "kind": "numeric",
+          "psi": 1.835,
+          "status": "info"
+        }
+      ]
+    },
+    "after_window_vs_train": {
+      "status": "alert",
+      "alerting_features": [
+        "main_department",
+        "total_qty",
+        "n_lines",
+        "n_departments",
+        "market",
+        "order_region",
+        "customer_late_rate",
+        "order_country",
+        "order_value",
+        "lane_late_rate",
+        "store_lon",
+        "mean_discount_rate",
+        "max_unit_price"
+      ],
+      "shipping_features": [
+        {
+          "feature": "predicted_risk",
+          "kind": "score",
+          "psi": 0.0588,
+          "status": "ok"
+        },
+        {
+          "feature": "shipping_mode",
+          "kind": "categorical",
+          "psi": 0.0001,
+          "status": "ok"
+        },
+        {
+          "feature": "scheduled_days",
+          "kind": "numeric",
+          "psi": 0.0,
+          "status": "ok"
+        }
+      ],
+      "top": [
+        {
+          "feature": "main_department",
+          "kind": "categorical",
+          "psi": 7.0205,
+          "status": "alert"
+        },
+        {
+          "feature": "order_month",
+          "kind": "numeric",
+          "psi": 5.2681,
+          "status": "info"
+        },
+        {
+          "feature": "total_qty",
+          "kind": "numeric",
+          "psi": 5.2111,
+          "status": "alert"
+        },
+        {
+          "feature": "n_lines",
+          "kind": "numeric",
+          "psi": 4.957,
+          "status": "alert"
+        },
+        {
+          "feature": "customer_prior_orders",
+          "kind": "numeric",
+          "psi": 4.4663,
+          "status": "info"
+        },
+        {
+          "feature": "n_departments",
+          "kind": "numeric",
+          "psi": 4.2262,
+          "status": "alert"
+        }
+      ]
+    }
+  },
+  "top_features_by_gain": {
+    "shipping_mode": 0.5876,
+    "scheduled_days": 0.1664,
+    "lane_late_rate": 0.0981,
+    "order_country": 0.0303,
+    "order_hour": 0.0225,
+    "store_lat": 0.0128,
+    "mean_discount_rate": 0.0122,
+    "lane_prior_known": 0.0119,
+    "order_value": 0.0113,
+    "store_lon": 0.0104
+  },
+  "runtime_seconds": 6.1
+}

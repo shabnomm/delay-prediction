@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+artifacts/
+*.egg-info/
+flagged.csv
+ops_view.html
+.env

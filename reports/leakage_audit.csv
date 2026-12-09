@@ -1,0 +1,54 @@
+column,known_at_order_time,reason
+Type,yes,"Payment type, chosen at checkout"
+Days for shipping (real),no,"Actual shipping days, known only after delivery; with the scheduled days it reproduces the label exactly"
+Days for shipment (scheduled),yes,"Promised lead time, set by shipping mode at order time"
+Benefit per order,no,"Realised profit; can include post-order adjustments, so treated as not known"
+Sales per customer,yes,Line value at order time
+Delivery Status,no,"Outcome of delivery ('Late delivery', 'Advance shipping', ...): a copy of the answer"
+Late_delivery_risk,label,The dataset's own late flag: our target
+Category Id,yes,Product category
+Category Name,yes,Product category
+Customer City,yes,Customer location
+Customer Country,yes,Customer location
+Customer Email,drop,Personal data (masked in source); never used
+Customer Fname,drop,Personal data; never used
+Customer Id,drop,Identifier; used only as the key for customer history features
+Customer Lname,drop,Personal data; never used
+Customer Password,drop,Personal data (masked in source); never used
+Customer Segment,yes,Consumer / Corporate / Home Office
+Customer State,yes,Customer location
+Customer Street,drop,Personal data; never used
+Customer Zipcode,drop,"Fine-grained location, sparse; excluded"
+Department Id,yes,Product department
+Department Name,yes,Product department
+Latitude,yes,Store location
+Longitude,yes,Store location
+Market,yes,Destination market
+Order City,yes,Destination city
+Order Country,yes,Destination country
+Order Customer Id,drop,Identifier (duplicate of Customer Id)
+order date (DateOrders),yes,Order timestamp: defines the time split and calendar features
+Order Id,drop,Identifier; the unit we aggregate to
+Order Item Cardprod Id,drop,Identifier
+Order Item Discount,yes,Discount at order time
+Order Item Discount Rate,yes,Discount at order time
+Order Item Id,drop,Identifier
+Order Item Product Price,yes,Price at order time
+Order Item Profit Ratio,no,Realised profit ratio; treated as not known at order time
+Order Item Quantity,yes,Quantity ordered
+Sales,yes,Line value at order time
+Order Item Total,yes,Line value after discount
+Order Profit Per Order,no,Realised profit; treated as not known at order time
+Order Region,yes,Destination region
+Order State,yes,Destination state
+Order Status,no,"Lifecycle status (COMPLETE, CLOSED, CANCELED, ...) updated after the order is placed"
+Order Zipcode,drop,Mostly empty
+Product Card Id,drop,Identifier
+Product Category Id,drop,Duplicate of Category Id
+Product Description,drop,Empty in source
+Product Image,drop,"URL, no signal"
+Product Name,drop,High-cardinality free text; category is used instead
+Product Price,drop,Duplicate of Order Item Product Price
+Product Status,drop,Constant in source
+shipping date (DateOrders),no,"Actual shipping date, known only after the order ships"
+Shipping Mode,yes,"Standard / Second / First Class / Same Day, chosen at order time"

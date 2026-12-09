@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <style>
+      .box{fill:#ffffff;stroke:#9c9c9c;stroke-width:1.2;rx:8}
+      .acc{fill:#fff3ec;stroke:#f47230;stroke-width:2}
+      .t{font-size:13px;fill:#191919;font-weight:600}
+      .s{font-size:11px;fill:#666}
+      .lane{font-size:12px;fill:#666;font-weight:700;letter-spacing:1px}
+      .ln{stroke:#555;stroke-width:1.4;fill:none;marker-end:url(#a)}
+      .dash{stroke:#555;stroke-width:1.4;fill:none;stroke-dasharray:5 4;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1180" height="560" fill="#fafaf8"/>
+
+  <!-- TRAINING PATH -->
+  <text x="24" y="34" class="lane">TRAINING PATH (offline, python -m delayrisk.train)</text>
+  <rect x="24" y="52" width="130" height="70" class="box" rx="8"/>
+  <text x="89" y="82" class="t" text-anchor="middle">DataCo dataset</text>
+  <text x="89" y="100" class="s" text-anchor="middle">180k item rows</text>
+  <text x="89" y="114" class="s" text-anchor="middle">CC BY 4.0, hash-checked</text>
+
+  <rect x="178" y="52" width="140" height="70" class="acc" rx="8"/>
+  <text x="248" y="82" class="t" text-anchor="middle">Leakage audit</text>
+  <text x="248" y="100" class="s" text-anchor="middle">53 columns: known at</text>
+  <text x="248" y="114" class="s" text-anchor="middle">order time? drop the rest</text>
+
+  <rect x="342" y="52" width="140" height="70" class="box" rx="8"/>
+  <text x="412" y="82" class="t" text-anchor="middle">Feature pipeline</text>
+  <text x="412" y="100" class="s" text-anchor="middle">order features +</text>
+  <text x="412" y="114" class="s" text-anchor="middle">as-of history</text>
+
+  <rect x="506" y="52" width="140" height="70" class="box" rx="8"/>
+  <text x="576" y="82" class="t" text-anchor="middle">Time-based split</text>
+  <text x="576" y="100" class="s" text-anchor="middle">train / validation /</text>
+  <text x="576" y="114" class="s" text-anchor="middle">test by order date</text>
+
+  <rect x="670" y="52" width="150" height="70" class="box" rx="8"/>
+  <text x="745" y="82" class="t" text-anchor="middle">Model + calibration</text>
+  <text x="745" y="100" class="s" text-anchor="middle">LogReg baseline vs</text>
+  <text x="745" y="114" class="s" text-anchor="middle">LightGBM, calibrated</text>
+
+  <rect x="844" y="52" width="140" height="70" class="box" rx="8"/>
+  <text x="914" y="82" class="t" text-anchor="middle">Threshold by cost</text>
+  <text x="914" y="100" class="s" text-anchor="middle">missed delay vs</text>
+  <text x="914" y="114" class="s" text-anchor="middle">proactive check</text>
+
+  <rect x="1008" y="52" width="150" height="70" class="box" rx="8"/>
+  <text x="1083" y="82" class="t" text-anchor="middle">Model artifact</text>
+  <text x="1083" y="100" class="s" text-anchor="middle">model.joblib + meta</text>
+  <text x="1083" y="114" class="s" text-anchor="middle">+ MODEL_CARD.md</text>
+
+  <path d="M154 87 H176" class="ln"/>
+  <path d="M318 87 H340" class="ln"/>
+  <path d="M482 87 H504" class="ln"/>
+  <path d="M646 87 H668" class="ln"/>
+  <path d="M820 87 H842" class="ln"/>
+  <path d="M984 87 H1006" class="ln"/>
+
+  <!-- MONITORING -->
+  <text x="24" y="214" class="lane">MONITORING (python -m delayrisk.cli drift, or POST /drift)</text>
+  <rect x="342" y="232" width="300" height="78" class="acc" rx="8"/>
+  <text x="492" y="262" class="t" text-anchor="middle">Drift check on recent inputs</text>
+  <text x="492" y="280" class="s" text-anchor="middle">PSI per feature and on the risk score,</text>
+  <text x="492" y="295" class="s" text-anchor="middle">recent orders vs training reference</text>
+  <rect x="690" y="232" width="130" height="78" class="box" rx="8"/>
+  <text x="755" y="266" class="t" text-anchor="middle">Alert</text>
+  <text x="755" y="284" class="s" text-anchor="middle">PSI ≥ 0.25: exit 2</text>
+  <rect x="868" y="232" width="130" height="78" class="box" rx="8"/>
+  <text x="933" y="266" class="t" text-anchor="middle">Retrain</text>
+  <text x="933" y="284" class="s" text-anchor="middle">rerun training path</text>
+  <path d="M642 271 H688" class="ln"/>
+  <path d="M820 271 H866" class="ln"/>
+  <path d="M933 232 V170 H745 V124" class="dash"/>
+  <path d="M1083 122 V190 H492 V230" class="dash"/>
+  <text x="560" y="183" class="s">training reference profile</text>
+
+  <!-- SERVING PATH -->
+  <text x="24" y="394" class="lane">SERVING PATH (FastAPI POST /score, or the batch CLI)</text>
+  <rect x="24" y="412" width="130" height="70" class="box" rx="8"/>
+  <text x="89" y="442" class="t" text-anchor="middle">New order</text>
+  <text x="89" y="460" class="s" text-anchor="middle">at creation time</text>
+
+  <rect x="342" y="412" width="140" height="70" class="box" rx="8"/>
+  <text x="412" y="442" class="t" text-anchor="middle">Same feature</text>
+  <text x="412" y="458" class="t" text-anchor="middle">pipeline</text>
+  <text x="412" y="474" class="s" text-anchor="middle">history from snapshot</text>
+
+  <rect x="670" y="412" width="150" height="70" class="box" rx="8"/>
+  <text x="745" y="442" class="t" text-anchor="middle">Scoring</text>
+  <text x="745" y="460" class="s" text-anchor="middle">calibrated risk,</text>
+  <text x="745" y="474" class="s" text-anchor="middle">flag if risk ≥ threshold</text>
+
+  <rect x="844" y="412" width="140" height="70" class="box" rx="8"/>
+  <text x="914" y="442" class="t" text-anchor="middle">Risk + reasons</text>
+  <text x="914" y="460" class="s" text-anchor="middle">top TreeSHAP drivers</text>
+
+  <rect x="1008" y="412" width="150" height="70" class="box" rx="8"/>
+  <text x="1083" y="442" class="t" text-anchor="middle">Ops view</text>
+  <text x="1083" y="460" class="s" text-anchor="middle">flagged orders, highest</text>
+  <text x="1083" y="474" class="s" text-anchor="middle">risk first (HTML)</text>
+
+  <path d="M154 447 H340" class="ln"/>
+  <path d="M482 447 H668" class="ln"/>
+  <path d="M820 447 H842" class="ln"/>
+  <path d="M984 447 H1006" class="ln"/>
+  <path d="M1110 122 V380 H760 V410" class="dash"/>
+  <text x="980" y="374" class="s">loads artifact</text>
+  <path d="M440 410 V313" class="dash"/>
+  <text x="448" y="350" class="s">recent inputs</text>
+
+  <rect x="24" y="232" width="250" height="78" fill="none" stroke="#f47230" stroke-width="2" rx="8"/>
+  <text x="40" y="258" class="s">Orange = the two places this differs</text>
+  <text x="40" y="274" class="s">from a typical notebook: what the model</text>
+  <text x="40" y="290" class="s">may see, and when it stops being valid.</text>
+</svg>

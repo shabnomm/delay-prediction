@@ -1,0 +1,935 @@
+Order Id,Customer Id,order date (DateOrders),Type,Shipping Mode,Days for shipment (scheduled),Market,Order Region,Order Country,Customer Segment,Department Name,Category Name,Order Item Quantity,Order Item Total,Order Item Discount Rate,Order Item Product Price,Latitude,Longitude
+1067892,3182,2018-02-18 01:14,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Home Office,Golf,Women's Apparel,3,112.5,0.25,50.0,18.26268196,-66.37049866
+1066998,9466,2018-02-05 00:02,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Footwear,Cardio Equipment,5,479.9500122,0.039999999,99.98999786,35.21362686,-89.82608032
+1067753,1566,2018-02-16 00:32,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Footwear,Strength Training,1,351.9899902,0.119999997,399.9899902,18.27092362,-66.37060547
+1067753,1566,2018-02-16 00:32,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Apparel,Cleats,1,299.9899902,0.0,299.9899902,18.27092362,-66.37060547
+1067753,1566,2018-02-16 00:32,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Apparel,Men's Footwear,1,110.4899979,0.150000006,129.9900055,18.27092362,-66.37060547
+1067718,1673,2018-02-15 12:16,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fitness,Basketball,1,287.9899902,0.039999999,299.9899902,18.29842567,-66.37059784
+1066766,4114,2018-02-01 14:45,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,1,47.5,0.050000001,50.0,18.22067261,-66.37055206
+1067034,1158,2018-02-05 12:38,DEBIT,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Outdoors,Kids' Golf Clubs,1,100.0500031,0.090000004,109.9499969,18.26932716,-66.37056732
+1067786,3972,2018-02-16 12:06,DEBIT,Second Class,2,Europe,Northern Europe,Dinamarca,Consumer,Outdoors,Kids' Golf Clubs,1,363.9899902,0.090000004,399.9899902,18.27468491,-66.37056732
+1067786,3972,2018-02-16 12:06,DEBIT,Second Class,2,Europe,Northern Europe,Dinamarca,Consumer,Fan Shop,Camping & Hiking,1,251.9799957,0.159999996,299.980011,18.27468491,-66.37056732
+1067246,5158,2018-02-08 14:55,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fitness,Lacrosse,4,327.9700012,0.180000007,99.98999786,40.88479996,-73.86613464
+1068428,3471,2018-02-25 21:01,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Footwear,Cardio Equipment,4,339.9700012,0.150000006,99.98999786,41.63562393,-70.93080139
+1067806,6652,2018-02-16 19:06,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,4,166.0,0.170000002,50.0,37.26375961,-121.8059616
+1067702,8802,2018-02-15 06:40,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Shop By Sport,5,199.9499969,0.0,39.99000168,35.18754196,-101.8676224
+1068284,775,2018-02-23 18:34,DEBIT,Standard Class,4,Europe,Southern Europe,Portugal,Consumer,Golf,Women's Apparel,5,237.5,0.050000001,50.0,30.62633896,-96.34606934
+1068520,12309,2018-02-27 05:15,DEBIT,Standard Class,4,Europe,Western Europe,Austria,Consumer,Apparel,Cleats,5,293.9500122,0.02,59.99000168,41.90405655,-87.63127899
+1067718,1673,2018-02-15 12:16,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Outdoors,Kids' Golf Clubs,1,284.9899902,0.050000001,299.9899902,18.29842567,-66.37059784
+1067091,7104,2018-02-06 08:36,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Fan Shop,Camping & Hiking,1,287.980011,0.039999999,299.980011,18.2279911,-66.37052155
+1067428,8177,2018-02-11 06:40,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,5,236.25,0.059999999,50.0,33.45198822,-112.1262131
+1067428,8177,2018-02-11 06:40,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,5,232.5,0.07,50.0,33.45198822,-112.1262131
+1068478,11716,2018-02-26 14:32,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Consumer,Golf,Women's Apparel,5,232.5,0.07,50.0,40.84365463,-111.8795013
+1068533,10699,2018-02-27 09:48,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Fitness,Hockey,1,316.7900085,0.039999999,329.9899902,30.35342217,-81.51309204
+1068478,11716,2018-02-26 14:32,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Consumer,Fitness,Hockey,1,306.8900146,0.07,329.9899902,40.84365463,-111.8795013
+1068233,6525,2018-02-23 00:42,DEBIT,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Fitness,Hockey,1,280.4899902,0.150000006,329.9899902,32.71385574,-117.1392975
+1067913,3547,2018-02-18 08:35,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Consumer,Fitness,Hockey,1,270.5899963,0.180000007,329.9899902,37.65774155,-122.4140701
+1067889,5493,2018-02-18 00:11,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Fitness,Hockey,1,263.9899902,0.200000003,329.9899902,40.70602036,-74.08685303
+1067692,4025,2018-02-15 03:10,CASH,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fitness,Hockey,1,320.0899963,0.029999999,329.9899902,34.01664734,-117.7035217
+1067691,7262,2018-02-15 02:49,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fitness,Hockey,1,316.7900085,0.039999999,329.9899902,42.99914932,-76.50521088
+1067526,7050,2018-02-12 17:00,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fitness,Hockey,1,300.2900085,0.090000004,329.9899902,36.06955338,-119.0176849
+1067520,10720,2018-02-12 14:54,CASH,First Class,1,Europe,Northern Europe,Irlanda,Consumer,Footwear,Cardio Equipment,1,84.98999786,0.150000006,99.98999786,35.37042999,-119.0426254
+1067520,10720,2018-02-12 14:54,CASH,First Class,1,Europe,Northern Europe,Irlanda,Consumer,Apparel,Men's Footwear,1,110.4899979,0.150000006,129.9900055,35.37042999,-119.0426254
+1067407,11789,2018-02-10 23:19,CASH,First Class,1,Europe,Western Europe,Alemania,Consumer,Apparel,Cleats,3,156.5700073,0.129999995,59.99000168,40.41255188,-74.41832733
+1067091,7104,2018-02-06 08:36,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Apparel,Cleats,3,149.3800049,0.170000002,59.99000168,18.2279911,-66.37052155
+1066834,3104,2018-02-02 14:34,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Golf,Women's Apparel,4,180.0,0.100000001,50.0,18.27940369,-66.37062836
+1066834,3104,2018-02-02 14:34,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Golf,Women's Apparel,4,176.0,0.119999997,50.0,18.27940369,-66.37062836
+1067034,1158,2018-02-05 12:38,DEBIT,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,3,130.5,0.129999995,50.0,18.26932716,-66.37056732
+1066766,4114,2018-02-01 14:45,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Golf,Shop By Sport,4,148.7599945,0.07,39.99000168,18.22067261,-66.37055206
+1067308,3411,2018-02-09 12:38,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Footwear,Cardio Equipment,2,175.9799957,0.119999997,99.98999786,38.83726883,-97.6128006
+1068533,10699,2018-02-27 09:48,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,123.4899979,0.050000001,129.9900055,30.35342217,-81.51309204
+1068388,7110,2018-02-25 07:00,PAYMENT,First Class,1,Europe,Southern Europe,España,Consumer,Fan Shop,Camping & Hiking,1,296.980011,0.01,299.980011,45.48323059,-122.8469543
+1068397,10438,2018-02-25 10:09,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Corporate,Footwear,Cardio Equipment,4,331.9700012,0.170000002,99.98999786,32.84292221,-97.22615814
+1067318,3850,2018-02-09 16:08,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Golf,Women's Apparel,4,192.0,0.039999999,50.0,31.65174103,-106.2676239
+1066841,5069,2018-02-02 17:01,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Golf,Shop By Sport,4,158.3600006,0.01,39.99000168,25.82259941,-80.2803421
+1066841,5069,2018-02-02 17:01,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,4,182.0,0.090000004,50.0,25.82259941,-80.2803421
+1067817,8643,2018-02-16 22:57,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,5,260.9599915,0.129999995,59.99000168,34.03303146,-117.6386414
+1067153,9360,2018-02-07 06:20,TRANSFER,First Class,1,Europe,Southern Europe,Italia,Home Office,Fan Shop,Camping & Hiking,1,272.980011,0.090000004,299.980011,18.2645855,-66.37062073
+1067740,732,2018-02-15 19:59,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Golf,Women's Apparel,2,99.0,0.01,50.0,18.22368431,-66.04929352
+1067740,732,2018-02-15 19:59,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Cleats,4,239.9600067,0.0,59.99000168,18.22368431,-66.04929352
+1066823,10906,2018-02-02 10:43,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,18.20144272,-66.37057495
+1066823,10906,2018-02-02 10:43,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Golf,Women's Apparel,1,50.0,0.0,50.0,18.20144272,-66.37057495
+1067808,450,2018-02-16 19:48,TRANSFER,Standard Class,4,Europe,Northern Europe,Suecia,Home Office,Fan Shop,Camping & Hiking,1,263.980011,0.119999997,299.980011,18.22759438,-66.04356384
+1068372,12365,2018-02-25 01:24,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Footwear,Strength Training,1,347.9899902,0.129999995,399.9899902,18.28599739,-66.37062836
+1068372,12365,2018-02-25 01:24,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,283.480011,0.059999999,299.980011,18.28599739,-66.37062836
+1066766,4114,2018-02-01 14:45,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,5,283.4500122,0.059999999,59.99000168,18.22067261,-66.37055206
+1068396,11163,2018-02-25 09:48,DEBIT,Standard Class,4,Europe,Southern Europe,España,Consumer,Apparel,Men's Footwear,1,122.8399963,0.059999999,129.9900055,18.23706627,-66.37062836
+1067506,8091,2018-02-12 10:00,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Apparel,Cleats,1,52.79000092,0.119999997,59.99000168,18.24099159,-66.3706131
+1068396,11163,2018-02-25 09:48,DEBIT,Standard Class,4,Europe,Southern Europe,España,Consumer,Apparel,Cleats,1,52.18999863,0.129999995,59.99000168,18.23706627,-66.37062836
+1067065,1073,2018-02-05 23:30,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,107.8899994,0.170000002,129.9900055,18.22351456,-66.37055969
+1068341,11197,2018-02-24 14:32,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Cleats,1,47.99000168,0.200000003,59.99000168,18.23214531,-66.37058258
+1068643,3079,2018-03-01 00:21,DEBIT,Standard Class,4,Europe,Southern Europe,España,Consumer,Outdoors,Kids' Golf Clubs,1,283.4899902,0.059999999,299.9899902,18.20683861,-66.37060547
+1068536,1231,2018-02-27 10:51,DEBIT,Standard Class,4,Europe,Western Europe,Suiza,Consumer,Fan Shop,Camping & Hiking,1,283.480011,0.059999999,299.980011,18.20091629,-66.37052155
+1068596,4246,2018-02-28 07:53,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,1,59.38999939,0.01,59.99000168,18.27494812,-66.37050629
+1068596,4246,2018-02-28 07:53,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,1,41.5,0.170000002,50.0,18.27494812,-66.37050629
+1068456,8208,2018-02-26 06:50,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Footwear,Cardio Equipment,3,283.4700012,0.059999999,99.98999786,36.11019898,-81.52600861
+1068456,8208,2018-02-26 06:50,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,3,170.0700073,0.059999999,59.99000168,36.11019898,-81.52600861
+1067804,10555,2018-02-16 18:24,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Apparel,Cleats,3,156.5700073,0.129999995,59.99000168,34.18439102,-118.4465179
+1067308,3411,2018-02-09 12:38,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Golf,Shop By Sport,3,104.3700027,0.129999995,39.99000168,38.83726883,-97.6128006
+1068033,4756,2018-02-20 02:38,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Footwear,Cardio Equipment,4,359.9599915,0.100000001,99.98999786,40.60237885,-73.95497131
+1068033,4756,2018-02-20 02:38,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Golf,Women's Apparel,4,198.0,0.01,50.0,40.60237885,-73.95497131
+1068610,5200,2018-02-28 12:47,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Corporate,Footwear,Cardio Equipment,4,371.9599915,0.07,99.98999786,38.9848671,-76.98126221
+1067334,898,2018-02-09 21:44,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,5,419.9599915,0.159999996,99.98999786,28.08182716,-82.46191406
+1067351,4572,2018-02-10 03:42,TRANSFER,Standard Class,4,Europe,Northern Europe,Suecia,Consumer,Footwear,Cardio Equipment,5,424.9599915,0.150000006,99.98999786,40.6648941,-73.94533539
+1067465,3726,2018-02-11 19:38,TRANSFER,Standard Class,4,Europe,Southern Europe,Grecia,Consumer,Golf,Women's Apparel,5,200.0,0.200000003,50.0,34.27262497,-118.7107468
+1067520,10720,2018-02-12 14:54,CASH,First Class,1,Europe,Northern Europe,Irlanda,Consumer,Golf,Women's Apparel,4,176.0,0.119999997,50.0,35.37042999,-119.0426254
+1067520,10720,2018-02-12 14:54,CASH,First Class,1,Europe,Northern Europe,Irlanda,Consumer,Apparel,Cleats,5,269.9599915,0.100000001,59.99000168,35.37042999,-119.0426254
+1067346,6096,2018-02-10 01:57,CASH,Same Day,0,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,1,58.18999863,0.029999999,59.99000168,34.21546936,-118.3703384
+1066789,11229,2018-02-01 22:48,CASH,Same Day,0,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,106.5899963,0.180000007,129.9900055,30.0380249,-90.25691986
+1066789,11229,2018-02-01 22:48,CASH,Same Day,0,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,103.9899979,0.200000003,129.9900055,30.0380249,-90.25691986
+1067348,7183,2018-02-10 02:39,CASH,Same Day,0,Europe,Western Europe,Francia,Consumer,Fan Shop,Camping & Hiking,1,293.980011,0.02,299.980011,34.00875855,-117.9636078
+1068493,7013,2018-02-26 19:47,CASH,Same Day,0,Europe,Western Europe,Francia,Consumer,Fan Shop,Camping & Hiking,1,263.980011,0.119999997,299.980011,35.22240448,-101.8577805
+1067243,9227,2018-02-08 13:52,CASH,Same Day,0,Europe,Western Europe,Alemania,Consumer,Golf,Women's Apparel,2,90.0,0.100000001,50.0,41.23545456,-75.86985779
+1067243,9227,2018-02-08 13:52,CASH,Same Day,0,Europe,Western Europe,Alemania,Consumer,Outdoors,Kids' Golf Clubs,3,255.1199951,0.059999999,89.98999786,41.23545456,-75.86985779
+1066789,11229,2018-02-01 22:48,CASH,Same Day,0,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,4,223.1600037,0.07,59.99000168,30.0380249,-90.25691986
+1067346,6096,2018-02-10 01:57,CASH,Same Day,0,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,5,287.9500122,0.039999999,59.99000168,34.21546936,-118.3703384
+1067243,9227,2018-02-08 13:52,CASH,Same Day,0,Europe,Western Europe,Alemania,Consumer,Golf,Women's Apparel,5,240.0,0.039999999,50.0,41.23545456,-75.86985779
+1067243,9227,2018-02-08 13:52,CASH,Same Day,0,Europe,Western Europe,Alemania,Consumer,Fan Shop,Hunting & Shooting,5,470.25,0.050000001,99.0,41.23545456,-75.86985779
+1067024,9666,2018-02-05 09:08,CASH,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,1,59.99000168,0.0,59.99000168,30.62625504,-96.34488678
+1067024,9666,2018-02-05 09:08,CASH,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,118.2900009,0.090000004,129.9900055,30.62625504,-96.34488678
+1068582,10705,2018-02-28 02:58,CASH,Second Class,2,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,2,98.0,0.02,50.0,28.57764053,-81.44708252
+1068582,10705,2018-02-28 02:58,CASH,Second Class,2,Europe,Western Europe,Alemania,Corporate,Footwear,Cardio Equipment,3,224.9799957,0.25,99.98999786,28.57764053,-81.44708252
+1068582,10705,2018-02-28 02:58,CASH,Second Class,2,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,5,250.0,0.0,50.0,28.57764053,-81.44708252
+1068533,10699,2018-02-27 09:48,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,2,175.9799957,0.119999997,99.98999786,30.35342217,-81.51309204
+1068388,7110,2018-02-25 07:00,PAYMENT,First Class,1,Europe,Southern Europe,España,Consumer,Footwear,Cardio Equipment,5,449.9599915,0.100000001,99.98999786,45.48323059,-122.8469543
+1066991,10769,2018-02-04 21:34,PAYMENT,Same Day,0,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,1,57.59000015,0.039999999,59.99000168,34.08672333,-118.2597885
+1067073,7543,2018-02-06 02:18,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,2,118.7799988,0.01,59.99000168,18.22977448,-66.37055206
+1067506,8091,2018-02-12 10:00,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,2,83.0,0.170000002,50.0,18.24099159,-66.3706131
+1068596,4246,2018-02-28 07:53,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,2,181.9799957,0.090000004,99.98999786,18.27494812,-66.37050629
+1067224,7656,2018-02-08 07:12,CASH,Standard Class,4,Europe,Western Europe,Austria,Corporate,Apparel,Men's Footwear,1,129.9900055,0.0,129.9900055,35.316082,-119.2524338
+1067692,4025,2018-02-15 03:10,CASH,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,1,59.38999939,0.01,59.99000168,34.01664734,-117.7035217
+1067692,4025,2018-02-15 03:10,CASH,Standard Class,4,Europe,Western Europe,Francia,Corporate,Golf,Shop By Sport,1,33.99000168,0.150000006,39.99000168,34.01664734,-117.7035217
+1067224,7656,2018-02-08 07:12,CASH,Standard Class,4,Europe,Western Europe,Austria,Corporate,Golf,Women's Apparel,1,41.0,0.180000007,50.0,35.316082,-119.2524338
+1067029,4707,2018-02-05 10:53,CASH,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Apparel,Cleats,2,115.1800003,0.039999999,59.99000168,41.82725143,-87.77909851
+1067224,7656,2018-02-08 07:12,CASH,Standard Class,4,Europe,Western Europe,Austria,Corporate,Apparel,Cleats,2,113.9800034,0.050000001,59.99000168,35.316082,-119.2524338
+1067224,7656,2018-02-08 07:12,CASH,Standard Class,4,Europe,Western Europe,Austria,Corporate,Footwear,Cardio Equipment,4,319.9700012,0.200000003,99.98999786,35.316082,-119.2524338
+1067096,9175,2018-02-06 10:22,DEBIT,First Class,1,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,42.41482544,-82.9394455
+1067684,9862,2018-02-15 00:22,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Corporate,Apparel,Cleats,1,251.9900055,0.159999996,299.9899902,33.8859787,-117.8168411
+1067684,9862,2018-02-15 00:22,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Corporate,Apparel,Men's Footwear,1,106.5899963,0.180000007,129.9900055,33.8859787,-117.8168411
+1068384,478,2018-02-25 05:36,DEBIT,First Class,1,Europe,Western Europe,Alemania,Corporate,Fan Shop,Camping & Hiking,1,290.980011,0.029999999,299.980011,41.89978409,-87.94304657
+1067096,9175,2018-02-06 10:22,DEBIT,First Class,1,Europe,Western Europe,Francia,Corporate,Fan Shop,Camping & Hiking,1,290.980011,0.029999999,299.980011,42.41482544,-82.9394455
+1068384,478,2018-02-25 05:36,DEBIT,First Class,1,Europe,Western Europe,Alemania,Corporate,Apparel,Cleats,2,113.3799973,0.059999999,59.99000168,41.89978409,-87.94304657
+1067096,9175,2018-02-06 10:22,DEBIT,First Class,1,Europe,Western Europe,Francia,Corporate,Golf,Women's Apparel,2,80.0,0.200000003,50.0,42.41482544,-82.9394455
+1068384,478,2018-02-25 05:36,DEBIT,First Class,1,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,3,130.5,0.129999995,50.0,41.89978409,-87.94304657
+1068384,478,2018-02-25 05:36,DEBIT,First Class,1,Europe,Western Europe,Alemania,Corporate,Footwear,Cardio Equipment,5,434.9599915,0.129999995,99.98999786,41.89978409,-87.94304657
+1068420,1550,2018-02-25 18:13,CASH,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Golf,Shop By Sport,2,59.99000168,0.25,39.99000168,18.23429298,-66.3706131
+1067589,8041,2018-02-13 15:05,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Golf,Women's Apparel,4,192.0,0.039999999,50.0,18.22989082,-66.37050629
+1067589,8041,2018-02-13 15:05,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Apparel,Cleats,5,287.9500122,0.039999999,59.99000168,18.22989082,-66.37050629
+1067822,4406,2018-02-17 00:43,DEBIT,Same Day,0,Europe,Western Europe,Alemania,Corporate,Footwear,Strength Training,1,383.9899902,0.039999999,399.9899902,18.26360703,-66.37056732
+1067822,4406,2018-02-17 00:43,DEBIT,Same Day,0,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,1,46.5,0.07,50.0,18.26360703,-66.37056732
+1067308,3411,2018-02-09 12:38,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,5,272.9500122,0.090000004,59.99000168,38.83726883,-97.6128006
+1068524,2202,2018-02-27 06:39,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,5,240.0,0.039999999,50.0,32.78041458,-96.60680389
+1068456,8208,2018-02-26 06:50,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Golf,Women's Apparel,5,220.0,0.119999997,50.0,36.11019898,-81.52600861
+1067429,10365,2018-02-11 07:01,PAYMENT,First Class,1,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,32.67501831,-117.0339661
+1066869,2828,2018-02-03 02:50,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Footwear,Strength Training,1,170.1000061,0.100000001,189.0,33.70921326,-117.9488144
+1067748,4168,2018-02-15 22:47,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Apparel,Men's Footwear,1,107.8899994,0.170000002,129.9900055,26.16252518,-97.98887634
+1066869,2828,2018-02-03 02:50,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Apparel,Men's Footwear,1,106.5899963,0.180000007,129.9900055,33.70921326,-117.9488144
+1066869,2828,2018-02-03 02:50,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Golf,Women's Apparel,1,40.0,0.200000003,50.0,33.70921326,-117.9488144
+1066869,2828,2018-02-03 02:50,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Camping & Hiking,1,224.9900055,0.25,299.980011,33.70921326,-117.9488144
+1068727,5880,2018-03-02 05:46,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Footwear,Cardio Equipment,2,197.9799957,0.01,99.98999786,37.34420395,-121.9884415
+1068182,2433,2018-02-22 06:50,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Camping & Hiking,1,224.9900055,0.25,299.980011,18.24088669,-66.37055969
+1067808,450,2018-02-16 19:48,TRANSFER,Standard Class,4,Europe,Northern Europe,Suecia,Home Office,Footwear,Cardio Equipment,2,195.9799957,0.02,99.98999786,18.22759438,-66.04356384
+1067808,450,2018-02-16 19:48,TRANSFER,Standard Class,4,Europe,Northern Europe,Suecia,Home Office,Apparel,Cleats,3,161.9700012,0.100000001,59.99000168,18.22759438,-66.04356384
+1066823,10906,2018-02-02 10:43,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Golf,Women's Apparel,3,148.5,0.01,50.0,18.20144272,-66.37057495
+1067569,2851,2018-02-13 08:04,TRANSFER,Standard Class,4,Europe,Western Europe,Suiza,Home Office,Apparel,Cleats,3,149.3800049,0.170000002,59.99000168,18.2979908,-66.37057495
+1066823,10906,2018-02-02 10:43,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Golf,Women's Apparel,4,170.0,0.150000006,50.0,18.20144272,-66.37057495
+1066944,601,2018-02-04 05:06,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Golf,Women's Apparel,4,192.0,0.039999999,50.0,18.02536392,-66.61303711
+1067569,2851,2018-02-13 08:04,TRANSFER,Standard Class,4,Europe,Western Europe,Suiza,Home Office,Golf,Women's Apparel,5,212.5,0.150000006,50.0,18.2979908,-66.37057495
+1067987,1021,2018-02-19 10:31,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,41.50510025,-74.06833649
+1068134,2029,2018-02-21 14:01,CASH,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,113.0899963,0.129999995,129.9900055,32.75012589,-117.1374207
+1068134,2029,2018-02-21 14:01,CASH,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Golf,Women's Apparel,1,41.5,0.170000002,50.0,32.75012589,-117.1374207
+1068134,2029,2018-02-21 14:01,CASH,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Outdoors,Kids' Golf Clubs,1,377.9899902,0.059999999,399.9899902,32.75012589,-117.1374207
+1067208,5910,2018-02-08 01:36,CASH,Standard Class,4,Europe,Northern Europe,Dinamarca,Consumer,Fan Shop,Camping & Hiking,1,248.9799957,0.170000002,299.980011,33.78245163,-118.1922455
+1067987,1021,2018-02-19 10:31,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Footwear,Cardio Equipment,3,284.9700012,0.050000001,99.98999786,41.50510025,-74.06833649
+1067987,1021,2018-02-19 10:31,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,3,124.5,0.170000002,50.0,41.50510025,-74.06833649
+1067208,5910,2018-02-08 01:36,CASH,Standard Class,4,Europe,Northern Europe,Dinamarca,Consumer,Footwear,Cardio Equipment,4,299.9700012,0.25,99.98999786,33.78245163,-118.1922455
+1067987,1021,2018-02-19 10:31,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,5,236.25,0.059999999,50.0,41.50510025,-74.06833649
+1068262,4221,2018-02-23 10:52,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,118.2900009,0.090000004,129.9900055,33.96860123,-118.2747421
+1068315,6959,2018-02-24 05:26,DEBIT,First Class,1,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,110.4899979,0.150000006,129.9900055,39.35150528,-84.54999542
+1068315,6959,2018-02-24 05:26,DEBIT,First Class,1,Europe,Western Europe,Francia,Consumer,Outdoors,Kids' Golf Clubs,1,331.9899902,0.170000002,399.9899902,39.35150528,-84.54999542
+1068262,4221,2018-02-23 10:52,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Camping & Hiking,1,239.9799957,0.200000003,299.980011,33.96860123,-118.2747421
+1066991,10769,2018-02-04 21:34,PAYMENT,Same Day,0,Europe,Northern Europe,Reino Unido,Consumer,Golf,Shop By Sport,2,75.58000183,0.059999999,39.99000168,34.08672333,-118.2597885
+1066991,10769,2018-02-04 21:34,PAYMENT,Same Day,0,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,3,172.7700043,0.039999999,59.99000168,34.08672333,-118.2597885
+1067076,11080,2018-02-06 03:21,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,113.0899963,0.129999995,129.9900055,33.84053803,-118.0098038
+1067076,11080,2018-02-06 03:21,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Consumer,Footwear,Boxing & MMA,4,334.3599854,0.119999997,94.98999786,33.84053803,-118.0098038
+1067076,11080,2018-02-06 03:21,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Consumer,Apparel,Cleats,5,287.9500122,0.039999999,59.99000168,33.84053803,-118.0098038
+1068470,3270,2018-02-26 11:44,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Footwear,Strength Training,1,371.9899902,0.07,399.9899902,32.68085861,-117.108902
+1068160,3334,2018-02-21 23:08,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,1,92.98999786,0.07,99.98999786,43.61513138,-84.60793304
+1067307,4397,2018-02-09 12:17,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,120.8899994,0.07,129.9900055,33.78245163,-118.1922455
+1066803,3544,2018-02-02 03:42,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,118.2900009,0.090000004,129.9900055,46.80438995,-100.7311554
+1067125,11068,2018-02-06 20:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Apparel,Cleats,1,50.99000168,0.150000006,59.99000168,40.1901207,-105.1010666
+1068359,11512,2018-02-24 20:51,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,1,50.38999939,0.159999996,59.99000168,35.1934967,-89.84670258
+1067081,4113,2018-02-06 05:06,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,1,49.18999863,0.180000007,59.99000168,35.76636124,-78.78697205
+1067895,6978,2018-02-18 02:17,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,1,49.5,0.01,50.0,33.96006393,-118.2912903
+1067081,4113,2018-02-06 05:06,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,1,47.25,0.059999999,50.0,35.76636124,-78.78697205
+1067635,6031,2018-02-14 07:12,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,1,46.5,0.07,50.0,45.56972122,-122.6962585
+1067822,4406,2018-02-17 00:43,DEBIT,Same Day,0,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,2,83.0,0.170000002,50.0,18.26360703,-66.37056732
+1066743,908,2018-02-01 06:41,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fitness,Soccer,1,121.2399979,0.029999999,124.9899979,18.22406769,-66.04705048
+1068003,8766,2018-02-19 16:07,DEBIT,Standard Class,4,Europe,Northern Europe,Dinamarca,Corporate,Apparel,Men's Footwear,1,107.8899994,0.170000002,129.9900055,18.26387405,-66.3706131
+1067494,2664,2018-02-12 05:48,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Camping & Hiking,1,251.9799957,0.159999996,299.980011,18.23269844,-66.37052918
+1067494,2664,2018-02-12 05:48,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Camping & Hiking,1,248.9799957,0.170000002,299.980011,18.23269844,-66.37052918
+1067486,655,2018-02-12 03:00,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Camping & Hiking,1,239.9799957,0.200000003,299.980011,18.2275734,-66.04371643
+1068335,11127,2018-02-24 12:26,DEBIT,Standard Class,4,Europe,Western Europe,Bélgica,Corporate,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,18.28275681,-66.37052918
+1068315,6959,2018-02-24 05:26,DEBIT,First Class,1,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,5,245.9600067,0.180000007,59.99000168,39.35150528,-84.54999542
+1068315,6959,2018-02-24 05:26,DEBIT,First Class,1,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,5,242.5,0.029999999,50.0,39.35150528,-84.54999542
+1067212,3245,2018-02-08 03:00,DEBIT,Same Day,0,Europe,Southern Europe,España,Consumer,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,37.61644745,-120.3795013
+1068501,2394,2018-02-26 22:36,DEBIT,Same Day,0,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,114.3899994,0.119999997,129.9900055,40.73192978,-73.8688736
+1066782,2375,2018-02-01 20:21,DEBIT,Same Day,0,Europe,Western Europe,Alemania,Consumer,Fan Shop,Camping & Hiking,1,269.980011,0.100000001,299.980011,40.87185669,-73.86618805
+1068501,2394,2018-02-26 22:36,DEBIT,Same Day,0,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,3,144.0,0.039999999,50.0,40.73192978,-73.8688736
+1068501,2394,2018-02-26 22:36,DEBIT,Same Day,0,Europe,Northern Europe,Reino Unido,Consumer,Golf,Shop By Sport,4,127.9700012,0.200000003,39.99000168,40.73192978,-73.8688736
+1068540,5211,2018-02-27 12:15,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Footwear,Strength Training,1,387.9899902,0.029999999,399.9899902,40.57960892,-74.43974304
+1066825,9891,2018-02-02 11:25,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Apparel,Men's Footwear,1,128.6900024,0.01,129.9900055,39.01023865,-77.19711304
+1066825,9891,2018-02-02 11:25,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,39.01023865,-77.19711304
+1068540,5211,2018-02-27 12:15,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,40.57960892,-74.43974304
+1067810,10899,2018-02-16 20:30,PAYMENT,Standard Class,4,Europe,Northern Europe,Suecia,Corporate,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,33.04647064,-117.2896729
+1068270,6888,2018-02-23 13:40,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Apparel,Men's Footwear,1,123.4899979,0.050000001,129.9900055,37.3288765,-121.8501511
+1068270,6888,2018-02-23 13:40,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Apparel,Men's Footwear,1,122.8399963,0.059999999,129.9900055,37.3288765,-121.8501511
+1068149,11926,2018-02-21 19:16,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,1,52.79000092,0.119999997,59.99000168,44.96070862,-93.16983795
+1068006,6842,2018-02-19 17:10,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Apparel,Men's Footwear,1,109.1900024,0.159999996,129.9900055,32.75210953,-117.1939087
+1067397,8067,2018-02-10 19:49,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,107.8899994,0.170000002,129.9900055,36.78103638,-76.11266327
+1068270,6888,2018-02-23 13:40,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Golf,Women's Apparel,1,46.5,0.07,50.0,37.3288765,-121.8501511
+1067810,10899,2018-02-16 20:30,PAYMENT,Standard Class,4,Europe,Northern Europe,Suecia,Corporate,Golf,Women's Apparel,1,44.0,0.119999997,50.0,33.04647064,-117.2896729
+1068014,3639,2018-02-19 19:59,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Outdoors,Kids' Golf Clubs,1,327.9899902,0.180000007,399.9899902,33.40329361,-111.9140549
+1068540,5211,2018-02-27 12:15,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Camping & Hiking,1,284.980011,0.050000001,299.980011,40.57960892,-74.43974304
+1067397,8067,2018-02-10 19:49,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Camping & Hiking,1,254.9799957,0.150000006,299.980011,36.78103638,-76.11266327
+1068378,5175,2018-02-25 03:30,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Apparel,Cleats,3,152.9700012,0.150000006,59.99000168,33.97763825,-118.2206879
+1068149,11926,2018-02-21 19:16,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Golf,Shop By Sport,3,113.3700027,0.059999999,39.99000168,44.96070862,-93.16983795
+1066825,9891,2018-02-02 11:25,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Golf,Shop By Sport,3,109.1699982,0.090000004,39.99000168,39.01023865,-77.19711304
+1068540,5211,2018-02-27 12:15,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,4,235.1600037,0.02,59.99000168,40.57960892,-74.43974304
+1068083,5891,2018-02-20 20:09,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Corporate,Footwear,Strength Training,1,359.9899902,0.100000001,399.9899902,36.10035324,-115.2178802
+1067776,619,2018-02-16 08:36,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,129.9900055,0.0,129.9900055,29.77217293,-95.18963623
+1067776,619,2018-02-16 08:36,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,128.6900024,0.01,129.9900055,29.77217293,-95.18963623
+1066775,6553,2018-02-01 17:54,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,42.365345,-87.83589935
+1067776,619,2018-02-16 08:36,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Corporate,Fan Shop,Camping & Hiking,1,245.9799957,0.180000007,299.980011,29.77217293,-95.18963623
+1066775,6553,2018-02-01 17:54,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Corporate,Footwear,Cardio Equipment,2,169.9799957,0.150000006,99.98999786,42.365345,-87.83589935
+1068083,5891,2018-02-20 20:09,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Corporate,Apparel,Cleats,3,158.3699951,0.119999997,59.99000168,36.10035324,-115.2178802
+1068083,5891,2018-02-20 20:09,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Corporate,Golf,Shop By Sport,3,107.9700012,0.100000001,39.99000168,36.10035324,-115.2178802
+1067777,159,2018-02-16 08:57,DEBIT,Second Class,2,Europe,Western Europe,Austria,Corporate,Apparel,Cleats,4,196.7700043,0.180000007,59.99000168,32.64175415,-116.9799118
+1068083,5891,2018-02-20 20:09,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Corporate,Apparel,Cleats,5,248.9600067,0.170000002,59.99000168,36.10035324,-115.2178802
+1067804,10555,2018-02-16 18:24,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Footwear,Strength Training,1,377.9899902,0.059999999,399.9899902,34.18439102,-118.4465179
+1068456,8208,2018-02-26 06:50,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,36.11019898,-81.52600861
+1068033,4756,2018-02-20 02:38,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,123.4899979,0.050000001,129.9900055,40.60237885,-73.95497131
+1068679,9001,2018-03-01 12:57,DEBIT,Standard Class,4,Europe,Northern Europe,Dinamarca,Corporate,Outdoors,Golf Gloves,1,224.9900055,0.25,299.9899902,38.6803894,-120.9727783
+1068233,6525,2018-02-23 00:42,DEBIT,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Outdoors,Golf Gloves,1,299.9899902,0.0,299.9899902,32.71385574,-117.1392975
+1068105,7754,2018-02-21 03:51,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Outdoors,Golf Gloves,1,254.9900055,0.150000006,299.9899902,18.22626114,-66.37058258
+1068086,8733,2018-02-20 21:12,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Outdoors,Golf Gloves,1,239.9900055,0.200000003,299.9899902,18.2110939,-66.37058258
+1068003,8766,2018-02-19 16:07,DEBIT,Standard Class,4,Europe,Northern Europe,Dinamarca,Corporate,Outdoors,Golf Gloves,1,254.9900055,0.150000006,299.9899902,18.26387405,-66.3706131
+1067913,3547,2018-02-18 08:35,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Consumer,Outdoors,Golf Gloves,1,293.9899902,0.02,299.9899902,37.65774155,-122.4140701
+1067852,2949,2018-02-17 11:13,TRANSFER,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Outdoors,Golf Gloves,1,260.9899902,0.129999995,299.9899902,39.95473099,-75.20536804
+1067740,732,2018-02-15 19:59,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Outdoors,Golf Gloves,1,293.9899902,0.02,299.9899902,18.22368431,-66.04929352
+1067361,2023,2018-02-10 07:12,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Outdoors,Golf Shoes,2,134.3999939,0.159999996,80.0,40.70323944,-73.94690704
+1067397,8067,2018-02-10 19:49,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Outdoors,Golf Shoes,1,97.19999695,0.100000001,108.0,36.78103638,-76.11266327
+1066817,10543,2018-02-02 08:37,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Outdoors,Golf Shoes,1,95.04000092,0.119999997,108.0,41.48575592,-81.62372589
+1067065,1073,2018-02-05 23:30,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Outdoors,Golf Shoes,3,297.0,0.01,100.0,18.22351456,-66.37055969
+1066817,10543,2018-02-02 08:37,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Outdoors,Golf Apparel,1,105.5899963,0.119999997,119.9899979,41.48575592,-81.62372589
+1067159,359,2018-02-07 08:26,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Outdoors,Women's Golf Clubs,4,387.9599915,0.029999999,99.98999786,18.24758339,-66.0252533
+1067359,1748,2018-02-10 06:30,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Outdoors,Men's Golf Clubs,1,104.4899979,0.050000001,109.9899979,18.24350929,-66.37060547
+1066838,2040,2018-02-02 15:58,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Consumer,Outdoors,Men's Golf Clubs,1,107.9899979,0.200000003,134.9900055,18.24286842,-66.37050629
+1067019,6535,2018-02-05 07:23,TRANSFER,Second Class,2,Europe,Western Europe,Alemania,Consumer,Outdoors,Men's Golf Clubs,4,363.9599915,0.090000004,99.98999786,18.29764938,-66.37052155
+1066775,6553,2018-02-01 17:54,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Corporate,Outdoors,Men's Golf Clubs,3,260.9700012,0.129999995,99.98999786,42.365345,-87.83589935
+1068754,2424,2018-03-02 15:14,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Consumer,Fan Shop,Water Sports,1,199.9900055,0.0,199.9900055,30.19924736,-81.72353363
+1068754,2424,2018-03-02 15:14,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Consumer,Fan Shop,Water Sports,1,197.9900055,0.01,199.9900055,30.19924736,-81.72353363
+1068727,5880,2018-03-02 05:46,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Water Sports,1,189.9900055,0.050000001,199.9900055,37.34420395,-121.9884415
+1068692,11868,2018-03-01 17:31,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Water Sports,1,149.9900055,0.25,199.9900055,34.45127869,-118.426506
+1068679,9001,2018-03-01 12:57,DEBIT,Standard Class,4,Europe,Northern Europe,Dinamarca,Corporate,Fan Shop,Water Sports,1,195.9900055,0.02,199.9900055,38.6803894,-120.9727783
+1068679,9001,2018-03-01 12:57,DEBIT,Standard Class,4,Europe,Northern Europe,Dinamarca,Corporate,Fan Shop,Water Sports,1,193.9900055,0.029999999,199.9900055,38.6803894,-120.9727783
+1068679,9001,2018-03-01 12:57,DEBIT,Standard Class,4,Europe,Northern Europe,Dinamarca,Corporate,Fan Shop,Water Sports,1,191.9900055,0.039999999,199.9900055,38.6803894,-120.9727783
+1068676,576,2018-03-01 11:54,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Fan Shop,Water Sports,1,188.9900055,0.059999999,199.9900055,29.66386032,-95.6342926
+1068676,576,2018-03-01 11:54,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Fan Shop,Water Sports,1,185.9900055,0.07,199.9900055,29.66386032,-95.6342926
+1068643,3079,2018-03-01 00:21,DEBIT,Standard Class,4,Europe,Southern Europe,España,Consumer,Fan Shop,Water Sports,1,199.9900055,0.0,199.9900055,18.20683861,-66.37060547
+1068536,1231,2018-02-27 10:51,DEBIT,Standard Class,4,Europe,Western Europe,Suiza,Consumer,Fan Shop,Water Sports,1,165.9900055,0.170000002,199.9900055,18.20091629,-66.37052155
+1068503,9830,2018-02-26 23:18,CASH,Same Day,0,Europe,Western Europe,Francia,Home Office,Fan Shop,Water Sports,1,149.9900055,0.25,199.9900055,18.2432785,-66.37052918
+1068473,10584,2018-02-26 12:47,DEBIT,Second Class,2,Europe,Southern Europe,España,Consumer,Fan Shop,Water Sports,1,181.9900055,0.090000004,199.9900055,34.02910996,-118.2830658
+1068449,9844,2018-02-26 04:22,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Fan Shop,Water Sports,1,163.9900055,0.180000007,199.9900055,32.19884491,-111.0877686
+1068438,5710,2018-02-26 00:31,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Water Sports,1,199.9900055,0.0,199.9900055,18.28077507,-66.3706131
+1068421,10619,2018-02-25 18:34,TRANSFER,Second Class,2,Europe,Southern Europe,Italia,Corporate,Fan Shop,Water Sports,1,189.9900055,0.050000001,199.9900055,43.02910233,-78.87342072
+1068397,10438,2018-02-25 10:09,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Water Sports,1,169.9900055,0.150000006,199.9900055,32.84292221,-97.22615814
+1068385,5923,2018-02-25 05:57,TRANSFER,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Water Sports,1,159.9900055,0.200000003,199.9900055,34.12934113,-117.1800232
+1068372,12365,2018-02-25 01:24,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fan Shop,Water Sports,1,199.9900055,0.0,199.9900055,18.28599739,-66.37062836
+1068372,12365,2018-02-25 01:24,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fan Shop,Water Sports,1,197.9900055,0.01,199.9900055,18.28599739,-66.37062836
+1068262,4221,2018-02-23 10:52,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Water Sports,1,197.9900055,0.01,199.9900055,33.96860123,-118.2747421
+1068262,4221,2018-02-23 10:52,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Water Sports,1,195.9900055,0.02,199.9900055,33.96860123,-118.2747421
+1068249,10307,2018-02-23 06:18,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Water Sports,1,189.9900055,0.050000001,199.9900055,36.82581329,-121.6408463
+1068246,3214,2018-02-23 05:15,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Water Sports,1,188.9900055,0.059999999,199.9900055,18.26115418,-66.37059021
+1068160,3334,2018-02-21 23:08,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,189.9900055,0.050000001,199.9900055,43.61513138,-84.60793304
+1068160,3334,2018-02-21 23:08,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,188.9900055,0.059999999,199.9900055,43.61513138,-84.60793304
+1068156,8233,2018-02-21 21:43,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,181.9900055,0.090000004,199.9900055,18.29778481,-66.37062073
+1068134,2029,2018-02-21 14:01,CASH,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Water Sports,1,165.9900055,0.170000002,199.9900055,32.75012589,-117.1374207
+1068105,7754,2018-02-21 03:51,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,185.9900055,0.07,199.9900055,18.22626114,-66.37058258
+1067973,1426,2018-02-19 05:37,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Water Sports,1,193.9900055,0.029999999,199.9900055,33.87186432,-118.2019653
+1067895,6978,2018-02-18 02:17,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,159.9900055,0.200000003,199.9900055,33.96006393,-118.2912903
+1067831,7174,2018-02-17 03:52,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Water Sports,1,175.9900055,0.119999997,199.9900055,38.01280975,-122.1327438
+1067806,6652,2018-02-16 19:06,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Water Sports,1,149.9900055,0.25,199.9900055,37.26375961,-121.8059616
+1067781,1520,2018-02-16 10:21,TRANSFER,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Water Sports,1,191.9900055,0.039999999,199.9900055,18.26523972,-66.37062836
+1067774,4464,2018-02-16 07:54,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Corporate,Fan Shop,Water Sports,1,188.9900055,0.059999999,199.9900055,35.18754196,-101.8676224
+1067748,4168,2018-02-15 22:47,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Water Sports,1,167.9900055,0.159999996,199.9900055,26.16252518,-97.98887634
+1067748,4168,2018-02-15 22:47,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Water Sports,1,165.9900055,0.170000002,199.9900055,26.16252518,-97.98887634
+1067740,732,2018-02-15 19:59,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Water Sports,1,159.9900055,0.200000003,199.9900055,18.22368431,-66.04929352
+1067684,9862,2018-02-15 00:22,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Water Sports,1,188.9900055,0.059999999,199.9900055,33.8859787,-117.8168411
+1067624,9213,2018-02-14 03:20,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Water Sports,1,163.9900055,0.180000007,199.9900055,39.5646553,-87.28941345
+1067610,9,2018-02-13 22:26,PAYMENT,Same Day,0,Europe,Southern Europe,Italia,Consumer,Fan Shop,Water Sports,1,149.9900055,0.25,199.9900055,18.02528,-66.61306763
+1067517,6051,2018-02-12 13:51,DEBIT,Standard Class,4,Europe,Southern Europe,Portugal,Corporate,Fan Shop,Water Sports,1,191.9900055,0.039999999,199.9900055,21.33713913,-158.0259857
+1067410,5764,2018-02-11 00:22,DEBIT,First Class,1,Europe,Western Europe,Austria,Home Office,Fan Shop,Water Sports,1,181.9900055,0.090000004,199.9900055,18.22617531,-66.3706131
+1067410,5764,2018-02-11 00:22,DEBIT,First Class,1,Europe,Western Europe,Austria,Home Office,Fan Shop,Water Sports,1,179.9900055,0.100000001,199.9900055,18.22617531,-66.3706131
+1067407,11789,2018-02-10 23:19,CASH,First Class,1,Europe,Western Europe,Alemania,Consumer,Fan Shop,Water Sports,1,169.9900055,0.150000006,199.9900055,40.41255188,-74.41832733
+1067403,5494,2018-02-10 21:55,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Water Sports,1,165.9900055,0.170000002,199.9900055,34.01664734,-117.7035217
+1067394,6722,2018-02-10 18:46,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Fan Shop,Water Sports,1,149.9900055,0.25,199.9900055,40.50857925,-88.98264313
+1067374,5600,2018-02-10 11:45,PAYMENT,First Class,1,Europe,Western Europe,Francia,Corporate,Fan Shop,Water Sports,1,188.9900055,0.059999999,199.9900055,18.29227638,-66.3706131
+1067373,11759,2018-02-10 11:24,TRANSFER,First Class,1,Europe,Southern Europe,Italia,Consumer,Fan Shop,Water Sports,1,185.9900055,0.07,199.9900055,18.26799583,-66.37055206
+1067348,7183,2018-02-10 02:39,CASH,Same Day,0,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,167.9900055,0.159999996,199.9900055,34.00875855,-117.9636078
+1067308,3411,2018-02-09 12:38,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Water Sports,1,188.9900055,0.059999999,199.9900055,38.83726883,-97.6128006
+1067279,10358,2018-02-09 02:28,TRANSFER,Standard Class,4,Europe,Western Europe,Países Bajos,Home Office,Fan Shop,Water Sports,1,163.9900055,0.180000007,199.9900055,18.2224865,-66.37058258
+1067246,5158,2018-02-08 14:55,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Water Sports,1,181.9900055,0.090000004,199.9900055,40.88479996,-73.86613464
+1067246,5158,2018-02-08 14:55,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Water Sports,1,179.9900055,0.100000001,199.9900055,40.88479996,-73.86613464
+1067203,5539,2018-02-07 23:51,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Consumer,Fan Shop,Water Sports,1,149.9900055,0.25,199.9900055,34.07656479,-117.61409
+1067166,8295,2018-02-07 10:53,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Consumer,Fan Shop,Water Sports,1,188.9900055,0.059999999,199.9900055,18.21246338,-66.37057495
+1067164,12261,2018-02-07 10:11,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,185.9900055,0.07,199.9900055,43.71773911,-87.79103088
+1067164,12261,2018-02-07 10:11,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,181.9900055,0.090000004,199.9900055,43.71773911,-87.79103088
+1067159,359,2018-02-07 08:26,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,179.9900055,0.100000001,199.9900055,18.24758339,-66.0252533
+1067096,9175,2018-02-06 10:22,DEBIT,First Class,1,Europe,Western Europe,Francia,Corporate,Fan Shop,Water Sports,1,175.9900055,0.119999997,199.9900055,42.41482544,-82.9394455
+1067044,4745,2018-02-05 16:08,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Water Sports,1,191.9900055,0.039999999,199.9900055,36.0810051,-86.6870575
+1066979,7998,2018-02-04 17:22,PAYMENT,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Water Sports,1,189.9900055,0.050000001,199.9900055,18.21502686,-66.37050629
+1066948,6231,2018-02-04 06:30,TRANSFER,First Class,1,Europe,Western Europe,Países Bajos,Home Office,Fan Shop,Water Sports,1,179.9900055,0.100000001,199.9900055,26.19086266,-97.69604492
+1066944,601,2018-02-04 05:06,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Fan Shop,Water Sports,1,175.9900055,0.119999997,199.9900055,18.02536392,-66.61303711
+1066803,3544,2018-02-02 03:42,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Water Sports,1,197.9900055,0.01,199.9900055,46.80438995,-100.7311554
+1066743,908,2018-02-01 06:41,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Water Sports,1,149.9900055,0.25,199.9900055,18.22406769,-66.04705048
+1066737,9880,2018-02-01 04:35,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Water Sports,1,197.9900055,0.01,199.9900055,34.10012817,-118.2283325
+1067073,7543,2018-02-06 02:18,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fitness,Soccer,4,239.9700012,0.25,79.98999786,18.22977448,-66.37055206
+1068596,4246,2018-02-28 07:53,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,4,199.1699982,0.170000002,59.99000168,18.27494812,-66.37050629
+1068396,11163,2018-02-25 09:48,DEBIT,Standard Class,4,Europe,Southern Europe,España,Consumer,Footwear,Cardio Equipment,5,454.9500122,0.090000004,99.98999786,18.23706627,-66.37062836
+1068054,4132,2018-02-20 09:59,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,129.9900055,0.0,129.9900055,18.24194908,-66.37056732
+1066850,4253,2018-02-02 20:10,PAYMENT,First Class,1,Europe,Southern Europe,Italia,Consumer,Apparel,Men's Footwear,1,123.4899979,0.050000001,129.9900055,18.21849632,-66.3706131
+1068156,8233,2018-02-21 21:43,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,1,54.59000015,0.090000004,59.99000168,18.29778481,-66.37062073
+1068261,482,2018-02-23 10:31,PAYMENT,First Class,1,Europe,Southern Europe,Italia,Consumer,Golf,Shop By Sport,1,39.99000168,0.0,39.99000168,18.22757721,-66.04562378
+1068054,4132,2018-02-20 09:59,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,1,48.5,0.029999999,50.0,18.24194908,-66.37056732
+1068156,8233,2018-02-21 21:43,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,1,42.0,0.159999996,50.0,18.29778481,-66.37062073
+1068156,8233,2018-02-21 21:43,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Outdoors,Kids' Golf Clubs,1,283.4899902,0.059999999,299.9899902,18.29778481,-66.37062073
+1067742,2793,2018-02-15 20:41,PAYMENT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,3,179.9700012,0.0,59.99000168,18.20897102,-66.37054443
+1068261,482,2018-02-23 10:31,PAYMENT,First Class,1,Europe,Southern Europe,Italia,Consumer,Apparel,Cleats,4,227.9600067,0.050000001,59.99000168,18.22757721,-66.04562378
+1068261,482,2018-02-23 10:31,PAYMENT,First Class,1,Europe,Southern Europe,Italia,Consumer,Footwear,Cardio Equipment,5,494.9500122,0.01,99.98999786,18.22757721,-66.04562378
+1068054,4132,2018-02-20 09:59,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Golf,Shop By Sport,5,185.9499969,0.07,39.99000168,18.24194908,-66.37056732
+1067610,9,2018-02-13 22:26,PAYMENT,Same Day,0,Europe,Southern Europe,Italia,Consumer,Apparel,Cleats,1,284.9899902,0.050000001,299.9899902,18.02528,-66.61306763
+1067792,197,2018-02-16 14:12,PAYMENT,Same Day,0,Europe,Southern Europe,España,Consumer,Apparel,Men's Footwear,1,113.0899963,0.129999995,129.9900055,18.24756241,-66.02526856
+1067792,197,2018-02-16 14:12,PAYMENT,Same Day,0,Europe,Southern Europe,España,Consumer,Apparel,Men's Footwear,1,110.4899979,0.150000006,129.9900055,18.24756241,-66.02526856
+1067394,6722,2018-02-10 18:46,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Apparel,Men's Footwear,1,106.5899963,0.180000007,129.9900055,40.50857925,-88.98264313
+1067394,6722,2018-02-10 18:46,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Golf,Shop By Sport,1,29.98999977,0.25,39.99000168,40.50857925,-88.98264313
+1067394,6722,2018-02-10 18:46,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Outdoors,Kids' Golf Clubs,1,87.29000092,0.029999999,89.98999786,40.50857925,-88.98264313
+1067308,3411,2018-02-09 12:38,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Camping & Hiking,1,251.9799957,0.159999996,299.980011,38.83726883,-97.6128006
+1068610,5200,2018-02-28 12:47,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Corporate,Fitness,Basketball,1,251.9900055,0.159999996,299.9899902,38.9848671,-76.98126221
+1068610,5200,2018-02-28 12:47,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Corporate,Footwear,Cardio Equipment,1,92.98999786,0.07,99.98999786,38.9848671,-76.98126221
+1068157,2678,2018-02-21 22:04,CASH,First Class,1,Europe,Western Europe,Francia,Home Office,Golf,Shop By Sport,2,71.98000336,0.100000001,39.99000168,34.26791382,-118.6712112
+1066788,2537,2018-02-01 22:27,CASH,Same Day,0,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,287.980011,0.039999999,299.980011,33.4926796,-112.2088623
+1066788,2537,2018-02-01 22:27,CASH,Same Day,0,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,284.980011,0.050000001,299.980011,33.4926796,-112.2088623
+1066788,2537,2018-02-01 22:27,CASH,Same Day,0,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,283.480011,0.059999999,299.980011,33.4926796,-112.2088623
+1066788,2537,2018-02-01 22:27,CASH,Same Day,0,Europe,Western Europe,Francia,Home Office,Apparel,Cleats,3,158.3699951,0.119999997,59.99000168,33.4926796,-112.2088623
+1067576,4690,2018-02-13 10:31,CASH,Standard Class,4,Europe,Southern Europe,España,Home Office,Apparel,Men's Footwear,1,124.7900009,0.039999999,129.9900055,36.09841919,-115.1332703
+1067561,11677,2018-02-13 05:16,CASH,Standard Class,4,Europe,Western Europe,Francia,Home Office,Apparel,Men's Footwear,1,110.4899979,0.150000006,129.9900055,33.63859177,-112.0436478
+1067576,4690,2018-02-13 10:31,CASH,Standard Class,4,Europe,Southern Europe,España,Home Office,Fan Shop,Camping & Hiking,1,260.980011,0.129999995,299.980011,36.09841919,-115.1332703
+1067576,4690,2018-02-13 10:31,CASH,Standard Class,4,Europe,Southern Europe,España,Home Office,Fan Shop,Camping & Hiking,1,254.9799957,0.150000006,299.980011,36.09841919,-115.1332703
+1068233,6525,2018-02-23 00:42,DEBIT,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,32.71385574,-117.1392975
+1068233,6525,2018-02-23 00:42,DEBIT,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,124.7900009,0.039999999,129.9900055,32.71385574,-117.1392975
+1068473,10584,2018-02-26 12:47,DEBIT,Second Class,2,Europe,Southern Europe,España,Consumer,Apparel,Men's Footwear,1,97.48999786,0.25,129.9900055,34.02910996,-118.2830658
+1067745,9476,2018-02-15 21:44,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Fan Shop,Camping & Hiking,1,283.480011,0.059999999,299.980011,41.84544373,-88.0118866
+1067648,321,2018-02-14 11:45,DEBIT,Second Class,2,Europe,Southern Europe,España,Consumer,Fan Shop,Camping & Hiking,1,272.980011,0.090000004,299.980011,32.81396866,-96.78915405
+1067648,321,2018-02-14 11:45,DEBIT,Second Class,2,Europe,Southern Europe,España,Consumer,Fan Shop,Camping & Hiking,1,269.980011,0.100000001,299.980011,32.81396866,-96.78915405
+1066919,4599,2018-02-03 20:21,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Golf,Shop By Sport,2,71.98000336,0.100000001,39.99000168,40.75481033,-74.1746521
+1066919,4599,2018-02-03 20:21,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,3,152.9700012,0.150000006,59.99000168,40.75481033,-74.1746521
+1068473,10584,2018-02-26 12:47,DEBIT,Second Class,2,Europe,Southern Europe,España,Consumer,Golf,Women's Apparel,3,141.75,0.059999999,50.0,34.02910996,-118.2830658
+1068473,10584,2018-02-26 12:47,DEBIT,Second Class,2,Europe,Southern Europe,España,Consumer,Golf,Shop By Sport,3,98.37999725,0.180000007,39.99000168,34.02910996,-118.2830658
+1067203,5539,2018-02-07 23:51,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Consumer,Apparel,Cleats,4,239.9600067,0.0,59.99000168,34.07656479,-117.61409
+1066919,4599,2018-02-03 20:21,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,4,203.9700012,0.150000006,59.99000168,40.75481033,-74.1746521
+1068233,6525,2018-02-23 00:42,DEBIT,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,4,194.0,0.029999999,50.0,32.71385574,-117.1392975
+1067203,5539,2018-02-07 23:51,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,4,176.0,0.119999997,50.0,34.07656479,-117.61409
+1067463,5216,2018-02-11 18:56,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Corporate,Footwear,Cardio Equipment,2,163.9799957,0.180000007,99.98999786,18.23713303,-66.37050629
+1067463,5216,2018-02-11 18:56,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Corporate,Apparel,Cleats,2,113.3799973,0.059999999,59.99000168,18.23713303,-66.37050629
+1066743,908,2018-02-01 06:41,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,2,97.0,0.029999999,50.0,18.22406769,-66.04705048
+1067494,2664,2018-02-12 05:48,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Footwear,Cardio Equipment,3,284.9700012,0.050000001,99.98999786,18.23269844,-66.37052918
+1067486,655,2018-02-12 03:00,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Footwear,Cardio Equipment,3,283.4700012,0.059999999,99.98999786,18.2275734,-66.04371643
+1068246,3214,2018-02-23 05:15,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Footwear,Cardio Equipment,5,484.9500122,0.029999999,99.98999786,18.26115418,-66.37059021
+1068003,8766,2018-02-19 16:07,DEBIT,Standard Class,4,Europe,Northern Europe,Dinamarca,Corporate,Footwear,Cardio Equipment,5,449.9599915,0.100000001,99.98999786,18.26387405,-66.3706131
+1068246,3214,2018-02-23 05:15,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Apparel,Cleats,5,293.9500122,0.02,59.99000168,18.26115418,-66.37059021
+1067463,5216,2018-02-11 18:56,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Corporate,Golf,Shop By Sport,5,191.9499969,0.039999999,39.99000168,18.23713303,-66.37050629
+1067494,2664,2018-02-12 05:48,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,5,207.5,0.170000002,50.0,18.23269844,-66.37052918
+1067374,5600,2018-02-10 11:45,PAYMENT,First Class,1,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,122.8399963,0.059999999,129.9900055,18.29227638,-66.3706131
+1067374,5600,2018-02-10 11:45,PAYMENT,First Class,1,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,4,237.5599976,0.01,59.99000168,18.29227638,-66.3706131
+1067374,5600,2018-02-10 11:45,PAYMENT,First Class,1,Europe,Western Europe,Francia,Corporate,Golf,Women's Apparel,5,217.5,0.129999995,50.0,18.29227638,-66.3706131
+1068680,3636,2018-03-01 13:18,PAYMENT,Same Day,0,Europe,Western Europe,Países Bajos,Corporate,Fan Shop,Camping & Hiking,1,251.9799957,0.159999996,299.980011,18.22459602,-66.37060547
+1067613,10620,2018-02-13 23:29,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,18.2719574,-66.37052918
+1067760,11023,2018-02-16 02:59,PAYMENT,Second Class,2,Europe,Southern Europe,Italia,Corporate,Golf,Women's Apparel,1,41.0,0.180000007,50.0,18.29253578,-66.37062073
+1067760,11023,2018-02-16 02:59,PAYMENT,Second Class,2,Europe,Southern Europe,Italia,Corporate,Outdoors,Kids' Golf Clubs,1,359.9899902,0.100000001,399.9899902,18.29253578,-66.37062073
+1067760,11023,2018-02-16 02:59,PAYMENT,Second Class,2,Europe,Southern Europe,Italia,Corporate,Fan Shop,Camping & Hiking,1,296.980011,0.01,299.980011,18.29253578,-66.37062073
+1068378,5175,2018-02-25 03:30,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Golf,Women's Apparel,5,212.5,0.150000006,50.0,33.97763825,-118.2206879
+1067232,5944,2018-02-08 10:00,TRANSFER,First Class,1,Europe,Southern Europe,Italia,Corporate,Fan Shop,Camping & Hiking,1,269.980011,0.100000001,299.980011,40.7465477,-73.87735748
+1067774,4464,2018-02-16 07:54,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,35.18754196,-101.8676224
+1067774,4464,2018-02-16 07:54,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,35.18754196,-101.8676224
+1067774,4464,2018-02-16 07:54,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Corporate,Golf,Women's Apparel,1,43.5,0.129999995,50.0,35.18754196,-101.8676224
+1067232,5944,2018-02-08 10:00,TRANSFER,First Class,1,Europe,Southern Europe,Italia,Corporate,Golf,Women's Apparel,2,88.0,0.119999997,50.0,40.7465477,-73.87735748
+1068253,12100,2018-02-23 07:42,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Corporate,Footwear,Cardio Equipment,1,95.98999786,0.039999999,99.98999786,41.8947525,-87.74337769
+1068253,12100,2018-02-23 07:42,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,113.0899963,0.129999995,129.9900055,41.8947525,-87.74337769
+1067936,4012,2018-02-18 16:39,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,129.9900055,0.0,129.9900055,34.0256691,-84.35742188
+1067936,4012,2018-02-18 16:39,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,97.48999786,0.25,129.9900055,34.0256691,-84.35742188
+1067936,4012,2018-02-18 16:39,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Corporate,Golf,Shop By Sport,1,35.18999863,0.119999997,39.99000168,34.0256691,-84.35742188
+1068421,10619,2018-02-25 18:34,TRANSFER,Second Class,2,Europe,Southern Europe,Italia,Corporate,Apparel,Men's Footwear,1,97.48999786,0.25,129.9900055,43.02910233,-78.87342072
+1068421,10619,2018-02-25 18:34,TRANSFER,Second Class,2,Europe,Southern Europe,Italia,Corporate,Golf,Women's Apparel,1,49.0,0.02,50.0,43.02910233,-78.87342072
+1066923,11828,2018-02-03 21:45,TRANSFER,Second Class,2,Europe,Western Europe,Países Bajos,Corporate,Golf,Shop By Sport,1,33.18999863,0.170000002,39.99000168,41.436409,-81.70665741
+1068421,10619,2018-02-25 18:34,TRANSFER,Second Class,2,Europe,Southern Europe,Italia,Corporate,Fan Shop,Camping & Hiking,1,260.980011,0.129999995,299.980011,43.02910233,-78.87342072
+1068524,2202,2018-02-27 06:39,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Water Sports,1,293.9899902,0.159999996,349.9899902,32.78041458,-96.60680389
+1068396,11163,2018-02-25 09:48,DEBIT,Standard Class,4,Europe,Southern Europe,España,Consumer,Fan Shop,Water Sports,1,339.4899902,0.029999999,349.9899902,18.23706627,-66.37062836
+1068300,457,2018-02-24 00:10,DEBIT,First Class,1,Europe,Southern Europe,Italia,Home Office,Fan Shop,Water Sports,1,332.4899902,0.050000001,349.9899902,32.83679962,-116.9842072
+1068166,12418,2018-02-22 01:14,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Water Sports,1,293.9899902,0.159999996,349.9899902,18.28027535,-66.37059784
+1067865,10974,2018-02-17 15:46,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Water Sports,1,339.4899902,0.029999999,349.9899902,39.81664658,-74.98467255
+1067777,159,2018-02-16 08:57,DEBIT,Second Class,2,Europe,Western Europe,Austria,Corporate,Fan Shop,Water Sports,1,332.4899902,0.050000001,349.9899902,32.64175415,-116.9799118
+1067606,1207,2018-02-13 21:02,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Consumer,Fan Shop,Water Sports,1,307.9899902,0.119999997,349.9899902,33.98986816,-117.820282
+1067463,5216,2018-02-11 18:56,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Corporate,Fan Shop,Water Sports,1,297.4899902,0.150000006,349.9899902,18.23713303,-66.37050629
+1068778,986,2018-03-02 23:38,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Fan Shop,Indoor/Outdoor Games,3,141.6900024,0.059999999,49.97999954,18.22757721,-66.04453278
+1068726,8817,2018-03-02 05:25,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Fan Shop,Indoor/Outdoor Games,4,173.9299927,0.129999995,49.97999954,34.23071671,-118.5709991
+1068726,8817,2018-03-02 05:25,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Fan Shop,Indoor/Outdoor Games,5,217.4100037,0.129999995,49.97999954,34.23071671,-118.5709991
+1068715,12034,2018-03-02 01:34,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Indoor/Outdoor Games,5,212.4199982,0.150000006,49.97999954,34.26791382,-118.6712112
+1068715,12034,2018-03-02 01:34,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Indoor/Outdoor Games,5,209.9199982,0.159999996,49.97999954,34.26791382,-118.6712112
+1068711,543,2018-03-02 00:10,DEBIT,First Class,1,Europe,Southern Europe,España,Home Office,Fan Shop,Indoor/Outdoor Games,5,204.9199982,0.180000007,49.97999954,35.52151108,-77.44495392
+1068643,3079,2018-03-01 00:21,DEBIT,Standard Class,4,Europe,Southern Europe,España,Consumer,Fan Shop,Indoor/Outdoor Games,2,82.97000122,0.170000002,49.97999954,18.20683861,-66.37060547
+1068643,3079,2018-03-01 00:21,DEBIT,Standard Class,4,Europe,Southern Europe,España,Consumer,Fan Shop,Indoor/Outdoor Games,2,81.97000122,0.180000007,49.97999954,18.20683861,-66.37060547
+1068642,6049,2018-02-28 23:59,CASH,Standard Class,4,Europe,Southern Europe,España,Consumer,Fan Shop,Indoor/Outdoor Games,3,131.9499969,0.119999997,49.97999954,38.80710983,-90.29780579
+1068625,1765,2018-02-28 18:02,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Indoor/Outdoor Games,2,79.97000122,0.200000003,49.97999954,40.60320664,-73.99624634
+1068610,5200,2018-02-28 12:47,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Corporate,Fan Shop,Indoor/Outdoor Games,5,247.3999939,0.01,49.97999954,38.9848671,-76.98126221
+1068602,10412,2018-02-28 09:59,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,3,130.4499969,0.129999995,49.97999954,18.44484711,-66.38641357
+1068596,4246,2018-02-28 07:53,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,5,242.3999939,0.029999999,49.97999954,18.27494812,-66.37050629
+1068591,8704,2018-02-28 06:07,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,3,127.4499969,0.150000006,49.97999954,18.21791649,-66.37062073
+1068584,6129,2018-02-28 03:40,TRANSFER,Second Class,2,Europe,Western Europe,Alemania,Home Office,Fan Shop,Indoor/Outdoor Games,1,43.97999954,0.119999997,49.97999954,37.30478287,-120.4830017
+1068547,8457,2018-02-27 14:43,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Indoor/Outdoor Games,2,95.95999908,0.039999999,49.97999954,35.26700592,-119.0650787
+1068530,7019,2018-02-27 08:45,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,4,195.9199982,0.02,49.97999954,34.40565872,-117.4170456
+1068520,12309,2018-02-27 05:15,DEBIT,Standard Class,4,Europe,Western Europe,Austria,Consumer,Fan Shop,Indoor/Outdoor Games,5,224.9100037,0.100000001,49.97999954,41.90405655,-87.63127899
+1068501,2394,2018-02-26 22:36,DEBIT,Same Day,0,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Indoor/Outdoor Games,2,94.45999908,0.059999999,49.97999954,40.73192978,-73.8688736
+1068500,3459,2018-02-26 22:15,DEBIT,Same Day,0,Europe,Southern Europe,España,Corporate,Fan Shop,Indoor/Outdoor Games,4,193.9199982,0.029999999,49.97999954,41.85544205,-87.62918854
+1068500,3459,2018-02-26 22:15,DEBIT,Same Day,0,Europe,Southern Europe,España,Corporate,Fan Shop,Indoor/Outdoor Games,1,39.97999954,0.200000003,49.97999954,41.85544205,-87.62918854
+1068456,8208,2018-02-26 06:50,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Indoor/Outdoor Games,4,189.9199982,0.050000001,49.97999954,36.11019898,-81.52600861
+1068454,9297,2018-02-26 06:08,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Indoor/Outdoor Games,1,49.47999954,0.01,49.97999954,37.55712128,-121.9916382
+1068450,10194,2018-02-26 04:44,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Indoor/Outdoor Games,5,219.9100037,0.119999997,49.97999954,43.21662521,-75.45603943
+1068432,2339,2018-02-25 22:25,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Fan Shop,Indoor/Outdoor Games,4,185.9299927,0.07,49.97999954,18.28203011,-66.37054443
+1068428,3471,2018-02-25 21:01,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,1,47.47999954,0.050000001,49.97999954,41.63562393,-70.93080139
+1068428,3471,2018-02-25 21:01,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,3,122.9499969,0.180000007,49.97999954,41.63562393,-70.93080139
+1068420,1550,2018-02-25 18:13,CASH,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Fan Shop,Indoor/Outdoor Games,4,179.9299927,0.100000001,49.97999954,18.23429298,-66.3706131
+1068418,2804,2018-02-25 17:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,2,83.97000122,0.159999996,49.97999954,18.27165794,-66.37052155
+1068418,2804,2018-02-25 17:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,2,82.97000122,0.170000002,49.97999954,18.27165794,-66.37052155
+1068412,9669,2018-02-25 15:25,TRANSFER,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Fan Shop,Indoor/Outdoor Games,1,47.22999954,0.059999999,49.97999954,41.49111939,-81.73163605
+1068397,10438,2018-02-25 10:09,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Indoor/Outdoor Games,3,119.9499969,0.200000003,49.97999954,32.84292221,-97.22615814
+1068385,5923,2018-02-25 05:57,TRANSFER,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Indoor/Outdoor Games,1,46.47999954,0.07,49.97999954,34.12934113,-117.1800232
+1068378,5175,2018-02-25 03:30,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Indoor/Outdoor Games,3,112.4599991,0.25,49.97999954,33.97763825,-118.2206879
+1068335,11127,2018-02-24 12:26,DEBIT,Standard Class,4,Europe,Western Europe,Bélgica,Corporate,Fan Shop,Indoor/Outdoor Games,2,74.97000122,0.25,49.97999954,18.28275681,-66.37052918
+1068315,6959,2018-02-24 05:26,DEBIT,First Class,1,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,5,187.4299927,0.25,49.97999954,39.35150528,-84.54999542
+1068300,457,2018-02-24 00:10,DEBIT,First Class,1,Europe,Southern Europe,Italia,Home Office,Fan Shop,Indoor/Outdoor Games,2,98.95999908,0.01,49.97999954,32.83679962,-116.9842072
+1068261,482,2018-02-23 10:31,PAYMENT,First Class,1,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,3,143.9400024,0.039999999,49.97999954,18.22757721,-66.04562378
+1068249,10307,2018-02-23 06:18,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,3,142.4400024,0.050000001,49.97999954,36.82581329,-121.6408463
+1068178,6248,2018-02-22 05:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,4,195.9199982,0.02,49.97999954,37.58462524,-122.0175552
+1068166,12418,2018-02-22 01:14,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Indoor/Outdoor Games,5,232.4100037,0.07,49.97999954,18.28027535,-66.37059784
+1068157,2678,2018-02-21 22:04,CASH,First Class,1,Europe,Western Europe,Francia,Home Office,Fan Shop,Indoor/Outdoor Games,3,130.4499969,0.129999995,49.97999954,34.26791382,-118.6712112
+1068149,11926,2018-02-21 19:16,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Indoor/Outdoor Games,3,127.4499969,0.150000006,49.97999954,44.96070862,-93.16983795
+1068135,254,2018-02-21 14:22,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,2,86.97000122,0.129999995,49.97999954,31.09787178,-99.80877686
+1068086,8733,2018-02-20 21:12,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,5,217.4100037,0.129999995,49.97999954,18.2110939,-66.37058258
+1068030,7696,2018-02-20 01:35,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Indoor/Outdoor Games,1,48.97999954,0.02,49.97999954,18.22489166,-66.37058258
+1068010,7095,2018-02-19 18:34,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,4,149.9400024,0.25,49.97999954,18.29473877,-66.37059021
+1068003,8766,2018-02-19 16:07,DEBIT,Standard Class,4,Europe,Northern Europe,Dinamarca,Corporate,Fan Shop,Indoor/Outdoor Games,5,207.4199982,0.170000002,49.97999954,18.26387405,-66.3706131
+1067961,3532,2018-02-19 01:24,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,5,187.4299927,0.25,49.97999954,18.24504852,-66.3705368
+1067936,4012,2018-02-18 16:39,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Corporate,Fan Shop,Indoor/Outdoor Games,4,193.9199982,0.029999999,49.97999954,34.0256691,-84.35742188
+1067899,11789,2018-02-18 03:41,TRANSFER,First Class,1,Europe,Southern Europe,España,Consumer,Fan Shop,Indoor/Outdoor Games,4,189.9199982,0.050000001,49.97999954,40.41255188,-74.41832733
+1067899,11789,2018-02-18 03:41,TRANSFER,First Class,1,Europe,Southern Europe,España,Consumer,Fan Shop,Indoor/Outdoor Games,2,84.97000122,0.150000006,49.97999954,40.41255188,-74.41832733
+1067895,6978,2018-02-18 02:17,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,5,247.3999939,0.01,49.97999954,33.96006393,-118.2912903
+1067895,6978,2018-02-18 02:17,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,1,44.97999954,0.100000001,49.97999954,33.96006393,-118.2912903
+1067892,3182,2018-02-18 01:14,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Home Office,Fan Shop,Indoor/Outdoor Games,5,244.8999939,0.02,49.97999954,18.26268196,-66.37049866
+1067889,5493,2018-02-18 00:11,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Fan Shop,Indoor/Outdoor Games,5,242.3999939,0.029999999,49.97999954,40.70602036,-74.08685303
+1067854,2356,2018-02-17 11:55,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Indoor/Outdoor Games,3,139.4400024,0.07,49.97999954,40.32811356,-79.70446014
+1067804,10555,2018-02-16 18:24,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Indoor/Outdoor Games,3,122.9499969,0.180000007,49.97999954,34.18439102,-118.4465179
+1067760,11023,2018-02-16 02:59,PAYMENT,Second Class,2,Europe,Southern Europe,Italia,Corporate,Fan Shop,Indoor/Outdoor Games,5,236.1600037,0.059999999,49.97999954,18.29253578,-66.37062073
+1067753,1566,2018-02-16 00:32,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Fan Shop,Indoor/Outdoor Games,2,74.97000122,0.25,49.97999954,18.27092362,-66.37060547
+1067753,1566,2018-02-16 00:32,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Fan Shop,Indoor/Outdoor Games,2,99.95999908,0.0,49.97999954,18.27092362,-66.37060547
+1067738,1817,2018-02-15 19:17,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Home Office,Fan Shop,Indoor/Outdoor Games,1,47.97999954,0.039999999,49.97999954,38.79660034,-90.34640503
+1067702,8802,2018-02-15 06:40,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,4,163.9299927,0.180000007,49.97999954,35.18754196,-101.8676224
+1067692,4025,2018-02-15 03:10,CASH,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Indoor/Outdoor Games,5,219.9100037,0.119999997,49.97999954,34.01664734,-117.7035217
+1067684,9862,2018-02-15 00:22,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Indoor/Outdoor Games,4,149.9400024,0.25,49.97999954,33.8859787,-117.8168411
+1067656,11889,2018-02-14 14:33,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,3,146.9400024,0.02,49.97999954,18.25295067,-66.37059784
+1067648,321,2018-02-14 11:45,DEBIT,Second Class,2,Europe,Southern Europe,España,Consumer,Fan Shop,Indoor/Outdoor Games,2,96.95999908,0.029999999,49.97999954,32.81396866,-96.78915405
+1067642,2664,2018-02-14 09:39,TRANSFER,Second Class,2,Europe,Southern Europe,Italia,Corporate,Fan Shop,Indoor/Outdoor Games,1,46.47999954,0.07,49.97999954,18.23269844,-66.37052918
+1067606,1207,2018-02-13 21:02,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,2,89.95999908,0.100000001,49.97999954,33.98986816,-117.820282
+1067606,1207,2018-02-13 21:02,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,2,87.95999908,0.119999997,49.97999954,33.98986816,-117.820282
+1067589,8041,2018-02-13 15:05,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Indoor/Outdoor Games,4,189.9199982,0.050000001,49.97999954,18.22989082,-66.37050629
+1067576,4690,2018-02-13 10:31,CASH,Standard Class,4,Europe,Southern Europe,España,Home Office,Fan Shop,Indoor/Outdoor Games,5,207.4199982,0.170000002,49.97999954,36.09841919,-115.1332703
+1067556,11199,2018-02-13 03:31,TRANSFER,First Class,1,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,3,136.4499969,0.090000004,49.97999954,18.25443459,-66.37056732
+1067548,5426,2018-02-13 00:43,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Fan Shop,Indoor/Outdoor Games,3,134.9499969,0.100000001,49.97999954,38.00168991,-121.8279724
+1067533,3394,2018-02-12 19:28,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,1,42.47999954,0.150000006,49.97999954,41.89527512,-87.73571014
+1067526,7050,2018-02-12 17:00,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,3,130.4499969,0.129999995,49.97999954,36.06955338,-119.0176849
+1067506,8091,2018-02-12 10:00,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,1,41.97999954,0.159999996,49.97999954,18.24099159,-66.3706131
+1067506,8091,2018-02-12 10:00,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,4,179.9299927,0.100000001,49.97999954,18.24099159,-66.3706131
+1067494,2664,2018-02-12 05:48,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Indoor/Outdoor Games,2,74.97000122,0.25,49.97999954,18.23269844,-66.37052918
+1067428,8177,2018-02-11 06:40,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,4,167.9299927,0.159999996,49.97999954,33.45198822,-112.1262131
+1067428,8177,2018-02-11 06:40,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,1,49.47999954,0.01,49.97999954,33.45198822,-112.1262131
+1067403,5494,2018-02-10 21:55,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Indoor/Outdoor Games,4,163.9299927,0.180000007,49.97999954,34.01664734,-117.7035217
+1067397,8067,2018-02-10 19:49,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Indoor/Outdoor Games,2,94.95999908,0.050000001,49.97999954,36.78103638,-76.11266327
+1067314,3186,2018-02-09 14:44,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Indoor/Outdoor Games,4,193.9199982,0.029999999,49.97999954,18.26092339,-66.3706131
+1067296,7334,2018-02-09 08:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,1,46.47999954,0.07,49.97999954,18.27061081,-66.3706131
+1067129,6804,2018-02-06 21:55,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Indoor/Outdoor Games,2,99.95999908,0.0,49.97999954,18.23661804,-66.37058258
+1067129,6804,2018-02-06 21:55,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Indoor/Outdoor Games,1,37.49000168,0.25,49.97999954,18.23661804,-66.37058258
+1067125,11068,2018-02-06 20:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,2,98.95999908,0.01,49.97999954,40.1901207,-105.1010666
+1067096,9175,2018-02-06 10:22,DEBIT,First Class,1,Europe,Western Europe,Francia,Corporate,Fan Shop,Indoor/Outdoor Games,4,165.9299927,0.170000002,49.97999954,42.41482544,-82.9394455
+1067081,4113,2018-02-06 05:06,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Indoor/Outdoor Games,4,149.9400024,0.25,49.97999954,35.76636124,-78.78697205
+1067073,7543,2018-02-06 02:18,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,2,97.95999908,0.02,49.97999954,18.22977448,-66.37055206
+1067070,3495,2018-02-06 01:15,TRANSFER,Standard Class,4,Europe,Northern Europe,Irlanda,Consumer,Fan Shop,Indoor/Outdoor Games,1,47.97999954,0.039999999,49.97999954,28.60344505,-81.31519318
+1067056,4491,2018-02-05 20:21,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,5,219.9100037,0.119999997,49.97999954,40.74718475,-73.87696838
+1067032,12205,2018-02-05 11:56,TRANSFER,Standard Class,4,Europe,Western Europe,Austria,Corporate,Fan Shop,Indoor/Outdoor Games,1,47.47999954,0.050000001,49.97999954,41.89603806,-87.67301941
+1067029,4707,2018-02-05 10:53,CASH,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Indoor/Outdoor Games,1,47.22999954,0.059999999,49.97999954,41.82725143,-87.77909851
+1067024,9666,2018-02-05 09:08,CASH,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,4,197.9199982,0.01,49.97999954,30.62625504,-96.34488678
+1066994,549,2018-02-04 22:37,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Indoor/Outdoor Games,1,45.47999954,0.090000004,49.97999954,29.60190392,-95.60971832
+1066994,549,2018-02-04 22:37,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Indoor/Outdoor Games,1,44.97999954,0.100000001,49.97999954,29.60190392,-95.60971832
+1066993,898,2018-02-04 22:16,PAYMENT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Indoor/Outdoor Games,4,193.9199982,0.029999999,49.97999954,28.08182716,-82.46191406
+1066979,7998,2018-02-04 17:22,PAYMENT,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,1,43.47999954,0.129999995,49.97999954,18.21502686,-66.37050629
+1066939,10421,2018-02-04 03:21,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Indoor/Outdoor Games,5,207.4199982,0.170000002,49.97999954,18.29521179,-66.37049866
+1066919,4599,2018-02-03 20:21,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,3,122.9499969,0.180000007,49.97999954,40.75481033,-74.1746521
+1066919,4599,2018-02-03 20:21,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,1,41.97999954,0.159999996,49.97999954,40.75481033,-74.1746521
+1066875,9456,2018-02-03 04:56,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,5,249.8999939,0.0,49.97999954,40.68805313,-73.82411957
+1066869,2828,2018-02-03 02:50,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Indoor/Outdoor Games,5,247.3999939,0.01,49.97999954,33.70921326,-117.9488144
+1066850,4253,2018-02-02 20:10,PAYMENT,First Class,1,Europe,Southern Europe,Italia,Consumer,Fan Shop,Indoor/Outdoor Games,3,145.4400024,0.029999999,49.97999954,18.21849632,-66.3706131
+1066841,5069,2018-02-02 17:01,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Indoor/Outdoor Games,5,239.8999939,0.039999999,49.97999954,25.82259941,-80.2803421
+1066841,5069,2018-02-02 17:01,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Indoor/Outdoor Games,2,97.95999908,0.02,49.97999954,25.82259941,-80.2803421
+1066838,2040,2018-02-02 15:58,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,2,96.95999908,0.029999999,49.97999954,18.24286842,-66.37050629
+1066825,9891,2018-02-02 11:25,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Indoor/Outdoor Games,1,37.49000168,0.25,49.97999954,39.01023865,-77.19711304
+1066823,10906,2018-02-02 10:43,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Fan Shop,Indoor/Outdoor Games,5,237.4100037,0.050000001,49.97999954,18.20144272,-66.37057495
+1066782,2375,2018-02-01 20:21,DEBIT,Same Day,0,Europe,Western Europe,Alemania,Consumer,Fan Shop,Indoor/Outdoor Games,5,227.4100037,0.090000004,49.97999954,40.87185669,-73.86618805
+1066766,4114,2018-02-01 14:45,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Indoor/Outdoor Games,4,197.9199982,0.01,49.97999954,18.22067261,-66.37055206
+1066747,8786,2018-02-01 08:05,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Indoor/Outdoor Games,3,134.9499969,0.100000001,49.97999954,33.90319061,-118.2131882
+1066747,8786,2018-02-01 08:05,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Indoor/Outdoor Games,1,47.47999954,0.050000001,49.97999954,33.90319061,-118.2131882
+1067203,5539,2018-02-07 23:51,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,5,217.5,0.129999995,50.0,34.07656479,-117.61409
+1067734,10261,2018-02-15 17:53,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Footwear,Strength Training,1,335.9899902,0.159999996,399.9899902,40.70177841,-73.80841827
+1067702,8802,2018-02-15 06:40,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,1,59.99000168,0.0,59.99000168,35.18754196,-101.8676224
+1068450,10194,2018-02-26 04:44,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,124.7900009,0.039999999,129.9900055,43.21662521,-75.45603943
+1067206,4803,2018-02-08 00:54,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,123.4899979,0.050000001,129.9900055,34.11436462,-118.192482
+1067906,2615,2018-02-18 06:08,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,123.4899979,0.050000001,129.9900055,33.77404404,-117.9734497
+1068530,7019,2018-02-27 08:45,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,122.8399963,0.059999999,129.9900055,34.40565872,-117.4170456
+1068692,11868,2018-03-01 17:31,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,113.0899963,0.129999995,129.9900055,34.45127869,-118.426506
+1067702,8802,2018-02-15 06:40,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,110.4899979,0.150000006,129.9900055,35.18754196,-101.8676224
+1067978,11901,2018-02-19 07:22,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,1,248.9900055,0.170000002,299.9899902,38.55750656,-90.2736969
+1067056,4491,2018-02-05 20:21,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Apparel,Cleats,1,44.99000168,0.25,59.99000168,40.74718475,-73.87696838
+1067734,10261,2018-02-15 17:53,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Outdoors,Kids' Golf Clubs,1,290.9899902,0.029999999,299.9899902,40.70177841,-73.80841827
+1068530,7019,2018-02-27 08:45,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Outdoors,Kids' Golf Clubs,1,272.9899902,0.090000004,299.9899902,34.40565872,-117.4170456
+1067978,11901,2018-02-19 07:22,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Outdoors,Kids' Golf Clubs,1,251.9900055,0.159999996,299.9899902,38.55750656,-90.2736969
+1067734,10261,2018-02-15 17:53,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Outdoors,Kids' Golf Clubs,1,331.9899902,0.170000002,399.9899902,40.70177841,-73.80841827
+1066998,9466,2018-02-05 00:02,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Camping & Hiking,1,287.980011,0.039999999,299.980011,35.21362686,-89.82608032
+1067734,10261,2018-02-15 17:53,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Camping & Hiking,1,263.980011,0.119999997,299.980011,40.70177841,-73.80841827
+1068478,11716,2018-02-26 14:32,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Consumer,Golf,Shop By Sport,1,33.99000168,0.150000006,39.99000168,40.84365463,-111.8795013
+1066923,11828,2018-02-03 21:45,TRANSFER,Second Class,2,Europe,Western Europe,Países Bajos,Corporate,Footwear,Cardio Equipment,3,278.9700012,0.07,99.98999786,41.436409,-81.70665741
+1068397,10438,2018-02-25 10:09,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Corporate,Fitness,Basketball,1,299.9899902,0.0,299.9899902,32.84292221,-97.22615814
+1068547,8457,2018-02-27 14:43,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,1,58.18999863,0.029999999,59.99000168,35.26700592,-119.0650787
+1067803,2974,2018-02-16 18:03,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Apparel,Men's Footwear,1,123.4899979,0.050000001,129.9900055,41.52561569,-88.40119934
+1067752,1168,2018-02-16 00:11,TRANSFER,Standard Class,4,Europe,Western Europe,Austria,Corporate,Apparel,Men's Footwear,1,109.1900024,0.159999996,129.9900055,26.28962517,-98.21530914
+1068547,8457,2018-02-27 14:43,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,97.48999786,0.25,129.9900055,35.26700592,-119.0650787
+1067318,3850,2018-02-09 16:08,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,31.65174103,-106.2676239
+1067032,12205,2018-02-05 11:56,TRANSFER,Standard Class,4,Europe,Western Europe,Austria,Corporate,Apparel,Men's Footwear,1,124.7900009,0.039999999,129.9900055,41.89603806,-87.67301941
+1067032,12205,2018-02-05 11:56,TRANSFER,Standard Class,4,Europe,Western Europe,Austria,Corporate,Apparel,Men's Footwear,1,123.4899979,0.050000001,129.9900055,41.89603806,-87.67301941
+1067633,10155,2018-02-14 06:30,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,1,56.68999863,0.059999999,59.99000168,41.86906815,-71.39208221
+1067768,3628,2018-02-16 05:47,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,120.8899994,0.07,129.9900055,42.01158905,-88.2883606
+1067318,3850,2018-02-09 16:08,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Camping & Hiking,1,269.980011,0.100000001,299.980011,31.65174103,-106.2676239
+1067032,12205,2018-02-05 11:56,TRANSFER,Standard Class,4,Europe,Western Europe,Austria,Corporate,Fan Shop,Camping & Hiking,1,245.9799957,0.180000007,299.980011,41.89603806,-87.67301941
+1066841,5069,2018-02-02 17:01,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,116.9899979,0.100000001,129.9900055,25.82259941,-80.2803421
+1067752,1168,2018-02-16 00:11,TRANSFER,Standard Class,4,Europe,Western Europe,Austria,Corporate,Apparel,Cleats,2,89.98999786,0.25,59.99000168,26.28962517,-98.21530914
+1067057,3120,2018-02-05 20:42,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Footwear,Cardio Equipment,2,159.9799957,0.200000003,99.98999786,39.68975067,-105.0245895
+1067817,8643,2018-02-16 22:57,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,2,104.3799973,0.129999995,59.99000168,34.03303146,-117.6386414
+1067318,3850,2018-02-09 16:08,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Golf,Women's Apparel,2,95.0,0.050000001,50.0,31.65174103,-106.2676239
+1068178,6248,2018-02-22 05:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Golf,Women's Apparel,1,42.5,0.150000006,50.0,37.58462524,-122.0175552
+1068160,3334,2018-02-21 23:08,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Outdoors,Kids' Golf Clubs,1,379.9899902,0.050000001,399.9899902,43.61513138,-84.60793304
+1068748,11421,2018-03-02 13:08,PAYMENT,Standard Class,4,Europe,Western Europe,Austria,Consumer,Outdoors,Kids' Golf Clubs,1,527.9899902,0.119999997,599.9899902,29.98578072,-90.06645203
+1067125,11068,2018-02-06 20:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Camping & Hiking,1,260.980011,0.129999995,299.980011,40.1901207,-105.1010666
+1067125,11068,2018-02-06 20:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Camping & Hiking,1,254.9799957,0.150000006,299.980011,40.1901207,-105.1010666
+1068178,6248,2018-02-22 05:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Footwear,Cardio Equipment,2,181.9799957,0.090000004,99.98999786,37.58462524,-122.0175552
+1068359,11512,2018-02-24 20:51,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,2,107.9800034,0.100000001,59.99000168,35.1934967,-89.84670258
+1068470,3270,2018-02-26 11:44,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,2,89.98999786,0.25,59.99000168,32.68085861,-117.108902
+1067613,10620,2018-02-13 23:29,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Golf,Women's Apparel,5,227.5,0.090000004,50.0,18.2719574,-66.37052918
+1067074,477,2018-02-06 02:39,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Outdoors,Kids' Golf Clubs,1,163.9900055,0.180000007,199.9900055,18.217659,-66.04374695
+1067074,477,2018-02-06 02:39,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,5,284.9500122,0.050000001,59.99000168,18.217659,-66.04374695
+1068442,11724,2018-02-26 01:55,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,118.2900009,0.090000004,129.9900055,18.27218819,-66.37051392
+1067194,7644,2018-02-07 20:42,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Corporate,Fan Shop,Camping & Hiking,1,224.9900055,0.25,299.980011,18.21115875,-66.37060547
+1068692,11868,2018-03-01 17:31,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Footwear,Cardio Equipment,2,195.9799957,0.02,99.98999786,34.45127869,-118.426506
+1068284,775,2018-02-23 18:34,DEBIT,Standard Class,4,Europe,Southern Europe,Portugal,Consumer,Footwear,Cardio Equipment,2,191.9799957,0.039999999,99.98999786,30.62633896,-96.34606934
+1067206,4803,2018-02-08 00:54,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,2,111.5800018,0.07,59.99000168,34.11436462,-118.192482
+1068284,775,2018-02-23 18:34,DEBIT,Standard Class,4,Europe,Southern Europe,Portugal,Consumer,Golf,Women's Apparel,2,95.0,0.050000001,50.0,30.62633896,-96.34606934
+1067978,11901,2018-02-19 07:22,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,2,94.5,0.059999999,50.0,38.55750656,-90.2736969
+1068692,11868,2018-03-01 17:31,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,2,91.0,0.090000004,50.0,34.45127869,-118.426506
+1067164,12261,2018-02-07 10:11,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,2,83.0,0.170000002,50.0,43.71773911,-87.79103088
+1068450,10194,2018-02-26 04:44,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Shop By Sport,2,65.58000183,0.180000007,39.99000168,43.21662521,-75.45603943
+1068711,543,2018-03-02 00:10,DEBIT,First Class,1,Europe,Southern Europe,España,Home Office,Footwear,Fitness Accessories,1,497.9899902,0.170000002,599.9899902,35.52151108,-77.44495392
+1066994,549,2018-02-04 22:37,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Men's Footwear,1,128.6900024,0.01,129.9900055,29.60190392,-95.60971832
+1068569,2755,2018-02-27 22:25,DEBIT,First Class,1,Europe,Western Europe,Francia,Home Office,Apparel,Cleats,1,296.9899902,0.01,299.9899902,40.1901207,-105.1010666
+1068569,2755,2018-02-27 22:25,DEBIT,First Class,1,Europe,Western Europe,Francia,Home Office,Apparel,Men's Footwear,1,110.4899979,0.150000006,129.9900055,40.1901207,-105.1010666
+1068300,457,2018-02-24 00:10,DEBIT,First Class,1,Europe,Southern Europe,Italia,Home Office,Apparel,Men's Footwear,1,103.9899979,0.200000003,129.9900055,32.83679962,-116.9842072
+1068569,2755,2018-02-27 22:25,DEBIT,First Class,1,Europe,Western Europe,Francia,Home Office,Outdoors,Kids' Golf Clubs,1,293.9899902,0.02,299.9899902,40.1901207,-105.1010666
+1068569,2755,2018-02-27 22:25,DEBIT,First Class,1,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,296.980011,0.01,299.980011,40.1901207,-105.1010666
+1068300,457,2018-02-24 00:10,DEBIT,First Class,1,Europe,Southern Europe,Italia,Home Office,Apparel,Cleats,3,143.9799957,0.200000003,59.99000168,32.83679962,-116.9842072
+1068711,543,2018-03-02 00:10,DEBIT,First Class,1,Europe,Southern Europe,España,Home Office,Apparel,Cleats,4,215.9600067,0.100000001,59.99000168,35.52151108,-77.44495392
+1068569,2755,2018-02-27 22:25,DEBIT,First Class,1,Europe,Western Europe,Francia,Home Office,Footwear,Cardio Equipment,5,484.9500122,0.029999999,99.98999786,40.1901207,-105.1010666
+1066965,8834,2018-02-04 12:28,DEBIT,Second Class,2,Europe,Western Europe,Francia,Home Office,Fitness,Soccer,1,122.4899979,0.02,124.9899979,34.27391052,-118.7662125
+1068764,1735,2018-03-02 18:44,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Home Office,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,40.03069687,-76.87362671
+1066965,8834,2018-02-04 12:28,DEBIT,Second Class,2,Europe,Western Europe,Francia,Home Office,Apparel,Men's Footwear,1,116.9899979,0.100000001,129.9900055,34.27391052,-118.7662125
+1067738,1817,2018-02-15 19:17,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Home Office,Apparel,Men's Footwear,1,97.48999786,0.25,129.9900055,38.79660034,-90.34640503
+1067738,1817,2018-02-15 19:17,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Home Office,Footwear,Cardio Equipment,2,189.9799957,0.050000001,99.98999786,38.79660034,-90.34640503
+1066965,8834,2018-02-04 12:28,DEBIT,Second Class,2,Europe,Western Europe,Francia,Home Office,Footwear,Cardio Equipment,2,188.9799957,0.059999999,99.98999786,34.27391052,-118.7662125
+1068327,6631,2018-02-24 09:38,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Home Office,Footwear,Cardio Equipment,3,263.9700012,0.119999997,99.98999786,39.27961731,-76.71038055
+1067398,7889,2018-02-10 20:10,DEBIT,Second Class,2,Europe,Western Europe,Francia,Home Office,Outdoors,Kids' Golf Clubs,3,256.4700012,0.050000001,89.98999786,21.41555023,-157.803894
+1067548,5426,2018-02-13 00:43,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Apparel,Men's Footwear,1,129.9900055,0.0,129.9900055,38.00168991,-121.8279724
+1066817,10543,2018-02-02 08:37,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Men's Footwear,1,122.8399963,0.059999999,129.9900055,41.48575592,-81.62372589
+1067482,7868,2018-02-12 01:36,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Home Office,Apparel,Cleats,1,278.9899902,0.07,299.9899902,39.31825638,-76.72803497
+1067548,5426,2018-02-13 00:43,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Apparel,Men's Footwear,1,97.48999786,0.25,129.9900055,38.00168991,-121.8279724
+1067590,2802,2018-02-13 15:26,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Golf,Women's Apparel,1,44.0,0.119999997,50.0,41.42157745,-81.7248764
+1068470,3270,2018-02-26 11:44,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Footwear,Cardio Equipment,3,287.9700012,0.039999999,99.98999786,32.68085861,-117.108902
+1068359,11512,2018-02-24 20:51,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,3,269.9700012,0.100000001,99.98999786,35.1934967,-89.84670258
+1067081,4113,2018-02-06 05:06,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Shop By Sport,3,116.3700027,0.029999999,39.99000168,35.76636124,-78.78697205
+1067895,6978,2018-02-18 02:17,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Shop By Sport,4,159.9600067,0.0,39.99000168,33.96006393,-118.2912903
+1067307,4397,2018-02-09 12:17,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,4,190.0,0.050000001,50.0,33.78245163,-118.1922455
+1067081,4113,2018-02-06 05:06,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,5,293.9500122,0.02,59.99000168,35.76636124,-78.78697205
+1067812,4150,2018-02-16 21:12,PAYMENT,Standard Class,4,Europe,Northern Europe,Suecia,Consumer,Apparel,Cleats,5,254.9600067,0.150000006,59.99000168,36.97071075,-120.0588531
+1068178,6248,2018-02-22 05:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Golf,Shop By Sport,5,195.9499969,0.02,39.99000168,37.58462524,-122.0175552
+1067545,7027,2018-02-12 23:40,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Shop By Sport,5,195.9499969,0.02,39.99000168,41.56850815,-87.80760956
+1068359,11512,2018-02-24 20:51,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,5,207.5,0.170000002,50.0,35.1934967,-89.84670258
+1068359,11512,2018-02-24 20:51,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Shop By Sport,5,163.9600067,0.180000007,39.99000168,35.1934967,-89.84670258
+1068754,2424,2018-03-02 15:14,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,116.9899979,0.100000001,129.9900055,30.19924736,-81.72353363
+1068754,2424,2018-03-02 15:14,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Consumer,Golf,Women's Apparel,1,48.0,0.039999999,50.0,30.19924736,-81.72353363
+1067899,11789,2018-02-18 03:41,TRANSFER,First Class,1,Europe,Southern Europe,España,Consumer,Golf,Women's Apparel,1,50.0,0.0,50.0,40.41255188,-74.41832733
+1067899,11789,2018-02-18 03:41,TRANSFER,First Class,1,Europe,Southern Europe,España,Consumer,Golf,Women's Apparel,1,37.5,0.25,50.0,40.41255188,-74.41832733
+1067913,3547,2018-02-18 08:35,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,37.65774155,-122.4140701
+1067913,3547,2018-02-18 08:35,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Consumer,Apparel,Cleats,1,55.79000092,0.07,59.99000168,37.65774155,-122.4140701
+1068385,5923,2018-02-25 05:57,TRANSFER,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,116.9899979,0.100000001,129.9900055,34.12934113,-117.1800232
+1068771,283,2018-03-02 21:11,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,377.980011,0.059999999,399.980011,33.84475327,-118.2369156
+1068771,283,2018-03-02 21:11,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,371.980011,0.07,399.980011,33.84475327,-118.2369156
+1068762,1761,2018-03-02 18:02,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Corporate,Fan Shop,Fishing,1,351.980011,0.119999997,399.980011,44.07079315,-121.3025513
+1068748,11421,2018-03-02 13:08,PAYMENT,Standard Class,4,Europe,Western Europe,Austria,Consumer,Fan Shop,Fishing,1,339.980011,0.150000006,399.980011,29.98578072,-90.06645203
+1068726,8817,2018-03-02 05:25,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Fan Shop,Fishing,1,399.980011,0.0,399.980011,34.23071671,-118.5709991
+1068711,543,2018-03-02 00:10,DEBIT,First Class,1,Europe,Southern Europe,España,Home Office,Fan Shop,Fishing,1,383.980011,0.039999999,399.980011,35.52151108,-77.44495392
+1068697,9141,2018-03-01 19:16,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Fishing,1,351.980011,0.119999997,399.980011,35.36254501,-119.0186996
+1068692,11868,2018-03-01 17:31,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,335.980011,0.159999996,399.980011,34.45127869,-118.426506
+1068664,12430,2018-03-01 07:42,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Fishing,1,391.980011,0.02,399.980011,18.26564217,-66.37058258
+1068664,12430,2018-03-01 07:42,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Fishing,1,387.980011,0.029999999,399.980011,18.26564217,-66.37058258
+1068642,6049,2018-02-28 23:59,CASH,Standard Class,4,Europe,Southern Europe,España,Consumer,Fan Shop,Fishing,1,371.980011,0.07,399.980011,38.80710983,-90.29780579
+1068631,697,2018-02-28 20:08,TRANSFER,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,351.980011,0.119999997,399.980011,38.91199112,77.09209442
+1068610,5200,2018-02-28 12:47,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Corporate,Fan Shop,Fishing,1,299.9899902,0.25,399.980011,38.9848671,-76.98126221
+1068602,10412,2018-02-28 09:59,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,395.980011,0.01,399.980011,18.44484711,-66.38641357
+1068584,6129,2018-02-28 03:40,TRANSFER,Second Class,2,Europe,Western Europe,Alemania,Home Office,Fan Shop,Fishing,1,359.980011,0.100000001,399.980011,37.30478287,-120.4830017
+1068582,10705,2018-02-28 02:58,CASH,Second Class,2,Europe,Western Europe,Alemania,Corporate,Fan Shop,Fishing,1,347.980011,0.129999995,399.980011,28.57764053,-81.44708252
+1068540,5211,2018-02-27 12:15,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Fishing,1,379.980011,0.050000001,399.980011,40.57960892,-74.43974304
+1068536,1231,2018-02-27 10:51,DEBIT,Standard Class,4,Europe,Western Europe,Suiza,Consumer,Fan Shop,Fishing,1,363.980011,0.090000004,399.980011,18.20091629,-66.37052155
+1068533,10699,2018-02-27 09:48,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,359.980011,0.100000001,399.980011,30.35342217,-81.51309204
+1068533,10699,2018-02-27 09:48,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,351.980011,0.119999997,399.980011,30.35342217,-81.51309204
+1068530,7019,2018-02-27 08:45,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Fishing,1,347.980011,0.129999995,399.980011,34.40565872,-117.4170456
+1068530,7019,2018-02-27 08:45,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Fishing,1,339.980011,0.150000006,399.980011,34.40565872,-117.4170456
+1068524,2202,2018-02-27 06:39,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Fishing,1,331.980011,0.170000002,399.980011,32.78041458,-96.60680389
+1068524,2202,2018-02-27 06:39,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Fishing,1,327.980011,0.180000007,399.980011,32.78041458,-96.60680389
+1068501,2394,2018-02-26 22:36,DEBIT,Same Day,0,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,399.980011,0.0,399.980011,40.73192978,-73.8688736
+1068473,10584,2018-02-26 12:47,DEBIT,Second Class,2,Europe,Southern Europe,España,Consumer,Fan Shop,Fishing,1,359.980011,0.100000001,399.980011,34.02910996,-118.2830658
+1068450,10194,2018-02-26 04:44,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,331.980011,0.170000002,399.980011,43.21662521,-75.45603943
+1068432,2339,2018-02-25 22:25,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Fan Shop,Fishing,1,319.980011,0.200000003,399.980011,18.28203011,-66.37054443
+1068416,7102,2018-02-25 16:49,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,387.980011,0.029999999,399.980011,40.58441544,-74.15991974
+1068412,9669,2018-02-25 15:25,TRANSFER,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Fan Shop,Fishing,1,377.980011,0.059999999,399.980011,41.49111939,-81.73163605
+1068406,8833,2018-02-25 13:19,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fan Shop,Fishing,1,371.980011,0.07,399.980011,18.23978233,-66.3706131
+1068406,8833,2018-02-25 13:19,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fan Shop,Fishing,1,363.980011,0.090000004,399.980011,18.23978233,-66.3706131
+1068396,11163,2018-02-25 09:48,DEBIT,Standard Class,4,Europe,Southern Europe,España,Consumer,Fan Shop,Fishing,1,331.980011,0.170000002,399.980011,18.23706627,-66.37062836
+1068388,7110,2018-02-25 07:00,PAYMENT,First Class,1,Europe,Southern Europe,España,Consumer,Fan Shop,Fishing,1,319.980011,0.200000003,399.980011,45.48323059,-122.8469543
+1068378,5175,2018-02-25 03:30,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Fishing,1,399.980011,0.0,399.980011,33.97763825,-118.2206879
+1068378,5175,2018-02-25 03:30,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Fishing,1,395.980011,0.01,399.980011,33.97763825,-118.2206879
+1068352,2804,2018-02-24 18:23,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,363.980011,0.090000004,399.980011,18.27165794,-66.37052155
+1068352,2804,2018-02-24 18:23,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,359.980011,0.100000001,399.980011,18.27165794,-66.37052155
+1068198,1230,2018-02-22 12:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Fishing,1,335.980011,0.159999996,399.980011,34.2395134,-119.1972198
+1068166,12418,2018-02-22 01:14,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,379.980011,0.050000001,399.980011,18.28027535,-66.37059784
+1068166,12418,2018-02-22 01:14,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,377.980011,0.059999999,399.980011,18.28027535,-66.37059784
+1068156,8233,2018-02-21 21:43,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,359.980011,0.100000001,399.980011,18.29778481,-66.37062073
+1068149,11926,2018-02-21 19:16,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Fishing,1,335.980011,0.159999996,399.980011,44.96070862,-93.16983795
+1068137,5580,2018-02-21 15:04,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Fan Shop,Fishing,1,399.980011,0.0,399.980011,33.94717026,-117.253624
+1068104,5913,2018-02-21 03:30,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Fishing,1,359.980011,0.100000001,399.980011,18.23004913,-66.3705368
+1068054,4132,2018-02-20 09:59,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,379.980011,0.050000001,399.980011,18.24194908,-66.37056732
+1068054,4132,2018-02-20 09:59,PAYMENT,First Class,1,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,377.980011,0.059999999,399.980011,18.24194908,-66.37056732
+1068030,7696,2018-02-20 01:35,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Fishing,1,339.980011,0.150000006,399.980011,18.22489166,-66.37058258
+1068006,6842,2018-02-19 17:10,PAYMENT,Standard Class,4,Europe,Southern Europe,España,Corporate,Fan Shop,Fishing,1,395.980011,0.01,399.980011,32.75210953,-117.1939087
+1067978,11901,2018-02-19 07:22,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,371.980011,0.07,399.980011,38.55750656,-90.2736969
+1067973,1426,2018-02-19 05:37,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,363.980011,0.090000004,399.980011,33.87186432,-118.2019653
+1067936,4012,2018-02-18 16:39,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Corporate,Fan Shop,Fishing,1,391.980011,0.02,399.980011,34.0256691,-84.35742188
+1067879,3451,2018-02-17 20:41,DEBIT,Second Class,2,Europe,Northern Europe,Suecia,Consumer,Fan Shop,Fishing,1,387.980011,0.029999999,399.980011,18.28221512,-66.37060547
+1067865,10974,2018-02-17 15:46,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Fishing,1,359.980011,0.100000001,399.980011,39.81664658,-74.98467255
+1067808,450,2018-02-16 19:48,TRANSFER,Standard Class,4,Europe,Northern Europe,Suecia,Home Office,Fan Shop,Fishing,1,347.980011,0.129999995,399.980011,18.22759438,-66.04356384
+1067806,6652,2018-02-16 19:06,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,339.980011,0.150000006,399.980011,37.26375961,-121.8059616
+1067804,10555,2018-02-16 18:24,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Fishing,1,335.980011,0.159999996,399.980011,34.18439102,-118.4465179
+1067792,197,2018-02-16 14:12,PAYMENT,Same Day,0,Europe,Southern Europe,España,Consumer,Fan Shop,Fishing,1,319.980011,0.200000003,399.980011,18.24756241,-66.02526856
+1067781,1520,2018-02-16 10:21,TRANSFER,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,395.980011,0.01,399.980011,18.26523972,-66.37062836
+1067774,4464,2018-02-16 07:54,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Corporate,Fan Shop,Fishing,1,391.980011,0.02,399.980011,35.18754196,-101.8676224
+1067701,11555,2018-02-15 06:19,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Fishing,1,327.980011,0.180000007,399.980011,18.23687172,-66.37059021
+1067624,9213,2018-02-14 03:20,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Fishing,1,391.980011,0.02,399.980011,39.5646553,-87.28941345
+1067613,10620,2018-02-13 23:29,PAYMENT,Second Class,2,Europe,Northern Europe,Reino Unido,Corporate,Fan Shop,Fishing,1,387.980011,0.029999999,399.980011,18.2719574,-66.37052918
+1067610,9,2018-02-13 22:26,PAYMENT,Same Day,0,Europe,Southern Europe,Italia,Consumer,Fan Shop,Fishing,1,383.980011,0.039999999,399.980011,18.02528,-66.61306763
+1067590,2802,2018-02-13 15:26,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Fishing,1,359.980011,0.100000001,399.980011,41.42157745,-81.7248764
+1067576,4690,2018-02-13 10:31,CASH,Standard Class,4,Europe,Southern Europe,España,Home Office,Fan Shop,Fishing,1,339.980011,0.150000006,399.980011,36.09841919,-115.1332703
+1067571,8704,2018-02-13 08:46,CASH,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,335.980011,0.159999996,399.980011,18.21791649,-66.37062073
+1067569,2851,2018-02-13 08:04,TRANSFER,Standard Class,4,Europe,Western Europe,Suiza,Home Office,Fan Shop,Fishing,1,331.980011,0.170000002,399.980011,18.2979908,-66.37057495
+1067526,7050,2018-02-12 17:00,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,387.980011,0.029999999,399.980011,36.06955338,-119.0176849
+1067526,7050,2018-02-12 17:00,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,383.980011,0.039999999,399.980011,36.06955338,-119.0176849
+1067520,10720,2018-02-12 14:54,CASH,First Class,1,Europe,Northern Europe,Irlanda,Consumer,Fan Shop,Fishing,1,377.980011,0.059999999,399.980011,35.37042999,-119.0426254
+1067506,8091,2018-02-12 10:00,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Fishing,1,327.980011,0.180000007,399.980011,18.24099159,-66.3706131
+1067410,5764,2018-02-11 00:22,DEBIT,First Class,1,Europe,Western Europe,Austria,Home Office,Fan Shop,Fishing,1,319.980011,0.200000003,399.980011,18.22617531,-66.3706131
+1067397,8067,2018-02-10 19:49,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Fishing,1,399.980011,0.0,399.980011,36.78103638,-76.11266327
+1067373,11759,2018-02-10 11:24,TRANSFER,First Class,1,Europe,Southern Europe,Italia,Consumer,Fan Shop,Fishing,1,371.980011,0.07,399.980011,18.26799583,-66.37055206
+1067346,6096,2018-02-10 01:57,CASH,Same Day,0,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,395.980011,0.01,399.980011,34.21546936,-118.3703384
+1067334,898,2018-02-09 21:44,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,383.980011,0.039999999,399.980011,28.08182716,-82.46191406
+1067318,3850,2018-02-09 16:08,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Fishing,1,377.980011,0.059999999,399.980011,31.65174103,-106.2676239
+1067296,7334,2018-02-09 08:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Fishing,1,351.980011,0.119999997,399.980011,18.27061081,-66.3706131
+1067296,7334,2018-02-09 08:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Fishing,1,347.980011,0.129999995,399.980011,18.27061081,-66.3706131
+1067294,2429,2018-02-09 07:44,PAYMENT,Same Day,0,Europe,Western Europe,Francia,Home Office,Fan Shop,Fishing,1,335.980011,0.159999996,399.980011,41.50205994,-74.01177216
+1067294,2429,2018-02-09 07:44,PAYMENT,Same Day,0,Europe,Western Europe,Francia,Home Office,Fan Shop,Fishing,1,331.980011,0.170000002,399.980011,41.50205994,-74.01177216
+1067206,4803,2018-02-08 00:54,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Fishing,1,347.980011,0.129999995,399.980011,34.11436462,-118.192482
+1067166,8295,2018-02-07 10:53,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Consumer,Fan Shop,Fishing,1,399.980011,0.0,399.980011,18.21246338,-66.37057495
+1067159,359,2018-02-07 08:26,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,387.980011,0.029999999,399.980011,18.24758339,-66.0252533
+1067125,11068,2018-02-06 20:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Fishing,1,339.980011,0.150000006,399.980011,40.1901207,-105.1010666
+1067119,4372,2018-02-06 18:25,PAYMENT,Standard Class,4,Europe,Western Europe,Austria,Consumer,Fan Shop,Fishing,1,335.980011,0.159999996,399.980011,18.26031494,-66.3706131
+1067074,477,2018-02-06 02:39,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Fishing,1,387.980011,0.029999999,399.980011,18.217659,-66.04374695
+1067057,3120,2018-02-05 20:42,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Corporate,Fan Shop,Fishing,1,371.980011,0.07,399.980011,39.68975067,-105.0245895
+1067036,2900,2018-02-05 13:20,CASH,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Fishing,1,327.980011,0.180000007,399.980011,18.2418499,-66.37059784
+1067032,12205,2018-02-05 11:56,TRANSFER,Standard Class,4,Europe,Western Europe,Austria,Corporate,Fan Shop,Fishing,1,319.980011,0.200000003,399.980011,41.89603806,-87.67301941
+1066968,3816,2018-02-04 13:31,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Corporate,Fan Shop,Fishing,1,339.980011,0.150000006,399.980011,18.29611969,-66.37050629
+1066850,4253,2018-02-02 20:10,PAYMENT,First Class,1,Europe,Southern Europe,Italia,Consumer,Fan Shop,Fishing,1,371.980011,0.07,399.980011,18.21849632,-66.3706131
+1066850,4253,2018-02-02 20:10,PAYMENT,First Class,1,Europe,Southern Europe,Italia,Consumer,Fan Shop,Fishing,1,363.980011,0.090000004,399.980011,18.21849632,-66.3706131
+1066838,2040,2018-02-02 15:58,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Consumer,Fan Shop,Fishing,1,351.980011,0.119999997,399.980011,18.24286842,-66.37050629
+1066817,10543,2018-02-02 08:37,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Fishing,1,335.980011,0.159999996,399.980011,41.48575592,-81.62372589
+1066788,2537,2018-02-01 22:27,CASH,Same Day,0,Europe,Western Europe,Francia,Home Office,Fan Shop,Fishing,1,299.9899902,0.25,399.980011,33.4926796,-112.2088623
+1066787,279,2018-02-01 22:06,PAYMENT,Same Day,0,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,399.980011,0.0,399.980011,18.35920334,-66.07658386
+1066775,6553,2018-02-01 17:54,DEBIT,Second Class,2,Europe,Western Europe,Alemania,Corporate,Fan Shop,Fishing,1,387.980011,0.029999999,399.980011,42.365345,-87.83589935
+1066766,4114,2018-02-01 14:45,DEBIT,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Fishing,1,383.980011,0.039999999,399.980011,18.22067261,-66.37055206
+1068631,697,2018-02-28 20:08,TRANSFER,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,2,75.0,0.25,50.0,38.91199112,77.09209442
+1068754,2424,2018-03-02 15:14,TRANSFER,First Class,1,Europe,Western Europe,Alemania,Consumer,Apparel,Cleats,4,237.5599976,0.01,59.99000168,30.19924736,-81.72353363
+1068385,5923,2018-02-25 05:57,TRANSFER,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,5,263.9599915,0.119999997,59.99000168,34.12934113,-117.1800232
+1067606,1207,2018-02-13 21:02,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Consumer,Fan Shop,Camping & Hiking,1,293.980011,0.02,299.980011,33.98986816,-117.820282
+1067606,1207,2018-02-13 21:02,TRANSFER,Same Day,0,Europe,Western Europe,Alemania,Consumer,Footwear,Cardio Equipment,2,175.9799957,0.119999997,99.98999786,33.98986816,-117.820282
+1066875,9456,2018-02-03 04:56,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Fitness,Baseball & Softball,1,151.1900024,0.059999999,159.9900055,40.68805313,-73.82411957
+1068771,283,2018-03-02 21:11,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,97.48999786,0.25,129.9900055,33.84475327,-118.2369156
+1068416,7102,2018-02-25 16:49,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,129.9900055,0.0,129.9900055,40.58441544,-74.15991974
+1068416,7102,2018-02-25 16:49,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,1,54.59000015,0.090000004,59.99000168,40.58441544,-74.15991974
+1068412,9669,2018-02-25 15:25,TRANSFER,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Outdoors,Kids' Golf Clubs,1,251.9900055,0.159999996,299.9899902,41.49111939,-81.73163605
+1068412,9669,2018-02-25 15:25,TRANSFER,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Outdoors,Kids' Golf Clubs,1,248.9900055,0.170000002,299.9899902,41.49111939,-81.73163605
+1068416,7102,2018-02-25 16:49,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,2,199.9799957,0.0,99.98999786,40.58441544,-74.15991974
+1068771,283,2018-03-02 21:11,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,3,158.3699951,0.119999997,59.99000168,33.84475327,-118.2369156
+1068416,7102,2018-02-25 16:49,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,3,161.9700012,0.100000001,59.99000168,40.58441544,-74.15991974
+1066875,9456,2018-02-03 04:56,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Footwear,As Seen on  TV!,4,319.9700012,0.200000003,99.98999786,40.68805313,-73.82411957
+1067162,5711,2018-02-07 09:29,TRANSFER,Second Class,2,Europe,Northern Europe,Irlanda,Consumer,Golf,Shop By Sport,4,140.7599945,0.119999997,39.99000168,39.93404007,-77.66103363
+1068771,283,2018-03-02 21:11,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,5,247.5,0.01,50.0,33.84475327,-118.2369156
+1068412,9669,2018-02-25 15:25,TRANSFER,Second Class,2,Europe,Western Europe,Países Bajos,Consumer,Golf,Shop By Sport,5,169.9600067,0.150000006,39.99000168,41.49111939,-81.73163605
+1067334,898,2018-02-09 21:44,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Camping & Hiking,1,284.980011,0.050000001,299.980011,28.08182716,-82.46191406
+1067691,7262,2018-02-15 02:49,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,1,94.98999786,0.050000001,99.98999786,42.99914932,-76.50521088
+1067526,7050,2018-02-12 17:00,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,118.2900009,0.090000004,129.9900055,36.06955338,-119.0176849
+1066833,969,2018-02-02 14:13,TRANSFER,Standard Class,4,Europe,Southern Europe,Portugal,Consumer,Apparel,Men's Footwear,1,113.0899963,0.129999995,129.9900055,38.00618362,-121.8130417
+1067403,5494,2018-02-10 21:55,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,109.1900024,0.159999996,129.9900055,34.01664734,-117.7035217
+1067691,7262,2018-02-15 02:49,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Shop By Sport,1,33.59000015,0.159999996,39.99000168,42.99914932,-76.50521088
+1067533,3394,2018-02-12 19:28,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Golf,Women's Apparel,1,37.5,0.25,50.0,41.89527512,-87.73571014
+1067533,3394,2018-02-12 19:28,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Camping & Hiking,1,290.980011,0.029999999,299.980011,41.89527512,-87.73571014
+1067533,3394,2018-02-12 19:28,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Camping & Hiking,1,287.980011,0.039999999,299.980011,41.89527512,-87.73571014
+1068775,4077,2018-03-02 22:35,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fitness,Basketball,1,899.9899902,0.100000001,999.9899902,33.97934723,-118.2500534
+1068775,4077,2018-03-02 22:35,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Footwear,Cardio Equipment,1,98.98999786,0.01,99.98999786,33.97934723,-118.2500534
+1067806,6652,2018-02-16 19:06,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,124.7900009,0.039999999,129.9900055,37.26375961,-121.8059616
+1067465,3726,2018-02-11 19:38,TRANSFER,Standard Class,4,Europe,Southern Europe,Grecia,Consumer,Apparel,Men's Footwear,1,114.3899994,0.119999997,129.9900055,34.27262497,-118.7107468
+1068245,10862,2018-02-23 04:54,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,107.8899994,0.170000002,129.9900055,37.96255875,-121.3061829
+1068775,4077,2018-03-02 22:35,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,107.8899994,0.170000002,129.9900055,33.97934723,-118.2500534
+1068245,10862,2018-02-23 04:54,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,1,45.5,0.090000004,50.0,37.96255875,-121.3061829
+1067351,4572,2018-02-10 03:42,TRANSFER,Standard Class,4,Europe,Northern Europe,Suecia,Consumer,Fan Shop,Camping & Hiking,1,296.980011,0.01,299.980011,40.6648941,-73.94533539
+1067044,4745,2018-02-05 16:08,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,129.9900055,0.0,129.9900055,36.0810051,-86.6870575
+1067044,4745,2018-02-05 16:08,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,128.6900024,0.01,129.9900055,36.0810051,-86.6870575
+1066968,3816,2018-02-04 13:31,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,120.8899994,0.07,129.9900055,18.29611969,-66.37050629
+1067642,2664,2018-02-14 09:39,TRANSFER,Second Class,2,Europe,Southern Europe,Italia,Corporate,Apparel,Cleats,2,107.9800034,0.100000001,59.99000168,18.23269844,-66.37052918
+1067642,2664,2018-02-14 09:39,TRANSFER,Second Class,2,Europe,Southern Europe,Italia,Corporate,Footwear,Cardio Equipment,3,245.9799957,0.180000007,99.98999786,18.23269844,-66.37052918
+1066968,3816,2018-02-04 13:31,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,3,167.3699951,0.07,59.99000168,18.29611969,-66.37050629
+1066968,3816,2018-02-04 13:31,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Corporate,Apparel,Cleats,3,163.7700043,0.090000004,59.99000168,18.29611969,-66.37050629
+1066968,3816,2018-02-04 13:31,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Corporate,Golf,Women's Apparel,5,212.5,0.150000006,50.0,18.29611969,-66.37050629
+1067595,2224,2018-02-13 17:11,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Apparel,Cleats,1,269.9899902,0.100000001,299.9899902,18.2599659,-66.37059021
+1067595,2224,2018-02-13 17:11,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Apparel,Men's Footwear,1,114.3899994,0.119999997,129.9900055,18.2599659,-66.37059021
+1067595,2224,2018-02-13 17:11,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Fan Shop,Camping & Hiking,1,284.980011,0.050000001,299.980011,18.2599659,-66.37059021
+1068664,12430,2018-03-01 07:42,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,128.6900024,0.01,129.9900055,18.26564217,-66.37058258
+1068664,12430,2018-03-01 07:42,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,18.26564217,-66.37058258
+1068438,5710,2018-02-26 00:31,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Corporate,Apparel,Men's Footwear,1,110.4899979,0.150000006,129.9900055,18.28077507,-66.3706131
+1066980,5697,2018-02-04 17:43,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Fan Shop,Camping & Hiking,1,269.980011,0.100000001,299.980011,18.24770165,-66.37057495
+1067595,2224,2018-02-13 17:11,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Footwear,Cardio Equipment,2,173.9799957,0.129999995,99.98999786,18.2599659,-66.37059021
+1066980,5697,2018-02-04 17:43,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Footwear,Cardio Equipment,2,191.9799957,0.039999999,99.98999786,18.24770165,-66.37057495
+1067053,1190,2018-02-05 19:18,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Golf,Shop By Sport,2,78.37999725,0.02,39.99000168,18.27370834,-66.37050629
+1067103,6523,2018-02-06 12:49,PAYMENT,Second Class,2,Europe,Western Europe,Suiza,Consumer,Apparel,Men's Footwear,1,103.9899979,0.200000003,129.9900055,18.28301239,-66.37054443
+1067103,6523,2018-02-06 12:49,PAYMENT,Second Class,2,Europe,Western Europe,Suiza,Consumer,Fan Shop,Camping & Hiking,1,245.9799957,0.180000007,299.980011,18.28301239,-66.37054443
+1066979,7998,2018-02-04 17:22,PAYMENT,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,3,170.9700012,0.050000001,59.99000168,18.21502686,-66.37050629
+1067103,6523,2018-02-06 12:49,PAYMENT,Second Class,2,Europe,Western Europe,Suiza,Consumer,Footwear,Cardio Equipment,4,383.9599915,0.039999999,99.98999786,18.28301239,-66.37054443
+1066979,7998,2018-02-04 17:22,PAYMENT,Second Class,2,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,4,200.0,0.0,50.0,18.21502686,-66.37050629
+1067119,4372,2018-02-06 18:25,PAYMENT,Standard Class,4,Europe,Western Europe,Austria,Consumer,Apparel,Men's Footwear,1,110.4899979,0.150000006,129.9900055,18.26031494,-66.3706131
+1068418,2804,2018-02-25 17:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Camping & Hiking,1,254.9799957,0.150000006,299.980011,18.27165794,-66.37052155
+1067296,7334,2018-02-09 08:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,114.3899994,0.119999997,129.9900055,18.27061081,-66.3706131
+1067296,7334,2018-02-09 08:26,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,113.0899963,0.129999995,129.9900055,18.27061081,-66.3706131
+1067961,3532,2018-02-19 01:24,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Camping & Hiking,1,293.980011,0.02,299.980011,18.24504852,-66.3705368
+1068166,12418,2018-02-22 01:14,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Camping & Hiking,1,290.980011,0.029999999,299.980011,18.28027535,-66.37059784
+1067512,9764,2018-02-12 12:06,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fan Shop,Camping & Hiking,1,278.980011,0.07,299.980011,39.49591446,-98.98998261
+1068086,8733,2018-02-20 21:12,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Fan Shop,Camping & Hiking,1,239.9799957,0.200000003,299.980011,18.2110939,-66.37058258
+1068249,10307,2018-02-23 06:18,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Footwear,Cardio Equipment,3,251.9700012,0.159999996,99.98999786,36.82581329,-121.6408463
+1066998,9466,2018-02-05 00:02,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Apparel,Cleats,3,174.5700073,0.029999999,59.99000168,35.21362686,-89.82608032
+1068450,10194,2018-02-26 04:44,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,3,132.0,0.119999997,50.0,43.21662521,-75.45603943
+1067056,4491,2018-02-05 20:21,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,3,132.0,0.119999997,50.0,40.74718475,-73.87696838
+1067164,12261,2018-02-07 10:11,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Fitness,Lacrosse,4,391.9599915,0.02,99.98999786,43.71773911,-87.79103088
+1068249,10307,2018-02-23 06:18,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Footwear,Cardio Equipment,4,391.9599915,0.02,99.98999786,36.82581329,-121.6408463
+1067978,11901,2018-02-19 07:22,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,4,351.9599915,0.119999997,99.98999786,38.55750656,-90.2736969
+1067906,2615,2018-02-18 06:08,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,4,218.3600006,0.090000004,59.99000168,33.77404404,-117.9734497
+1067206,4803,2018-02-08 00:54,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,4,196.7700043,0.180000007,59.99000168,34.11436462,-118.192482
+1067206,4803,2018-02-08 00:54,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,4,191.9700012,0.200000003,59.99000168,34.11436462,-118.192482
+1067973,1426,2018-02-19 05:37,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,4,189.0,0.059999999,50.0,33.87186432,-118.2019653
+1067056,4491,2018-02-05 20:21,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,4,164.0,0.180000007,50.0,40.74718475,-73.87696838
+1068478,11716,2018-02-26 14:32,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Consumer,Footwear,Cardio Equipment,4,351.9599915,0.119999997,99.98999786,40.84365463,-111.8795013
+1067190,4837,2018-02-07 19:17,DEBIT,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Cleats,4,237.5599976,0.01,59.99000168,38.17819977,-85.76452637
+1066833,969,2018-02-02 14:13,TRANSFER,Standard Class,4,Europe,Southern Europe,Portugal,Consumer,Golf,Women's Apparel,2,84.0,0.159999996,50.0,38.00618362,-121.8130417
+1067403,5494,2018-02-10 21:55,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,2,75.0,0.25,50.0,34.01664734,-117.7035217
+1067465,3726,2018-02-11 19:38,TRANSFER,Standard Class,4,Europe,Southern Europe,Grecia,Consumer,Footwear,Cardio Equipment,2,165.9799957,0.170000002,99.98999786,34.27262497,-118.7107468
+1067865,10974,2018-02-17 15:46,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,2,87.0,0.129999995,50.0,39.81664658,-74.98467255
+1067533,3394,2018-02-12 19:28,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Cleats,3,174.5700073,0.029999999,59.99000168,41.89527512,-87.73571014
+1067691,7262,2018-02-15 02:49,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,3,170.9700012,0.050000001,59.99000168,42.99914932,-76.50521088
+1067691,7262,2018-02-15 02:49,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,3,126.0,0.159999996,50.0,42.99914932,-76.50521088
+1067246,5158,2018-02-08 14:55,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,3,147.0,0.02,50.0,40.88479996,-73.86613464
+1067465,3726,2018-02-11 19:38,TRANSFER,Standard Class,4,Europe,Southern Europe,Grecia,Consumer,Golf,Shop By Sport,3,113.3700027,0.059999999,39.99000168,34.27262497,-118.7107468
+1068775,4077,2018-03-02 22:35,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Golf,Shop By Sport,3,113.3700027,0.059999999,39.99000168,33.97934723,-118.2500534
+1067595,2224,2018-02-13 17:11,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Corporate,Apparel,Cleats,5,290.9500122,0.029999999,59.99000168,18.2599659,-66.37059021
+1068664,12430,2018-03-01 07:42,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Corporate,Golf,Women's Apparel,5,220.0,0.119999997,50.0,18.26564217,-66.37058258
+1068503,9830,2018-02-26 23:18,CASH,Same Day,0,Europe,Western Europe,Francia,Home Office,Golf,Shop By Sport,1,36.38999939,0.090000004,39.99000168,18.2432785,-66.37052918
+1067567,7864,2018-02-13 07:22,CASH,Same Day,0,Europe,Northern Europe,Reino Unido,Home Office,Outdoors,Kids' Golf Clubs,1,263.9899902,0.119999997,299.9899902,18.28279495,-66.37055969
+1067567,7864,2018-02-13 07:22,CASH,Same Day,0,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Camping & Hiking,1,245.9799957,0.180000007,299.980011,18.28279495,-66.37055969
+1068503,9830,2018-02-26 23:18,CASH,Same Day,0,Europe,Western Europe,Francia,Home Office,Golf,Women's Apparel,2,91.0,0.090000004,50.0,18.2432785,-66.37052918
+1068503,9830,2018-02-26 23:18,CASH,Same Day,0,Europe,Western Europe,Francia,Home Office,Footwear,Cardio Equipment,3,290.9700012,0.029999999,99.98999786,18.2432785,-66.37052918
+1067567,7864,2018-02-13 07:22,CASH,Same Day,0,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Cleats,3,147.5800018,0.180000007,59.99000168,18.28279495,-66.37055969
+1067567,7864,2018-02-13 07:22,CASH,Same Day,0,Europe,Northern Europe,Reino Unido,Home Office,Golf,Shop By Sport,3,116.3700027,0.029999999,39.99000168,18.28279495,-66.37055969
+1067567,7864,2018-02-13 07:22,CASH,Same Day,0,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Cleats,5,283.4500122,0.059999999,59.99000168,18.28279495,-66.37055969
+1067129,6804,2018-02-06 21:55,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Men's Footwear,1,120.8899994,0.07,129.9900055,18.23661804,-66.37058258
+1067624,9213,2018-02-14 03:20,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Camping & Hiking,1,245.9799957,0.180000007,299.980011,39.5646553,-87.28941345
+1067129,6804,2018-02-06 21:55,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Outdoors,Kids' Golf Clubs,3,251.0700073,0.07,89.98999786,18.23661804,-66.37058258
+1067624,9213,2018-02-14 03:20,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Cleats,5,293.9500122,0.02,59.99000168,39.5646553,-87.28941345
+1067129,6804,2018-02-06 21:55,CASH,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Golf,Women's Apparel,5,200.0,0.200000003,50.0,18.23661804,-66.37058258
+1067410,5764,2018-02-11 00:22,DEBIT,First Class,1,Europe,Western Europe,Austria,Home Office,Fitness,Baseball & Softball,1,156.7899933,0.02,159.9900055,18.22617531,-66.3706131
+1068736,8462,2018-03-02 08:55,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Home Office,Footwear,Strength Training,1,1659.98999,0.170000002,1999.98999,18.25171852,-66.3706131
+1067410,5764,2018-02-11 00:22,DEBIT,First Class,1,Europe,Western Europe,Austria,Home Office,Apparel,Cleats,1,44.99000168,0.25,59.99000168,18.22617531,-66.3706131
+1068736,8462,2018-03-02 08:55,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Home Office,Golf,Women's Apparel,2,95.0,0.050000001,50.0,18.25171852,-66.3706131
+1068736,8462,2018-03-02 08:55,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Home Office,Golf,Shop By Sport,4,132.7700043,0.170000002,39.99000168,18.25171852,-66.3706131
+1066826,650,2018-02-02 11:46,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Home Office,Apparel,Men's Footwear,1,129.9900055,0.0,129.9900055,18.2275734,-66.04563141
+1066826,650,2018-02-02 11:46,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Home Office,Apparel,Men's Footwear,1,97.48999786,0.25,129.9900055,18.2275734,-66.04563141
+1066826,650,2018-02-02 11:46,DEBIT,Second Class,2,Europe,Southern Europe,Italia,Home Office,Fan Shop,Camping & Hiking,1,260.980011,0.129999995,299.980011,18.2275734,-66.04563141
+1067309,4459,2018-02-09 12:59,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Home Office,Apparel,Cleats,2,95.98000336,0.200000003,59.99000168,18.26209831,-66.3706131
+1067309,4459,2018-02-09 12:59,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Home Office,Apparel,Cleats,3,143.9799957,0.200000003,59.99000168,18.26209831,-66.3706131
+1067309,4459,2018-02-09 12:59,DEBIT,Second Class,2,Europe,Western Europe,Países Bajos,Home Office,Golf,Shop By Sport,4,151.1600037,0.059999999,39.99000168,18.26209831,-66.3706131
+1068778,986,2018-03-02 23:38,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Footwear,Strength Training,1,1699.98999,0.150000006,1999.98999,18.22757721,-66.04453278
+1068778,986,2018-03-02 23:38,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Apparel,Men's Footwear,1,109.1900024,0.159999996,129.9900055,18.22757721,-66.04453278
+1068432,2339,2018-02-25 22:25,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Apparel,Men's Footwear,1,107.8899994,0.170000002,129.9900055,18.28203011,-66.37054443
+1068286,9876,2018-02-23 19:16,DEBIT,Standard Class,4,Europe,Western Europe,Países Bajos,Home Office,Fan Shop,Camping & Hiking,1,269.980011,0.100000001,299.980011,18.27272224,-66.37054443
+1068333,3499,2018-02-24 11:44,DEBIT,Standard Class,4,Europe,Southern Europe,España,Home Office,Fan Shop,Camping & Hiking,1,248.9799957,0.170000002,299.980011,18.44488907,-66.17352295
+1068406,8833,2018-02-25 13:19,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,245.9799957,0.180000007,299.980011,18.23978233,-66.3706131
+1068406,8833,2018-02-25 13:19,DEBIT,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,239.9799957,0.200000003,299.980011,18.23978233,-66.3706131
+1068778,986,2018-03-02 23:38,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Footwear,Cardio Equipment,2,199.9799957,0.0,99.98999786,18.22757721,-66.04453278
+1068432,2339,2018-02-25 22:25,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Apparel,Cleats,2,118.7799988,0.01,59.99000168,18.28203011,-66.37054443
+1068778,986,2018-03-02 23:38,DEBIT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Golf,Women's Apparel,3,141.75,0.059999999,50.0,18.22757721,-66.04453278
+1068418,2804,2018-02-25 17:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,2,83.0,0.170000002,50.0,18.27165794,-66.37052155
+1067119,4372,2018-02-06 18:25,PAYMENT,Standard Class,4,Europe,Western Europe,Austria,Consumer,Apparel,Cleats,3,152.9700012,0.150000006,59.99000168,18.26031494,-66.3706131
+1067961,3532,2018-02-19 01:24,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,3,283.4700012,0.059999999,99.98999786,18.24504852,-66.3705368
+1067961,3532,2018-02-19 01:24,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,3,278.9700012,0.07,99.98999786,18.24504852,-66.3705368
+1067512,9764,2018-02-12 12:06,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,3,172.7700043,0.039999999,59.99000168,39.49591446,-98.98998261
+1068105,7754,2018-02-21 03:51,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,3,139.5,0.07,50.0,18.22626114,-66.37058258
+1068418,2804,2018-02-25 17:31,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,4,168.0,0.159999996,50.0,18.27165794,-66.37052155
+1067556,11199,2018-02-13 03:31,TRANSFER,First Class,1,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,1,42.0,0.159999996,50.0,18.25443459,-66.37056732
+1067556,11199,2018-02-13 03:31,TRANSFER,First Class,1,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,3,144.0,0.039999999,50.0,18.25443459,-66.37056732
+1067373,11759,2018-02-10 11:24,TRANSFER,First Class,1,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,3,127.5,0.150000006,50.0,18.26799583,-66.37055206
+1067556,11199,2018-02-13 03:31,TRANSFER,First Class,1,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,5,272.9500122,0.090000004,59.99000168,18.25443459,-66.37056732
+1067373,11759,2018-02-10 11:24,TRANSFER,First Class,1,Europe,Southern Europe,Italia,Consumer,Golf,Women's Apparel,5,212.5,0.150000006,50.0,18.26799583,-66.37055206
+1068602,10412,2018-02-28 09:59,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,126.0899963,0.029999999,129.9900055,18.44484711,-66.38641357
+1068066,9009,2018-02-20 14:12,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Outdoors,Kids' Golf Clubs,1,296.9899902,0.01,299.9899902,18.20025253,-66.37052155
+1068352,2804,2018-02-24 18:23,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Camping & Hiking,1,254.9799957,0.150000006,299.980011,18.27165794,-66.37052155
+1067019,6535,2018-02-05 07:23,TRANSFER,Second Class,2,Europe,Western Europe,Alemania,Consumer,Footwear,Cardio Equipment,1,79.98999786,0.200000003,99.98999786,18.29764938,-66.37052155
+1067019,6535,2018-02-05 07:23,TRANSFER,Second Class,2,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,116.9899979,0.100000001,129.9900055,18.29764938,-66.37052155
+1067019,6535,2018-02-05 07:23,TRANSFER,Second Class,2,Europe,Western Europe,Alemania,Consumer,Apparel,Men's Footwear,1,114.3899994,0.119999997,129.9900055,18.29764938,-66.37052155
+1067159,359,2018-02-07 08:26,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Fan Shop,Camping & Hiking,1,278.980011,0.07,299.980011,18.24758339,-66.0252533
+1067019,6535,2018-02-05 07:23,TRANSFER,Second Class,2,Europe,Western Europe,Alemania,Consumer,Fan Shop,Camping & Hiking,1,239.9799957,0.200000003,299.980011,18.29764938,-66.37052155
+1068066,9009,2018-02-20 14:12,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,3,132.0,0.119999997,50.0,18.20025253,-66.37052155
+1067159,359,2018-02-07 08:26,TRANSFER,Second Class,2,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,3,158.3699951,0.119999997,59.99000168,18.24758339,-66.0252533
+1068352,2804,2018-02-24 18:23,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,4,191.9700012,0.200000003,59.99000168,18.27165794,-66.37052155
+1068066,9009,2018-02-20 14:12,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,4,191.9700012,0.200000003,59.99000168,18.20025253,-66.37052155
+1068066,9009,2018-02-20 14:12,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,5,239.9600067,0.200000003,59.99000168,18.20025253,-66.37052155
+1067197,2107,2018-02-07 21:45,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,120.8899994,0.07,129.9900055,18.2953701,-66.3706131
+1067656,11889,2018-02-14 14:33,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Apparel,Cleats,1,56.99000168,0.050000001,59.99000168,18.25295067,-66.37059784
+1067359,1748,2018-02-10 06:30,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Fan Shop,Camping & Hiking,1,224.9900055,0.25,299.980011,18.24350929,-66.37060547
+1067477,1832,2018-02-11 23:50,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Apparel,Men's Footwear,1,120.8899994,0.07,129.9900055,18.29010963,-66.37059021
+1067477,1832,2018-02-11 23:50,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Golf,Shop By Sport,1,31.98999977,0.200000003,39.99000168,18.29010963,-66.37059021
+1067166,8295,2018-02-07 10:53,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Consumer,Footwear,As Seen on  TV!,2,167.9799957,0.159999996,99.98999786,18.21246338,-66.37057495
+1067197,2107,2018-02-07 21:45,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Women's Apparel,2,85.0,0.150000006,50.0,18.2953701,-66.3706131
+1067166,8295,2018-02-07 10:53,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Consumer,Golf,Women's Apparel,2,84.0,0.159999996,50.0,18.21246338,-66.37057495
+1068068,168,2018-02-20 14:54,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Apparel,Cleats,3,151.1699982,0.159999996,59.99000168,18.24754334,-66.02532196
+1068068,168,2018-02-20 14:54,TRANSFER,Standard Class,4,Europe,Southern Europe,Italia,Consumer,Golf,Shop By Sport,3,105.5699997,0.119999997,39.99000168,18.24754334,-66.02532196
+1067359,1748,2018-02-10 06:30,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Consumer,Footwear,Cardio Equipment,3,245.9799957,0.180000007,99.98999786,18.24350929,-66.37060547
+1067197,2107,2018-02-07 21:45,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,4,399.9599915,0.0,99.98999786,18.2953701,-66.3706131
+1067590,2802,2018-02-13 15:26,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Golf,Shop By Sport,2,69.58000183,0.129999995,39.99000168,41.42157745,-81.7248764
+1066817,10543,2018-02-02 08:37,DEBIT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Cleats,3,172.7700043,0.039999999,59.99000168,41.48575592,-81.62372589
+1067283,9328,2018-02-09 03:52,PAYMENT,First Class,1,Europe,Western Europe,Francia,Home Office,Apparel,Men's Footwear,1,103.9899979,0.200000003,129.9900055,33.92159271,-117.263176
+1067283,9328,2018-02-09 03:52,PAYMENT,First Class,1,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,296.980011,0.01,299.980011,33.92159271,-117.263176
+1067294,2429,2018-02-09 07:44,PAYMENT,Same Day,0,Europe,Western Europe,Francia,Home Office,Apparel,Men's Footwear,1,109.1900024,0.159999996,129.9900055,41.50205994,-74.01177216
+1067294,2429,2018-02-09 07:44,PAYMENT,Same Day,0,Europe,Western Europe,Francia,Home Office,Apparel,Cleats,3,134.9799957,0.25,59.99000168,41.50205994,-74.01177216
+1067854,2356,2018-02-17 11:55,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fitness,Basketball,1,263.9899902,0.119999997,299.9899902,40.32811356,-79.70446014
+1068699,2983,2018-03-01 19:58,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Home Office,Footwear,Fitness Accessories,1,449.9899902,0.25,599.9899902,39.42864227,-82.93689728
+1067889,5493,2018-02-18 00:11,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Apparel,Cleats,2,115.1800003,0.039999999,59.99000168,40.70602036,-74.08685303
+1067854,2356,2018-02-17 11:55,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Cleats,2,113.9800034,0.050000001,59.99000168,40.32811356,-79.70446014
+1067921,2215,2018-02-18 11:24,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Golf,Women's Apparel,2,90.0,0.100000001,50.0,37.67551041,-122.0496826
+1067889,5493,2018-02-18 00:11,PAYMENT,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Golf,Shop By Sport,3,99.58000183,0.170000002,39.99000168,40.70602036,-74.08685303
+1068726,8817,2018-03-02 05:25,PAYMENT,Standard Class,4,Europe,Southern Europe,Italia,Home Office,Apparel,Cleats,4,226.7599945,0.059999999,59.99000168,34.23071671,-118.5709991
+1067854,2356,2018-02-17 11:55,PAYMENT,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Cleats,5,272.9500122,0.090000004,59.99000168,40.32811356,-79.70446014
+1066886,6111,2018-02-03 08:47,PAYMENT,Standard Class,4,Europe,Northern Europe,Suecia,Home Office,Apparel,Cleats,5,239.9600067,0.200000003,59.99000168,36.54824066,-87.37922669
+1068699,2983,2018-03-01 19:58,PAYMENT,Standard Class,4,Europe,Western Europe,Francia,Home Office,Golf,Women's Apparel,5,227.5,0.090000004,50.0,39.42864227,-82.93689728
+1066747,8786,2018-02-01 08:05,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Men's Footwear,1,114.3899994,0.119999997,129.9900055,33.90319061,-118.2131882
+1066747,8786,2018-02-01 08:05,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Men's Footwear,1,113.0899963,0.129999995,129.9900055,33.90319061,-118.2131882
+1068584,6129,2018-02-28 03:40,TRANSFER,Second Class,2,Europe,Western Europe,Alemania,Home Office,Apparel,Men's Footwear,1,116.9899979,0.100000001,129.9900055,37.30478287,-120.4830017
+1068584,6129,2018-02-28 03:40,TRANSFER,Second Class,2,Europe,Western Europe,Alemania,Home Office,Fan Shop,Camping & Hiking,1,245.9799957,0.180000007,299.980011,37.30478287,-120.4830017
+1066747,8786,2018-02-01 08:05,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Golf,Women's Apparel,3,144.0,0.039999999,50.0,33.90319061,-118.2131882
+1068625,1765,2018-02-28 18:02,TRANSFER,Second Class,2,Europe,Northern Europe,Reino Unido,Home Office,Golf,Women's Apparel,3,150.0,0.0,50.0,40.60320664,-73.99624634
+1068454,9297,2018-02-26 06:08,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Fan Shop,Camping & Hiking,1,290.980011,0.029999999,299.980011,37.55712128,-121.9916382
+1068586,2448,2018-02-28 04:22,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fitness,Basketball,1,245.9900055,0.180000007,299.9899902,40.74015808,-73.84850311
+1067580,4343,2018-02-13 11:56,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,263.980011,0.119999997,299.980011,30.49506187,-84.24580383
+1068449,9844,2018-02-26 04:22,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Apparel,Men's Footwear,1,123.4899979,0.050000001,129.9900055,32.19884491,-111.0877686
+1068449,9844,2018-02-26 04:22,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Apparel,Men's Footwear,1,122.8399963,0.059999999,129.9900055,32.19884491,-111.0877686
+1067706,6981,2018-02-15 08:04,TRANSFER,Standard Class,4,Europe,Northern Europe,Noruega,Home Office,Golf,Women's Apparel,1,48.5,0.029999999,50.0,33.78245163,-118.1922455
+1068449,9844,2018-02-26 04:22,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Fan Shop,Camping & Hiking,1,284.980011,0.050000001,299.980011,32.19884491,-111.0877686
+1067706,6981,2018-02-15 08:04,TRANSFER,Standard Class,4,Europe,Northern Europe,Noruega,Home Office,Fan Shop,Camping & Hiking,1,245.9799957,0.180000007,299.980011,33.78245163,-118.1922455
+1067291,5849,2018-02-09 06:41,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Apparel,Cleats,1,56.68999863,0.059999999,59.99000168,38.45304108,-90.30644989
+1067291,5849,2018-02-09 06:41,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Apparel,Men's Footwear,1,107.8899994,0.170000002,129.9900055,38.45304108,-90.30644989
+1067291,5849,2018-02-09 06:41,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Outdoors,Kids' Golf Clubs,1,104.4499969,0.050000001,109.9499969,38.45304108,-90.30644989
+1067291,5849,2018-02-09 06:41,TRANSFER,Standard Class,4,Europe,Western Europe,Francia,Home Office,Fan Shop,Camping & Hiking,1,299.980011,0.0,299.980011,38.45304108,-90.30644989
+1068454,9297,2018-02-26 06:08,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Golf,Women's Apparel,2,87.0,0.129999995,50.0,37.55712128,-121.9916382
+1068676,576,2018-03-01 11:54,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Golf,Women's Apparel,2,87.0,0.129999995,50.0,29.66386032,-95.6342926
+1068454,9297,2018-02-26 06:08,TRANSFER,Standard Class,4,Europe,Northern Europe,Reino Unido,Home Office,Apparel,Cleats,3,167.3699951,0.07,59.99000168,37.55712128,-121.9916382
+1068676,576,2018-03-01 11:54,TRANSFER,Standard Class,4,Europe,Southern Europe,España,Home Office,Apparel,Cleats,3,152.9700012,0.150000006,59.99000168,29.66386032,-95.6342926
+1067706,6981,2018-02-15 08:04,TRANSFER,Standard Class,4,Europe,Northern Europe,Noruega,Home Office,Golf,Women's Apparel,3,127.5,0.150000006,50.0,33.78245163,-118.1922455
+1067183,1678,2018-02-07 16:50,TRANSFER,Standard Class,4,Europe,Western Europe,Suiza,Home Office,Golf,Women's Apparel,3,144.0,0.039999999,50.0,39.96343231,-75.59877014
+1067706,6981,2018-02-15 08:04,TRANSFER,Standard Class,4,Europe,Northern Europe,Noruega,Home Office,Apparel,Cleats,4,235.1600037,0.02,59.99000168,33.78245163,-118.1922455
+1067706,6981,2018-02-15 08:04,TRANSFER,Standard Class,4,Europe,Northern Europe,Noruega,Home Office,Apparel,Cleats,4,232.7599945,0.029999999,59.99000168,33.78245163,-118.1922455
+1068449,9844,2018-02-26 04:22,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Home Office,Golf,Shop By Sport,4,159.9600067,0.0,39.99000168,32.19884491,-111.0877686
+1067183,1678,2018-02-07 16:50,TRANSFER,Standard Class,4,Europe,Western Europe,Suiza,Home Office,Footwear,Cardio Equipment,4,395.9599915,0.01,99.98999786,39.96343231,-75.59877014
+1067183,1678,2018-02-07 16:50,TRANSFER,Standard Class,4,Europe,Western Europe,Suiza,Home Office,Outdoors,Kids' Golf Clubs,5,494.75,0.01,99.94999695,39.96343231,-75.59877014
+1068566,2214,2018-02-27 21:22,CASH,First Class,1,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,1,58.79000092,0.02,59.99000168,18.2725296,-66.37059784
+1068566,2214,2018-02-27 21:22,CASH,First Class,1,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,3,134.9799957,0.25,59.99000168,18.2725296,-66.37059784
+1068424,4320,2018-02-25 19:37,CASH,First Class,1,Europe,Southern Europe,Italia,Consumer,Golf,Shop By Sport,3,119.9700012,0.0,39.99000168,18.20847893,-66.37060547
+1068566,2214,2018-02-27 21:22,CASH,First Class,1,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,5,479.9500122,0.039999999,99.98999786,18.2725296,-66.37059784
+1067571,8704,2018-02-13 08:46,CASH,Standard Class,4,Europe,Western Europe,Francia,Consumer,Footwear,Cardio Equipment,1,87.98999786,0.119999997,99.98999786,18.21791649,-66.37062073
+1067571,8704,2018-02-13 08:46,CASH,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Men's Footwear,1,120.8899994,0.07,129.9900055,18.21791649,-66.37062073
+1067036,2900,2018-02-05 13:20,CASH,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Outdoors,Kids' Golf Clubs,1,102.25,0.07,109.9499969,18.2418499,-66.37059784
+1067758,6750,2018-02-16 02:17,CASH,Standard Class,4,Europe,Western Europe,Austria,Consumer,Fan Shop,Camping & Hiking,1,293.980011,0.02,299.980011,18.24964714,-66.37058258
+1067036,2900,2018-02-05 13:20,CASH,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Fan Shop,Camping & Hiking,1,248.9799957,0.170000002,299.980011,18.2418499,-66.37059784
+1068092,11964,2018-02-20 23:18,CASH,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,2,111.5800018,0.07,59.99000168,18.23886871,-66.37052918
+1067622,11952,2018-02-14 02:38,CASH,Standard Class,4,Europe,Southern Europe,España,Consumer,Apparel,Cleats,2,101.9800034,0.150000006,59.99000168,18.20906258,-66.37060547
+1067622,11952,2018-02-14 02:38,CASH,Standard Class,4,Europe,Southern Europe,España,Consumer,Apparel,Cleats,2,100.7799988,0.159999996,59.99000168,18.20906258,-66.37060547
+1067571,8704,2018-02-13 08:46,CASH,Standard Class,4,Europe,Western Europe,Francia,Consumer,Apparel,Cleats,2,95.98000336,0.200000003,59.99000168,18.21791649,-66.37062073
+1066879,11517,2018-02-03 06:20,CASH,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Golf,Shop By Sport,2,69.58000183,0.129999995,39.99000168,18.23433113,-66.37055969
+1067622,11952,2018-02-14 02:38,CASH,Standard Class,4,Europe,Southern Europe,España,Consumer,Apparel,Cleats,3,163.7700043,0.090000004,59.99000168,18.20906258,-66.37060547
+1067571,8704,2018-02-13 08:46,CASH,Standard Class,4,Europe,Western Europe,Francia,Consumer,Golf,Shop By Sport,3,117.5699997,0.02,39.99000168,18.21791649,-66.37062073
+1067758,6750,2018-02-16 02:17,CASH,Standard Class,4,Europe,Western Europe,Austria,Consumer,Footwear,Cardio Equipment,4,299.9700012,0.25,99.98999786,18.24964714,-66.37058258
+1067622,11952,2018-02-14 02:38,CASH,Standard Class,4,Europe,Southern Europe,España,Consumer,Footwear,Cardio Equipment,5,489.9500122,0.02,99.98999786,18.20906258,-66.37060547
+1067430,290,2018-02-11 07:22,DEBIT,First Class,1,Europe,Southern Europe,España,Consumer,Apparel,Men's Footwear,1,128.6900024,0.01,129.9900055,18.22408295,-66.04710388
+1067430,290,2018-02-11 07:22,DEBIT,First Class,1,Europe,Southern Europe,España,Consumer,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,18.22408295,-66.04710388
+1068509,628,2018-02-27 01:24,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,1,56.68999863,0.059999999,59.99000168,18.35907555,-66.0778656
+1068509,628,2018-02-27 01:24,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Men's Footwear,1,118.2900009,0.090000004,129.9900055,18.35907555,-66.0778656
+1067205,1785,2018-02-08 00:33,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Apparel,Cleats,1,52.79000092,0.119999997,59.99000168,18.22213173,-66.3706131
+1067269,6484,2018-02-08 22:58,DEBIT,First Class,1,Europe,Western Europe,Alemania,Consumer,Fan Shop,Camping & Hiking,1,290.980011,0.029999999,299.980011,18.29395866,-66.37052918
+1067205,1785,2018-02-08 00:33,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Footwear,Cardio Equipment,3,299.9700012,0.0,99.98999786,18.22213173,-66.3706131
+1067269,6484,2018-02-08 22:58,DEBIT,First Class,1,Europe,Western Europe,Alemania,Consumer,Golf,Women's Apparel,3,112.5,0.25,50.0,18.29395866,-66.37052918
+1067205,1785,2018-02-08 00:33,DEBIT,First Class,1,Europe,Northern Europe,Reino Unido,Consumer,Golf,Women's Apparel,4,180.0,0.100000001,50.0,18.22213173,-66.3706131
+1066931,2753,2018-02-04 00:33,PAYMENT,Second Class,2,Europe,Western Europe,Francia,Home Office,Apparel,Men's Footwear,1,127.3899994,0.02,129.9900055,18.28672028,-66.37050629
+1067892,3182,2018-02-18 01:14,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Home Office,Golf,Women's Apparel,1,49.0,0.02,50.0,18.26268196,-66.37049866
+1067892,3182,2018-02-18 01:14,PAYMENT,Second Class,2,Europe,Western Europe,Alemania,Home Office,Fan Shop,Camping & Hiking,1,248.9799957,0.170000002,299.980011,18.26268196,-66.37049866
+1067656,11889,2018-02-14 14:33,TRANSFER,Standard Class,4,Europe,Western Europe,Alemania,Consumer,Golf,Women's Apparel,5,236.25,0.059999999,50.0,18.25295067,-66.37059784

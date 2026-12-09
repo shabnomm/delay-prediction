@@ -1,0 +1,10 @@
+segment,level,n,late_rate,roc_auc,recall,precision,flag_rate,weak_segment
+shipping_mode,First Class,1262,1.0,,1.0,1.0,1.0,False
+shipping_mode,Same Day,460,0.5435,1.0,1.0,1.0,0.5435,False
+shipping_mode,Second Class,1609,0.798,0.4882,1.0,0.798,1.0,True
+shipping_mode,Standard Class,4974,0.3957,0.5132,1.0,0.3957,0.9998,True
+market,Europe,5727,0.5746,0.7766,1.0,0.5889,0.9757,False
+market,LATAM,2578,0.5714,0.7833,1.0,0.5878,0.9721,False
+customer_segment,Consumer,4295,0.5753,0.7724,1.0,0.59,0.9751,False
+customer_segment,Corporate,2512,0.5661,0.7811,1.0,0.5802,0.9757,False
+customer_segment,Home Office,1498,0.5814,0.7928,1.0,0.5986,0.9713,False

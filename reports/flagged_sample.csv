@@ -1,0 +1,301 @@
+order_id,customer_id,order_ts,shipping_mode,order_region,scheduled_days,late_risk,flag,reasons
+1068754,2424,2018-03-02 15:14:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1068736,8462,2018-03-02 08:55:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068566,2214,2018-02-27 21:22:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1068569,2755,2018-02-27 22:25:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1068503,9830,2018-02-26 23:18:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Delivered orders on this lane
+1066993,898,2018-02-04 22:16:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1068533,10699,2018-02-27 09:48:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068509,628,2018-02-27 01:24:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1066991,10769,2018-02-04 21:34:00,Same Day,Northern Europe,0.0,1.0,True,Order hour; Promised lead time (days); Customer's earlier orders
+1066948,6231,2018-02-04 06:30:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068501,2394,2018-02-26 22:36:00,Same Day,Northern Europe,0.0,1.0,True,Order hour; Promised lead time (days); Customer's past late rate
+1068500,3459,2018-02-26 22:15:00,Same Day,Southern Europe,0.0,1.0,True,Order hour; Promised lead time (days); Delivered orders on this lane
+1066782,2375,2018-02-01 20:21:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Destination country
+1066850,4253,2018-02-02 20:10:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1068442,11724,2018-02-26 01:55:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068493,7013,2018-02-26 19:47:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Delivered orders on this lane
+1068424,4320,2018-02-25 19:37:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1068384,478,2018-02-25 05:36:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068385,5923,2018-02-25 05:57:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068388,7110,2018-02-25 07:00:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068300,457,2018-02-24 00:10:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068315,6959,2018-02-24 05:26:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1066994,549,2018-02-04 22:37:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1068054,4132,2018-02-20 09:59:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068156,8233,2018-02-21 21:43:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1068157,2678,2018-02-21 22:04:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1068261,482,2018-02-23 10:31:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068262,4221,2018-02-23 10:52:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067194,7644,2018-02-07 20:42:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1067153,9360,2018-02-07 06:20:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067096,9175,2018-02-06 10:22:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067792,197,2018-02-16 14:12:00,Same Day,Southern Europe,0.0,1.0,True,Order hour; Promised lead time (days); Destination country
+1067781,1520,2018-02-16 10:21:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067936,4012,2018-02-18 16:39:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Destination country
+1067913,3547,2018-02-18 08:35:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067899,11789,2018-02-18 03:41:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067556,11199,2018-02-13 03:31:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067283,9328,2018-02-09 03:52:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067269,6484,2018-02-08 22:58:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1067606,1207,2018-02-13 21:02:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Destination country
+1067684,9862,2018-02-15 00:22:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067610,9,2018-02-13 22:26:00,Same Day,Southern Europe,0.0,1.0,True,Order hour; Promised lead time (days); Past late rate on this lane (region x mode)
+1067774,4464,2018-02-16 07:54:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067742,2793,2018-02-15 20:41:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1066787,279,2018-02-01 22:06:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Delivered orders on this lane
+1066788,2537,2018-02-01 22:27:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Past late rate on this lane (region x mode)
+1066789,11229,2018-02-01 22:48:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Delivered orders on this lane
+1067374,5600,2018-02-10 11:45:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067373,11759,2018-02-10 11:24:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068711,543,2018-03-02 00:10:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1068680,3636,2018-03-01 13:18:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Delivered orders on this lane
+1068631,697,2018-02-28 20:08:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1067232,5944,2018-02-08 10:00:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067205,1785,2018-02-08 00:33:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067520,10720,2018-02-12 14:54:00,First Class,Northern Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1067243,9227,2018-02-08 13:52:00,Same Day,Western Europe,0.0,1.0,True,Order hour; Promised lead time (days); Destination country
+1067430,290,2018-02-11 07:22:00,First Class,Southern Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067407,11789,2018-02-10 23:19:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Promised lead time (days); Past late rate on this lane (region x mode)
+1067410,5764,2018-02-11 00:22:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067429,10365,2018-02-11 07:01:00,First Class,Western Europe,1.0,1.0,True,Shipping mode; Past late rate on this lane (region x mode); Promised lead time (days)
+1067103,6523,2018-02-06 12:49:00,Second Class,Western Europe,2.0,0.7995,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1068584,6129,2018-02-28 03:40:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1068762,1761,2018-03-02 18:02:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1067019,6535,2018-02-05 07:23:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1068412,9669,2018-02-25 15:25:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1066923,11828,2018-02-03 21:45:00,Second Class,Western Europe,2.0,0.7975,True,Past late rate on this lane (region x mode); Order hour; Shipping mode
+1068327,6631,2018-02-24 09:38:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1066919,4599,2018-02-03 20:21:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1067786,3972,2018-02-16 12:06:00,Second Class,Northern Europe,2.0,0.7975,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1067852,2949,2018-02-17 11:13:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Past late rate on this lane (region x mode); Average discount rate
+1067738,1817,2018-02-15 19:17:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1067776,619,2018-02-16 08:36:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1067777,159,2018-02-16 08:57:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1067309,4459,2018-02-09 12:59:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Past late rate on this lane (region x mode); Order hour
+1066838,2040,2018-02-02 15:58:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1066775,6553,2018-02-01 17:54:00,Second Class,Western Europe,2.0,0.7975,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1066766,4114,2018-02-01 14:45:00,Second Class,Western Europe,2.0,0.7912,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1068602,10412,2018-02-28 09:59:00,Second Class,Western Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1067748,4168,2018-02-15 22:47:00,Second Class,Northern Europe,2.0,0.7912,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1067745,9476,2018-02-15 21:44:00,Second Class,Western Europe,2.0,0.7912,True,Past late rate on this lane (region x mode); Order hour; Shipping mode
+1067753,1566,2018-02-16 00:32:00,Second Class,Western Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1067642,2664,2018-02-14 09:39:00,Second Class,Southern Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Customer segment
+1067203,5539,2018-02-07 23:51:00,Second Class,Southern Europe,2.0,0.7912,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1067398,7889,2018-02-10 20:10:00,Second Class,Western Europe,2.0,0.7912,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1067613,10620,2018-02-13 23:29:00,Second Class,Northern Europe,2.0,0.7912,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1068083,5891,2018-02-20 20:09:00,Second Class,Southern Europe,2.0,0.7912,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1067024,9666,2018-02-05 09:08:00,Second Class,Western Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1068066,9009,2018-02-20 14:12:00,Second Class,Northern Europe,2.0,0.7912,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1068473,10584,2018-02-26 12:47:00,Second Class,Southern Europe,2.0,0.7912,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1068727,5880,2018-03-02 05:46:00,Second Class,Northern Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Order value
+1066979,7998,2018-02-04 17:22:00,Second Class,Western Europe,2.0,0.7912,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1066968,3816,2018-02-04 13:31:00,Second Class,Western Europe,2.0,0.7912,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1067034,1158,2018-02-05 12:38:00,Second Class,Northern Europe,2.0,0.7912,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1068352,2804,2018-02-24 18:23:00,Second Class,Northern Europe,2.0,0.7912,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1068416,7102,2018-02-25 16:49:00,Second Class,Western Europe,2.0,0.7912,True,Order hour; Past late rate on this lane (region x mode); Shipping mode
+1068421,10619,2018-02-25 18:34:00,Second Class,Southern Europe,2.0,0.7912,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1066965,8834,2018-02-04 12:28:00,Second Class,Western Europe,2.0,0.7912,True,Order hour; Past late rate on this lane (region x mode); Shipping mode
+1066931,2753,2018-02-04 00:33:00,Second Class,Western Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Order value
+1066869,2828,2018-02-03 02:50:00,Second Class,Northern Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Average discount rate
+1068764,1735,2018-03-02 18:44:00,Second Class,Western Europe,2.0,0.7912,True,Order hour; Past late rate on this lane (region x mode); Shipping mode
+1068582,10705,2018-02-28 02:58:00,Second Class,Western Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1067879,3451,2018-02-17 20:41:00,Second Class,Northern Europe,2.0,0.7912,True,Shipping mode; Order hour; Destination country
+1067076,11080,2018-02-06 03:21:00,Second Class,Western Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1067892,3182,2018-02-18 01:14:00,Second Class,Western Europe,2.0,0.7912,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1067162,5711,2018-02-07 09:29:00,Second Class,Northern Europe,2.0,0.7912,True,Shipping mode; Destination country; Past late rate on this lane (region x mode)
+1067740,732,2018-02-15 19:59:00,Second Class,Northern Europe,2.0,0.7911,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1068625,1765,2018-02-28 18:02:00,Second Class,Northern Europe,2.0,0.7911,True,Order hour; Shipping mode; Past late rate on this lane (region x mode)
+1066826,650,2018-02-02 11:46:00,Second Class,Southern Europe,2.0,0.7911,True,Shipping mode; Past late rate on this lane (region x mode); Average discount rate
+1067159,359,2018-02-07 08:26:00,Second Class,Western Europe,2.0,0.7911,True,Shipping mode; Past late rate on this lane (region x mode); Highest unit price
+1068771,283,2018-03-02 21:11:00,Second Class,Northern Europe,2.0,0.7911,True,Shipping mode; Order hour; Past late rate on this lane (region x mode)
+1066747,8786,2018-02-01 08:05:00,Second Class,Northern Europe,2.0,0.7911,True,Shipping mode; Past late rate on this lane (region x mode); Order value
+1066875,9456,2018-02-03 04:56:00,Second Class,Western Europe,2.0,0.7911,True,Shipping mode; Past late rate on this lane (region x mode); Destination country
+1067648,321,2018-02-14 11:45:00,Second Class,Southern Europe,2.0,0.7911,True,Shipping mode; Past late rate on this lane (region x mode); Customer's earlier orders
+1067760,11023,2018-02-16 02:59:00,Second Class,Southern Europe,2.0,0.7911,True,Shipping mode; Past late rate on this lane (region x mode); Customer segment
+1068233,6525,2018-02-23 00:42:00,Second Class,Northern Europe,2.0,0.7911,True,Shipping mode; Past late rate on this lane (region x mode); Average discount rate
+1067810,10899,2018-02-16 20:30:00,Standard Class,Northern Europe,4.0,0.4286,True,Destination country; Order hour; Store longitude
+1067812,4150,2018-02-16 21:12:00,Standard Class,Northern Europe,4.0,0.4286,True,Destination country; Order hour; Customer's earlier orders
+1067070,3495,2018-02-06 01:15:00,Standard Class,Northern Europe,4.0,0.4081,True,Destination country; Average discount rate; Order month
+1066886,6111,2018-02-03 08:47:00,Standard Class,Northern Europe,4.0,0.4081,True,Destination country; Average discount rate; Store longitude
+1068249,10307,2018-02-23 06:18:00,Standard Class,Southern Europe,4.0,0.4081,True,Customer's earlier orders; Customer's delivered orders on record; Average discount rate
+1068137,5580,2018-02-21 15:04:00,Standard Class,Western Europe,4.0,0.4081,True,Destination country; Order hour; Total quantity
+1068341,11197,2018-02-24 14:32:00,Standard Class,Western Europe,4.0,0.4081,True,Order hour; Destination country; Total quantity
+1066841,5069,2018-02-02 17:01:00,Standard Class,Western Europe,4.0,0.4081,True,Order hour; Destination country; Average discount rate
+1068697,9141,2018-03-01 19:16:00,Standard Class,Western Europe,4.0,0.4081,True,Destination country; Order hour; Customer's earlier orders
+1067768,3628,2018-02-16 05:47:00,Standard Class,Western Europe,4.0,0.4081,True,Destination country; Total quantity; Order value
+1067656,11889,2018-02-14 14:33:00,Standard Class,Western Europe,4.0,0.4081,True,Order hour; Destination country; Average discount rate
+1067053,1190,2018-02-05 19:18:00,Standard Class,Western Europe,4.0,0.4081,True,Destination country; Order hour; Average discount rate
+1068520,12309,2018-02-27 05:15:00,Standard Class,Western Europe,4.0,0.4081,True,Destination country; Customer's earlier orders; Order value
+1068335,11127,2018-02-24 12:26:00,Standard Class,Western Europe,4.0,0.4081,True,Destination country; Order hour; Customer's earlier orders
+1067044,4745,2018-02-05 16:08:00,Standard Class,Western Europe,4.0,0.4081,True,Destination country; Order hour; Customer's delivered orders on record
+1067183,1678,2018-02-07 16:50:00,Standard Class,Western Europe,4.0,0.4071,True,Destination country; Order hour; Customer's past late rate
+1068284,775,2018-02-23 18:34:00,Standard Class,Southern Europe,4.0,0.4071,True,Order hour; Average discount rate; Store longitude
+1066980,5697,2018-02-04 17:43:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination region; Store latitude
+1068428,3471,2018-02-25 21:01:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination country; Customer's earlier orders
+1067036,2900,2018-02-05 13:20:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination country; Destination region
+1067029,4707,2018-02-05 10:53:00,Standard Class,Western Europe,4.0,0.4071,True,Destination country; Customer's earlier orders; Average discount rate
+1068198,1230,2018-02-22 12:26:00,Standard Class,Western Europe,4.0,0.4071,True,Destination country; Order hour; Total quantity
+1068135,254,2018-02-21 14:22:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination country; Customer's earlier orders
+1068149,11926,2018-02-21 19:16:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Store latitude; Order value
+1068748,11421,2018-03-02 13:08:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination country; Customer's earlier orders
+1067533,3394,2018-02-12 19:28:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination country; Destination region
+1067561,11677,2018-02-13 05:16:00,Standard Class,Western Europe,4.0,0.4071,True,Destination country; Total quantity; Order value
+1067291,5849,2018-02-09 06:41:00,Standard Class,Western Europe,4.0,0.4071,True,Destination country; Store longitude; Destination region
+1067622,11952,2018-02-14 02:38:00,Standard Class,Southern Europe,4.0,0.4071,True,Customer's earlier orders; Store latitude; Customer's past late rate
+1067633,10155,2018-02-14 06:30:00,Standard Class,Western Europe,4.0,0.4071,True,Destination country; Total quantity; Destination region
+1067692,4025,2018-02-15 03:10:00,Standard Class,Western Europe,4.0,0.4071,True,Customer's earlier orders; Order value; Destination country
+1067482,7868,2018-02-12 01:36:00,Standard Class,Western Europe,4.0,0.4071,True,Customer's earlier orders; Total quantity; Destination country
+1067517,6051,2018-02-12 13:51:00,Standard Class,Southern Europe,4.0,0.4071,True,Order hour; Average discount rate; Store longitude
+1067706,6981,2018-02-15 08:04:00,Standard Class,Northern Europe,4.0,0.4071,True,Destination country; Order month; Store latitude
+1067208,5910,2018-02-08 01:36:00,Standard Class,Northern Europe,4.0,0.4071,True,Average discount rate; Destination country; Order value
+1068333,3499,2018-02-24 11:44:00,Standard Class,Southern Europe,4.0,0.4071,True,Total quantity; Customer's delivered orders on record; Average discount rate
+1067817,8643,2018-02-16 22:57:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Customer's earlier orders; Destination region
+1067978,11901,2018-02-19 07:22:00,Standard Class,Western Europe,4.0,0.4071,True,Customer's earlier orders; Destination country; Destination region
+1067808,450,2018-02-16 19:48:00,Standard Class,Northern Europe,4.0,0.4071,True,Destination country; Order hour; Customer's earlier orders
+1068134,2029,2018-02-21 14:01:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination country; Destination region
+1068104,5913,2018-02-21 03:30:00,Standard Class,Western Europe,4.0,0.4071,True,Destination country; Total quantity; Customer's earlier orders
+1067119,4372,2018-02-06 18:25:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination country; Store latitude
+1068003,8766,2018-02-19 16:07:00,Standard Class,Northern Europe,4.0,0.4071,True,Order hour; Customer's earlier orders; Customer's past late rate
+1067512,9764,2018-02-12 12:06:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Average discount rate; Destination region
+1067506,8091,2018-02-12 10:00:00,Standard Class,Southern Europe,4.0,0.4071,True,Customer's earlier orders; Customer's delivered orders on record; Store latitude
+1067465,3726,2018-02-11 19:38:00,Standard Class,Southern Europe,4.0,0.4071,True,Order hour; Destination country; Order value
+1067197,2107,2018-02-07 21:45:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Order value; Destination region
+1066834,3104,2018-02-02 14:34:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination country; Destination region
+1068664,12430,2018-03-01 07:42:00,Standard Class,Western Europe,4.0,0.4071,True,Destination country; Average discount rate; Destination region
+1067314,3186,2018-02-09 14:44:00,Standard Class,Northern Europe,4.0,0.4071,True,Order hour; Average discount rate; Store latitude
+1067318,3850,2018-02-09 16:08:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Destination country; Destination region
+1067334,898,2018-02-09 21:44:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Customer's earlier orders; Destination region
+1067351,4572,2018-02-10 03:42:00,Standard Class,Northern Europe,4.0,0.4071,True,Destination country; Customer's delivered orders on record; Highest unit price
+1068726,8817,2018-03-02 05:25:00,Standard Class,Southern Europe,4.0,0.4071,True,Customer's earlier orders; Customer's delivered orders on record; Order value
+1067571,8704,2018-02-13 08:46:00,Standard Class,Western Europe,4.0,0.4071,True,Store latitude; Customer's earlier orders; Destination country
+1067595,2224,2018-02-13 17:11:00,Standard Class,Western Europe,4.0,0.4071,True,Destination country; Order hour; Customer's earlier orders
+1067580,4343,2018-02-13 11:56:00,Standard Class,Western Europe,4.0,0.4071,True,Total quantity; Destination country; Destination region
+1068286,9876,2018-02-23 19:16:00,Standard Class,Western Europe,4.0,0.4071,True,Order hour; Customer's earlier orders; Destination region
+1066998,9466,2018-02-05 00:02:00,Standard Class,Southern Europe,4.0,0.4071,True,Customer's delivered orders on record; Store longitude; Average discount rate
+1068775,4077,2018-03-02 22:35:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Destination country; Destination region
+1066743,908,2018-02-01 06:41:00,Standard Class,Western Europe,4.0,0.395,True,Customer's earlier orders; Destination country; Store latitude
+1068586,2448,2018-02-28 04:22:00,Standard Class,Western Europe,4.0,0.395,True,Total quantity; Destination country; Destination region
+1066879,11517,2018-02-03 06:20:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Store latitude; Destination region
+1068596,4246,2018-02-28 07:53:00,Standard Class,Western Europe,4.0,0.395,True,Customer's earlier orders; Destination country; Store latitude
+1068591,8704,2018-02-28 06:07:00,Standard Class,Western Europe,4.0,0.395,True,Customer's earlier orders; Store latitude; Destination country
+1068397,10438,2018-02-25 10:09:00,Standard Class,Southern Europe,4.0,0.395,True,Customer's earlier orders; Customer's past late rate; Store longitude
+1068438,5710,2018-02-26 00:31:00,Standard Class,Southern Europe,4.0,0.395,True,Order value; Order weekday (0=Mon); Store latitude
+1068160,3334,2018-02-21 23:08:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Average discount rate; Destination region
+1068359,11512,2018-02-24 20:51:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Customer's earlier orders; Destination region
+1068378,5175,2018-02-25 03:30:00,Standard Class,Southern Europe,4.0,0.395,True,Customer's earlier orders; Customer's past late rate; Customer's delivered orders on record
+1067074,477,2018-02-06 02:39:00,Standard Class,Western Europe,4.0,0.395,True,Store latitude; Destination country; Customer's earlier orders
+1068372,12365,2018-02-25 01:24:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Average discount rate; Destination region
+1067065,1073,2018-02-05 23:30:00,Standard Class,Northern Europe,4.0,0.395,True,Order hour; Store latitude; Order value
+1068006,6842,2018-02-19 17:10:00,Standard Class,Southern Europe,4.0,0.395,True,Order hour; Order value; Order weekday (0=Mon)
+1067961,3532,2018-02-19 01:24:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Store latitude; Destination region
+1067190,4837,2018-02-07 19:17:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Order hour; Customer's earlier orders
+1067129,6804,2018-02-06 21:55:00,Standard Class,Northern Europe,4.0,0.395,True,Order hour; Store latitude; Customer's past late rate
+1067906,2615,2018-02-18 06:08:00,Standard Class,Western Europe,4.0,0.395,True,Destination region; Customer's delivered orders on record; Destination country
+1067758,6750,2018-02-16 02:17:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Order value; Store latitude
+1068547,8457,2018-02-27 14:43:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Destination region; Order month
+1068406,8833,2018-02-25 13:19:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Destination region; Destination country
+1068033,4756,2018-02-20 02:38:00,Standard Class,Western Europe,4.0,0.395,True,Average discount rate; Destination country; Customer's delivered orders on record
+1068178,6248,2018-02-22 05:26:00,Standard Class,Western Europe,4.0,0.395,True,Customer's earlier orders; Order value; Destination country
+1068182,2433,2018-02-22 06:50:00,Standard Class,Northern Europe,4.0,0.395,True,Average discount rate; Customer's earlier orders; Store latitude
+1068105,7754,2018-02-21 03:51:00,Standard Class,Western Europe,4.0,0.395,True,Store latitude; Order value; Destination country
+1068092,11964,2018-02-20 23:18:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Destination country; Order value
+1067545,7027,2018-02-12 23:40:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Store longitude; Destination region
+1067279,10358,2018-02-09 02:28:00,Standard Class,Western Europe,4.0,0.395,True,Store latitude; Total quantity; Destination region
+1067569,2851,2018-02-13 08:04:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Customer's earlier orders; Destination region
+1067428,8177,2018-02-11 06:40:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Customer's past late rate; Store latitude
+1067494,2664,2018-02-12 05:48:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Store latitude; Average discount rate
+1067397,8067,2018-02-10 19:49:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Destination country; Destination region
+1068643,3079,2018-03-01 00:21:00,Standard Class,Southern Europe,4.0,0.395,True,Store latitude; Highest unit price; Customer's earlier orders
+1066825,9891,2018-02-02 11:25:00,Standard Class,Southern Europe,4.0,0.395,True,Order value; Customer's past late rate; Highest unit price
+1066823,10906,2018-02-02 10:43:00,Standard Class,Southern Europe,4.0,0.395,True,Customer's earlier orders; Store latitude; Average discount rate
+1068715,12034,2018-03-02 01:34:00,Standard Class,Southern Europe,4.0,0.395,True,Customer's earlier orders; Order value; Customer's delivered orders on record
+1068679,9001,2018-03-01 12:57:00,Standard Class,Northern Europe,4.0,0.395,True,Order hour; Customer's delivered orders on record; Order month
+1067548,5426,2018-02-13 00:43:00,Standard Class,Western Europe,4.0,0.395,True,Customer's earlier orders; Destination country; Order value
+1067718,1673,2018-02-15 12:16:00,Standard Class,Northern Europe,4.0,0.395,True,Order hour; Average discount rate; Order value
+1067589,8041,2018-02-13 15:05:00,Standard Class,Northern Europe,4.0,0.395,True,Order hour; Store latitude; Average discount rate
+1067635,6031,2018-02-14 07:12:00,Standard Class,Western Europe,4.0,0.395,True,Total quantity; Destination country; Destination region
+1067702,8802,2018-02-15 06:40:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Destination region; Order value
+1068642,6049,2018-02-28 23:59:00,Standard Class,Southern Europe,4.0,0.395,True,Order hour; Customer's earlier orders; Order value
+1068610,5200,2018-02-28 12:47:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Customer's earlier orders; Destination region
+1066803,3544,2018-02-02 03:42:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Customer's earlier orders; Average discount rate
+1067359,1748,2018-02-10 06:30:00,Standard Class,Northern Europe,4.0,0.395,True,Customer's earlier orders; Store latitude; Order value
+1067307,4397,2018-02-09 12:17:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Destination region; Destination country
+1068676,576,2018-03-01 11:54:00,Standard Class,Southern Europe,4.0,0.395,True,Order value; Store longitude; Customer's past late rate
+1067526,7050,2018-02-12 17:00:00,Standard Class,Western Europe,4.0,0.395,True,Order hour; Customer's earlier orders; Destination region
+1067752,1168,2018-02-16 00:11:00,Standard Class,Western Europe,4.0,0.395,True,Average discount rate; Destination region; Store longitude
+1067895,6978,2018-02-18 02:17:00,Standard Class,Western Europe,4.0,0.395,True,Destination country; Destination region; Order month
+1067831,7174,2018-02-17 03:52:00,Standard Class,Western Europe,4.0,0.395,True,Total quantity; Destination country; Destination region
+1067889,5493,2018-02-18 00:11:00,Standard Class,Western Europe,4.0,0.395,True,Customer's earlier orders; Destination country; Destination region
+1067308,3411,2018-02-09 12:38:00,Standard Class,Western Europe,4.0,0.3845,True,Order hour; Destination country; Destination region
+1066833,969,2018-02-02 14:13:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Store longitude; Average discount rate
+1068692,11868,2018-03-01 17:31:00,Standard Class,Northern Europe,4.0,0.3845,True,Order hour; Average discount rate; Customer's past late rate
+1068699,2983,2018-03-01 19:58:00,Standard Class,Western Europe,4.0,0.3845,True,Order hour; Destination region; Destination country
+1067296,7334,2018-02-09 08:26:00,Standard Class,Western Europe,4.0,0.3845,True,Destination region; Destination country; Store latitude
+1067576,4690,2018-02-13 10:31:00,Standard Class,Southern Europe,4.0,0.3845,True,Customer's past late rate; Customer's delivered orders on record; Average discount rate
+1067624,9213,2018-02-14 03:20:00,Standard Class,Northern Europe,4.0,0.3845,True,Customer's earlier orders; Customer's past late rate; Order value
+1067691,7262,2018-02-15 02:49:00,Standard Class,Western Europe,4.0,0.3845,True,Destination region; Destination country; Customer's past late rate
+1068470,3270,2018-02-26 11:44:00,Standard Class,Northern Europe,4.0,0.3845,True,Customer's delivered orders on record; Customer's past late rate; Order month
+1068456,8208,2018-02-26 06:50:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Store latitude; Destination region
+1068245,10862,2018-02-23 04:54:00,Standard Class,Northern Europe,4.0,0.3845,True,Customer's past late rate; Customer's delivered orders on record; Order month
+1068270,6888,2018-02-23 13:40:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Store longitude; Average discount rate
+1068166,12418,2018-02-22 01:14:00,Standard Class,Northern Europe,4.0,0.3845,True,Order month; Order lines; Store longitude
+1068068,168,2018-02-20 14:54:00,Standard Class,Southern Europe,4.0,0.3845,True,Customer's earlier orders; Order hour; Customer's delivered orders on record
+1068014,3639,2018-02-19 19:59:00,Standard Class,Northern Europe,4.0,0.3845,True,Order hour; Customer's past late rate; Average discount rate
+1067806,6652,2018-02-16 19:06:00,Standard Class,Northern Europe,4.0,0.3845,True,Order hour; Order month; Average discount rate
+1067590,2802,2018-02-13 15:26:00,Standard Class,Northern Europe,4.0,0.3845,True,Order hour; Order value; Order month
+1067206,4803,2018-02-08 00:54:00,Standard Class,Northern Europe,4.0,0.3845,True,Total quantity; Main product department; Order lines
+1067224,7656,2018-02-08 07:12:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Order value; Destination region
+1067246,5158,2018-02-08 14:55:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Customer's earlier orders; Customer's delivered orders on record
+1067701,11555,2018-02-15 06:19:00,Standard Class,Northern Europe,4.0,0.3845,True,Store latitude; Total quantity; Order value
+1067804,10555,2018-02-16 18:24:00,Standard Class,Northern Europe,4.0,0.3845,True,Order hour; Customer's earlier orders; Average discount rate
+1067803,2974,2018-02-16 18:03:00,Standard Class,Northern Europe,4.0,0.3845,True,Order hour; Average discount rate; Customer's delivered orders on record
+1067734,10261,2018-02-15 17:53:00,Standard Class,Western Europe,4.0,0.3845,True,Order hour; Destination country; Destination region
+1067486,655,2018-02-12 03:00:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Store latitude; Customer's earlier orders
+1067394,6722,2018-02-10 18:46:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Store longitude; Average discount rate
+1067463,5216,2018-02-11 18:56:00,Standard Class,Western Europe,4.0,0.3845,True,Order hour; Customer's earlier orders; Destination region
+1067477,1832,2018-02-11 23:50:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Customer's delivered orders on record; Order month
+1067403,5494,2018-02-10 21:55:00,Standard Class,Northern Europe,4.0,0.3845,True,Order hour; Order value; Average discount rate
+1067854,2356,2018-02-17 11:55:00,Standard Class,Northern Europe,4.0,0.3845,True,Customer's past late rate; Main product department; Total quantity
+1067865,10974,2018-02-17 15:46:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Order value; Customer's delivered orders on record
+1067081,4113,2018-02-06 05:06:00,Standard Class,Northern Europe,4.0,0.3845,True,Order value; Main product department; Total quantity
+1067164,12261,2018-02-07 10:11:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Store longitude; Destination region
+1067091,7104,2018-02-06 08:36:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Store latitude; Highest unit price
+1067125,11068,2018-02-06 20:31:00,Standard Class,Southern Europe,4.0,0.3845,True,Customer's earlier orders; Order hour; Customer's delivered orders on record
+1067166,8295,2018-02-07 10:53:00,Standard Class,Southern Europe,4.0,0.3845,True,Store latitude; Customer's past late rate; Customer's earlier orders
+1067973,1426,2018-02-19 05:37:00,Standard Class,Northern Europe,4.0,0.3845,True,Customer's delivered orders on record; Average discount rate; Customer's earlier orders
+1067921,2215,2018-02-18 11:24:00,Standard Class,Southern Europe,4.0,0.3845,True,Customer's delivered orders on record; Store longitude; Customer's past late rate
+1067987,1021,2018-02-19 10:31:00,Standard Class,Northern Europe,4.0,0.3845,True,Customer's past late rate; Total quantity; Order month
+1068030,7696,2018-02-20 01:35:00,Standard Class,Northern Europe,4.0,0.3845,True,Store latitude; Customer's earlier orders; Order month
+1068530,7019,2018-02-27 08:45:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Destination region; Highest unit price
+1068524,2202,2018-02-27 06:39:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Store longitude; Destination region
+1068454,9297,2018-02-26 06:08:00,Standard Class,Northern Europe,4.0,0.3845,True,Customer's earlier orders; Order value; Customer's delivered orders on record
+1068450,10194,2018-02-26 04:44:00,Standard Class,Northern Europe,4.0,0.3845,True,Customer's earlier orders; Total quantity; Customer's past late rate
+1068449,9844,2018-02-26 04:22:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Destination region; Order weekday (0=Mon)
+1068432,2339,2018-02-25 22:25:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Highest unit price; Order month
+1068418,2804,2018-02-25 17:31:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Store latitude; Order month
+1068246,3214,2018-02-23 05:15:00,Standard Class,Northern Europe,4.0,0.3845,True,Average discount rate; Store latitude; Customer's delivered orders on record
+1068010,7095,2018-02-19 18:34:00,Standard Class,Western Europe,4.0,0.3845,True,Order hour; Average discount rate; Destination region
+1068086,8733,2018-02-20 21:12:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Store latitude; Customer's delivered orders on record
+1068396,11163,2018-02-25 09:48:00,Standard Class,Southern Europe,4.0,0.3845,True,Store latitude; Payment type; Highest unit price
+1067073,7543,2018-02-06 02:18:00,Standard Class,Western Europe,4.0,0.3845,True,Destination region; Customer's delivered orders on record; Customer's past late rate
+1067057,3120,2018-02-05 20:42:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Customer's past late rate; Order weekday (0=Mon)
+1067056,4491,2018-02-05 20:21:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Customer's earlier orders; Order value
+1067032,12205,2018-02-05 11:56:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Customer's earlier orders; Store longitude
+1068420,1550,2018-02-25 18:13:00,Standard Class,Southern Europe,4.0,0.3845,True,Order hour; Store latitude; Order month
+1068540,5211,2018-02-27 12:15:00,Standard Class,Western Europe,4.0,0.3845,True,Order hour; Customer's earlier orders; Destination country
+1068536,1231,2018-02-27 10:51:00,Standard Class,Western Europe,4.0,0.3845,True,Destination country; Customer's delivered orders on record; Order month
+1066944,601,2018-02-04 05:06:00,Standard Class,Southern Europe,4.0,0.3845,True,Store latitude; Order value; Store longitude
+1066939,10421,2018-02-04 03:21:00,Standard Class,Northern Europe,4.0,0.3845,True,Order month; Order weekday (0=Mon); Customer's earlier orders
+1066737,9880,2018-02-01 04:35:00,Standard Class,Northern Europe,4.0,0.3845,True,Customer's delivered orders on record; Total quantity; Order month
+1068778,986,2018-03-02 23:38:00,Standard Class,Southern Europe,4.0,0.3845,True,Store latitude; Order hour; Customer's delivered orders on record
+1068478,11716,2018-02-26 14:32:00,Standard Class,Western Europe,4.0,0.3845,True,Order hour; Destination region; Customer's delivered orders on record
+1066817,10543,2018-02-02 08:37:00,Standard Class,Northern Europe,4.0,0.3253,True,Customer's earlier orders; Store longitude; Order month
+1067361,2023,2018-02-10 07:12:00,Standard Class,Northern Europe,4.0,0.3253,True,Customer's delivered orders on record; Order month; Store longitude
+1067294,2429,2018-02-09 07:44:00,Same Day,Western Europe,0.0,0.0,False,Customer's earlier orders; Average discount rate; Destination country
+1067567,7864,2018-02-13 07:22:00,Same Day,Northern Europe,0.0,0.0,False,Customer's earlier orders; Order lines; Product departments in order
+1067348,7183,2018-02-10 02:39:00,Same Day,Western Europe,0.0,0.0,False,Order month; Customer's past late rate; Highest unit price
+1067346,6096,2018-02-10 01:57:00,Same Day,Western Europe,0.0,0.0,False,Average discount rate; Destination country; Highest unit price
+1067212,3245,2018-02-08 03:00:00,Same Day,Southern Europe,0.0,0.0,False,Store longitude; Total quantity; Payment type
+1068253,12100,2018-02-23 07:42:00,Same Day,Western Europe,0.0,0.0,False,Destination country; Order month; Store longitude
+1067822,4406,2018-02-17 00:43:00,Same Day,Western Europe,0.0,0.0,False,Customer's earlier orders; Destination country; Order value

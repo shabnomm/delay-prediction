@@ -1,0 +1,17 @@
+{
+  "order_id": 2000001,
+  "customer_id": 3182,
+  "order_ts": "2018-02-05T14:20:00",
+  "payment_type": "DEBIT",
+  "shipping_mode": "Same Day",
+  "scheduled_days": 0,
+  "market": "Europe",
+  "order_region": "Western Europe",
+  "order_country": "Francia",
+  "customer_segment": "Consumer",
+  "store_lat": 18.25,
+  "store_lon": -66.04,
+  "lines": [
+    {"department": "Fan Shop", "category": "Fishing", "quantity": 1, "unit_price": 399.98, "total": 379.98, "discount_rate": 0.05}
+  ]
+}

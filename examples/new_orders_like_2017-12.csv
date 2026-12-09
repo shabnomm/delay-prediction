@@ -1,0 +1,301 @@
+Order Id,Customer Id,order date (DateOrders),Type,Shipping Mode,Days for shipment (scheduled),Market,Order Region,Order Country,Customer Segment,Department Name,Category Name,Order Item Quantity,Order Item Total,Order Item Discount Rate,Order Item Product Price,Latitude,Longitude
+1075939,19492,2018-03-16 12:27,TRANSFER,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Fitness,Sporting Goods,1,311.3599854,0.050000001,327.75,18.27945137,-66.0370636
+1075923,19476,2018-03-16 06:51,CASH,First Class,1,Pacific Asia,South Asia,India,Corporate,Fitness,Sporting Goods,1,317.9200134,0.029999999,327.75,33.89869309,-118.1745605
+1075900,19453,2018-03-15 22:48,PAYMENT,Same Day,0,Pacific Asia,Southeast Asia,Singapur,Consumer,Fitness,Sporting Goods,1,298.25,0.090000004,327.75,34.15893936,-118.1809387
+1075889,19442,2018-03-15 18:56,DEBIT,Standard Class,4,Pacific Asia,South Asia,Afganistán,Corporate,Fitness,Sporting Goods,1,324.4700012,0.01,327.75,18.26264191,-66.03705597
+1075885,19438,2018-03-15 17:32,PAYMENT,Second Class,2,Pacific Asia,Southeast Asia,Indonesia,Home Office,Fitness,Sporting Goods,1,311.3599854,0.050000001,327.75,18.21509743,-66.0370636
+1075853,19406,2018-03-15 06:20,PAYMENT,Second Class,2,Pacific Asia,Eastern Asia,Japón,Consumer,Fitness,Sporting Goods,1,324.4700012,0.01,327.75,18.23353386,-66.0370636
+1075849,19402,2018-03-15 04:55,PAYMENT,Standard Class,4,Pacific Asia,South Asia,India,Corporate,Fitness,Sporting Goods,1,311.3599854,0.050000001,327.75,18.20433235,-66.03705597
+1075839,19392,2018-03-15 01:25,TRANSFER,Second Class,2,Pacific Asia,Eastern Asia,China,Home Office,Fitness,Sporting Goods,1,268.7600098,0.180000007,327.75,34.0256691,-84.35742188
+1075836,19389,2018-03-15 00:22,CASH,Second Class,2,Pacific Asia,Southeast Asia,Filipinas,Corporate,Fitness,Sporting Goods,1,327.75,0.0,327.75,40.64059448,-73.97518921
+1075832,19385,2018-03-14 22:58,CASH,First Class,1,Pacific Asia,South Asia,India,Corporate,Fitness,Sporting Goods,1,314.6400146,0.039999999,327.75,33.76652145,-117.9461899
+1075824,19377,2018-03-14 20:10,CASH,Standard Class,4,Pacific Asia,South Asia,Bangladés,Consumer,Fitness,Sporting Goods,1,278.5899963,0.150000006,327.75,35.36254501,-119.0186996
+1075811,19364,2018-03-14 15:37,PAYMENT,First Class,1,Pacific Asia,Eastern Asia,China,Consumer,Fitness,Sporting Goods,1,304.8099976,0.07,327.75,36.11019898,-81.52600861
+1075755,19308,2018-03-13 20:00,PAYMENT,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Fitness,Sporting Goods,1,294.980011,0.100000001,327.75,30.56995392,-92.07212067
+1075745,19298,2018-03-13 16:29,CASH,Standard Class,4,Pacific Asia,Eastern Asia,China,Corporate,Fitness,Sporting Goods,1,324.4700012,0.01,327.75,18.26010323,-66.0370636
+1075736,19289,2018-03-13 13:20,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Fitness,Sporting Goods,1,288.4200134,0.119999997,327.75,18.25956154,-66.0370636
+1075733,19286,2018-03-13 12:17,DEBIT,Second Class,2,Pacific Asia,Eastern Asia,China,Consumer,Fitness,Sporting Goods,1,275.3099976,0.159999996,327.75,40.8907814,-73.85758209
+1073218,16771,2018-02-04 19:10,TRANSFER,Standard Class,4,Pacific Asia,South Asia,India,Corporate,Fitness,Sporting Goods,1,317.9200134,0.029999999,327.75,18.24084473,-66.0370636
+1073168,16721,2018-02-04 01:39,TRANSFER,First Class,1,Pacific Asia,Southeast Asia,Filipinas,Corporate,Fitness,Sporting Goods,1,245.8099976,0.25,327.75,33.94784164,-118.2462921
+1073149,16702,2018-02-03 19:00,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Vietnam,Consumer,Fitness,Sporting Goods,1,327.75,0.0,327.75,25.74022484,-80.36169434
+1073142,16695,2018-02-03 16:33,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Fitness,Sporting Goods,1,304.8099976,0.07,327.75,18.26447868,-66.0370636
+1073118,16671,2018-02-03 08:08,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,Corea del Sur,Corporate,Fitness,Sporting Goods,1,275.3099976,0.159999996,327.75,33.86013031,-84.68437958
+1073117,16670,2018-02-03 07:47,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,Corea del Sur,Corporate,Fitness,Sporting Goods,1,272.0299988,0.170000002,327.75,33.90219879,-84.15373993
+1074769,18322,2018-02-27 10:33,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Apparel,Crafts,1,378.4100037,0.180000007,461.480011,32.72062683,-97.06020355
+1075106,18659,2018-03-04 08:37,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Corporate,Outdoors,Garden,1,503.2900085,0.059999999,532.5800171,43.02910233,-78.87342072
+1073082,16635,2018-02-02 19:31,DEBIT,Second Class,2,Pacific Asia,Oceania,Australia,Home Office,Fitness,Sporting Goods,1,275.3099976,0.159999996,327.75,37.67551041,-122.0496826
+1073970,17523,2018-02-15 18:38,DEBIT,Second Class,2,Pacific Asia,Southeast Asia,Indonesia,Consumer,Apparel,Women's Clothing,1,211.5,0.02,215.8200073,18.28030586,-66.03705597
+1074070,17623,2018-02-17 05:40,DEBIT,Standard Class,4,Pacific Asia,South Asia,India,Corporate,Book Shop,Books ,1,28.28000069,0.090000004,31.07999992,40.57566834,-74.45444489
+1076394,19947,2018-03-23 03:52,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Discs Shop,Video Games,1,36.16999817,0.090000004,39.75,42.41872406,-70.98997498
+1074614,18167,2018-02-25 04:15,CASH,First Class,1,Pacific Asia,Southeast Asia,Singapur,Consumer,Technology,Consumer Electronics,1,238.9700012,0.059999999,252.8800049,34.15459442,-119.1787262
+1074959,18512,2018-03-02 05:07,CASH,First Class,1,Pacific Asia,South Asia,India,Consumer,Apparel,Crafts,1,438.4100037,0.050000001,461.480011,37.57866669,-77.53809357
+1073763,17316,2018-02-12 18:06,CASH,First Class,1,Pacific Asia,South Asia,India,Consumer,Apparel,Women's Clothing,1,187.7599945,0.129999995,215.8200073,39.32117081,-76.61475372
+1076535,20088,2018-03-25 05:16,PAYMENT,Standard Class,4,Pacific Asia,South Asia,India,Home Office,Discs Shop,Video Games,1,34.58000183,0.129999995,39.75,18.26521301,-66.03705597
+1076519,20072,2018-03-24 23:39,DEBIT,Second Class,2,Pacific Asia,Southeast Asia,Vietnam,Consumer,Discs Shop,Video Games,1,35.77999878,0.100000001,39.75,18.20783424,-66.03705597
+1073951,17504,2018-02-15 11:58,DEBIT,Second Class,2,Pacific Asia,Oceania,Australia,Consumer,Apparel,Women's Clothing,1,209.3500061,0.029999999,215.8200073,18.20212174,-66.03705597
+1074252,17805,2018-02-19 21:25,CASH,Second Class,2,Pacific Asia,Oceania,Australia,Corporate,Discs Shop,CDs ,1,9.260000229,0.180000007,11.28999996,18.21535111,-66.03704834
+1074714,18267,2018-02-26 15:17,CASH,Standard Class,4,Pacific Asia,Eastern Asia,China,Corporate,Technology,Consumer Electronics,1,209.8899994,0.170000002,252.8800049,18.27825356,-66.03705597
+1074001,17554,2018-02-16 05:29,TRANSFER,First Class,1,Pacific Asia,South Asia,India,Home Office,Book Shop,Books ,1,29.53000069,0.050000001,31.07999992,18.26373291,-66.03705597
+1074460,18013,2018-02-22 22:18,CASH,Second Class,2,Pacific Asia,Southeast Asia,Vietnam,Consumer,Apparel,Children's Clothing,1,349.9599915,0.02,357.1000061,39.42864227,-82.93689728
+1074708,18261,2018-02-26 13:11,CASH,Same Day,0,Pacific Asia,South Asia,India,Corporate,Technology,Consumer Electronics,1,247.8200073,0.02,252.8800049,40.21145248,-77.0072937
+1074711,18264,2018-02-26 14:14,CASH,Same Day,0,Pacific Asia,Southeast Asia,Indonesia,Corporate,Technology,Consumer Electronics,1,189.6600037,0.25,252.8800049,31.72096634,-106.3431778
+1076395,19948,2018-03-23 04:13,CASH,Second Class,2,Pacific Asia,Oceania,Australia,Corporate,Discs Shop,Video Games,1,36.97000122,0.07,39.75,29.58152199,-95.76487732
+1076448,20001,2018-03-23 22:47,CASH,Second Class,2,Pacific Asia,South Asia,Pakistán,Corporate,Discs Shop,Video Games,1,36.16999817,0.090000004,39.75,39.93561935,-83.13851166
+1073064,16617,2018-02-02 13:13,PAYMENT,First Class,1,Pacific Asia,Southeast Asia,Tailandia,Consumer,Pet Shop,Pet Supplies,1,71.73999786,0.150000006,84.40000153,34.2395134,-119.1972198
+1075292,18845,2018-03-07 01:47,PAYMENT,Same Day,0,Pacific Asia,South Asia,India,Consumer,Health and Beauty ,Health and Beauty,1,290.1099854,0.01,293.0400085,40.79833603,-74.19944
+1074507,18060,2018-02-23 14:46,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Technology,Computers,1,1425.0,0.050000001,1500.0,18.2328682,-66.03705597
+1074668,18221,2018-02-25 23:10,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Technology,Consumer Electronics,1,238.9700012,0.059999999,252.8800049,18.21775627,-66.0370636
+1073737,17290,2018-02-12 09:00,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Apparel,Women's Clothing,1,213.6600037,0.01,215.8200073,18.23298645,-66.03705597
+1077085,20638,2018-04-02 05:57,DEBIT,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Apparel,Women's Clothing,1,203.9499969,0.059999999,215.8200073,18.21998596,-66.03705597
+1074419,17972,2018-02-22 07:56,DEBIT,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Apparel,Children's Clothing,1,332.1000061,0.07,357.1000061,18.22084999,-66.03705597
+1077083,20636,2018-04-02 05:15,DEBIT,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Apparel,Women's Clothing,1,196.3999939,0.090000004,215.8200073,18.27030373,-66.03705597
+1074033,17586,2018-02-16 16:42,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Book Shop,Books ,1,27.96999931,0.100000001,31.07999992,18.25613213,-66.03705597
+1076436,19989,2018-03-23 18:35,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Vietnam,Consumer,Discs Shop,Video Games,1,38.95999908,0.02,39.75,18.22845459,-66.03705597
+1073560,17113,2018-02-09 18:59,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,Video Games,1,37.56000137,0.059999999,39.75,18.28750229,-66.03705597
+1075009,18562,2018-03-02 22:38,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Discs Shop,DVDs,1,136.4400024,0.170000002,164.3800049,18.22499847,-66.03704834
+1076692,20245,2018-03-27 12:16,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Discs Shop,Video Games,1,31.79999924,0.200000003,39.75,18.24729538,-66.0370636
+1073998,17551,2018-02-16 04:26,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Book Shop,Books ,1,28.28000069,0.090000004,31.07999992,18.26428223,-66.03705597
+1074424,17977,2018-02-22 09:41,CASH,Standard Class,4,Pacific Asia,South Asia,Bangladés,Corporate,Apparel,Children's Clothing,1,349.9599915,0.02,357.1000061,37.63788986,-122.0765686
+1073729,17282,2018-02-12 06:12,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Apparel,Women's Clothing,1,194.2400055,0.100000001,215.8200073,40.86107254,-73.88993073
+1076802,20355,2018-03-29 02:48,DEBIT,First Class,1,Pacific Asia,Eastern Asia,China,Corporate,Discs Shop,Video Games,1,32.99000168,0.170000002,39.75,25.62114906,-80.41641235
+1076909,20462,2018-03-30 16:17,DEBIT,First Class,1,Pacific Asia,South Asia,India,Corporate,Apparel,Women's Clothing,1,211.5,0.02,215.8200073,40.04463959,-83.16507721
+1073613,17166,2018-02-10 13:33,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Discs Shop,Video Games,1,36.97000122,0.07,39.75,18.20906067,-66.0370636
+1075338,18891,2018-03-07 17:54,DEBIT,First Class,1,Pacific Asia,Southeast Asia,Vietnam,Corporate,Apparel,Men's Clothing,1,199.25,0.059999999,210.8500061,18.20292664,-66.0370636
+1076312,19865,2018-03-21 23:08,DEBIT,First Class,1,Pacific Asia,Southeast Asia,Camboya,Corporate,Discs Shop,Video Games,1,39.75,0.0,39.75,18.29059219,-66.0370636
+1075494,19047,2018-03-10 00:33,PAYMENT,Second Class,2,Pacific Asia,South Asia,India,Corporate,Pet Shop,Pet Supplies,1,79.76000214,0.059999999,84.40000153,38.79660034,-90.34640503
+1074541,18094,2018-02-24 02:40,CASH,Standard Class,4,Pacific Asia,Southeast Asia,Vietnam,Consumer,Technology,Computers,1,1395.0,0.07,1500.0,33.97114563,-117.9650879
+1074923,18476,2018-03-01 16:30,CASH,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Apparel,Crafts,1,438.4100037,0.050000001,461.480011,33.82506943,-117.5263596
+1074738,18291,2018-02-26 23:42,CASH,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Apparel,Crafts,1,406.1000061,0.119999997,461.480011,38.34882355,-121.9724197
+1074003,17556,2018-02-16 06:11,CASH,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Book Shop,Books ,1,30.14999962,0.029999999,31.07999992,47.70080566,-122.3029633
+1076383,19936,2018-03-23 00:01,CASH,Standard Class,4,Pacific Asia,Eastern Asia,Japón,Consumer,Discs Shop,Video Games,1,39.34999847,0.01,39.75,36.09841919,-115.1332703
+1076419,19972,2018-03-23 12:37,CASH,Standard Class,4,Pacific Asia,Southeast Asia,Malasia,Consumer,Discs Shop,Video Games,1,39.34999847,0.01,39.75,30.47071457,-97.64977264
+1073545,17098,2018-02-09 13:44,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,Video Games,1,38.56000137,0.029999999,39.75,33.68620682,-84.49389648
+1076591,20144,2018-03-26 00:53,CASH,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Discs Shop,Video Games,1,35.77999878,0.100000001,39.75,42.43819809,-83.17873383
+1076735,20288,2018-03-28 03:20,CASH,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Discs Shop,Video Games,1,35.77999878,0.100000001,39.75,46.18856049,-123.102623
+1074995,18548,2018-03-02 17:44,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,DVDs,1,144.6499939,0.119999997,164.3800049,36.82690048,-119.6776962
+1074340,17893,2018-02-21 04:15,PAYMENT,Second Class,2,Pacific Asia,Oceania,Australia,Consumer,Technology,Cameras ,1,429.4400024,0.050000001,452.0400085,41.43119431,-87.35298157
+1074695,18248,2018-02-26 08:38,PAYMENT,Second Class,2,Pacific Asia,South Asia,India,Consumer,Technology,Consumer Electronics,1,207.3600006,0.180000007,252.8800049,40.56678009,-74.11734772
+1074359,17912,2018-02-21 10:55,PAYMENT,Second Class,2,Pacific Asia,Southeast Asia,Filipinas,Consumer,Apparel,Children's Clothing,1,299.9599915,0.159999996,357.1000061,35.18754196,-101.8676224
+1074080,17633,2018-02-17 09:10,PAYMENT,Second Class,2,Pacific Asia,South Asia,India,Consumer,Apparel,Baby ,1,44.31000137,0.25,59.08000183,33.67670822,-117.9219055
+1074198,17751,2018-02-19 02:30,DEBIT,Second Class,2,Pacific Asia,Oceania,Australia,Corporate,Discs Shop,CDs ,1,9.260000229,0.180000007,11.28999996,18.29289627,-66.03705597
+1074688,18241,2018-02-26 06:10,DEBIT,Standard Class,4,Pacific Asia,South Asia,India,Corporate,Technology,Consumer Electronics,1,242.7599945,0.039999999,252.8800049,18.23683739,-66.0370636
+1075631,19184,2018-03-12 00:33,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Corporate,Pet Shop,Pet Supplies,1,70.90000153,0.159999996,84.40000153,18.23828888,-66.03704834
+1073059,16612,2018-02-02 11:28,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Corporate,Pet Shop,Pet Supplies,1,63.29999924,0.25,84.40000153,18.20061302,-66.0370636
+1073795,17348,2018-02-13 05:19,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Apparel,Women's Clothing,1,176.9700012,0.180000007,215.8200073,18.24101257,-66.03705597
+1076276,19829,2018-03-21 10:31,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Corporate,Discs Shop,Video Games,1,39.75,0.0,39.75,18.24583244,-66.0370636
+1076826,20379,2018-03-29 11:13,DEBIT,First Class,1,Pacific Asia,South Asia,Pakistán,Consumer,Apparel,Women's Clothing,1,181.2899933,0.159999996,215.8200073,40.82476044,-73.94992065
+1077147,20700,2018-04-03 03:40,DEBIT,First Class,1,Pacific Asia,Southeast Asia,Indonesia,Consumer,Apparel,Women's Clothing,1,172.6600037,0.200000003,215.8200073,33.52104187,-82.04935455
+1074330,17883,2018-02-21 00:45,DEBIT,First Class,1,Pacific Asia,South Asia,India,Consumer,Discs Shop,CDs ,1,10.15999985,0.100000001,11.28999996,33.86329651,-117.9716263
+1074488,18041,2018-02-23 08:06,DEBIT,Same Day,0,Pacific Asia,Eastern Asia,China,Consumer,Technology,Computers,1,1417.5,0.059999999,1500.0,37.69120026,-97.42577362
+1075511,19064,2018-03-10 06:30,DEBIT,Same Day,0,Pacific Asia,South Asia,Pakistán,Consumer,Pet Shop,Pet Supplies,1,78.48999786,0.07,84.40000153,34.15697479,-117.4821548
+1075541,19094,2018-03-10 17:01,PAYMENT,Standard Class,4,Pacific Asia,South Asia,India,Corporate,Pet Shop,Pet Supplies,1,70.90000153,0.159999996,84.40000153,41.8719368,-71.38621521
+1076475,20028,2018-03-24 08:14,DEBIT,Same Day,0,Pacific Asia,Oceania,Australia,Corporate,Discs Shop,Video Games,1,29.80999947,0.25,39.75,44.0263443,-123.0935287
+1074187,17740,2018-02-18 22:39,DEBIT,Second Class,2,Pacific Asia,Southeast Asia,Indonesia,Corporate,Apparel,Baby ,1,59.08000183,0.0,59.08000183,35.13623428,-106.5444183
+1074838,18391,2018-02-28 10:44,DEBIT,Second Class,2,Pacific Asia,Southeast Asia,Filipinas,Corporate,Apparel,Crafts,1,461.480011,0.0,461.480011,32.74953461,-117.1046524
+1074050,17603,2018-02-16 22:39,DEBIT,Second Class,2,Pacific Asia,Oceania,Australia,Corporate,Book Shop,Books ,1,27.35000038,0.119999997,31.07999992,28.60344505,-81.31519318
+1076214,19767,2018-03-20 12:48,DEBIT,Second Class,2,Pacific Asia,Oceania,Australia,Corporate,Fan Shop,Toys,1,10.72999954,0.07,11.53999996,40.76358032,-73.83003998
+1076209,19762,2018-03-20 11:03,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Fan Shop,Toys,1,9.81000042,0.150000006,11.53999996,18.20536423,-66.03705597
+1076155,19708,2018-03-19 16:08,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Fan Shop,Toys,1,9.81000042,0.150000006,11.53999996,33.97934723,-118.2500534
+1076149,19702,2018-03-19 14:02,DEBIT,Same Day,0,Pacific Asia,Southeast Asia,Camboya,Home Office,Fan Shop,Toys,1,11.53999996,0.0,11.53999996,40.70845795,-74.25527954
+1076123,19676,2018-03-19 04:55,TRANSFER,Second Class,2,Pacific Asia,Southeast Asia,Filipinas,Corporate,Fan Shop,Toys,1,10.5,0.090000004,11.53999996,18.26840019,-66.03705597
+1076122,19675,2018-03-19 04:34,TRANSFER,Second Class,2,Pacific Asia,Southeast Asia,Filipinas,Consumer,Fan Shop,Toys,1,10.39000034,0.100000001,11.53999996,44.07599258,-120.9686584
+1076117,19670,2018-03-19 02:49,DEBIT,Standard Class,4,Pacific Asia,South Asia,India,Home Office,Fan Shop,Toys,1,9.579999924,0.170000002,11.53999996,41.27436829,-111.9628677
+1076107,19660,2018-03-18 23:19,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Consumer,Fan Shop,Toys,1,10.90999985,0.059999999,11.53999996,40.9032135,-73.85517883
+1076087,19640,2018-03-18 16:18,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Fan Shop,Toys,1,10.5,0.090000004,11.53999996,33.81632614,-84.44550324
+1076086,19639,2018-03-18 15:57,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Fan Shop,Toys,1,10.39000034,0.100000001,11.53999996,18.21250343,-66.03705597
+1076069,19622,2018-03-18 10:00,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Home Office,Fan Shop,Toys,1,10.5,0.090000004,11.53999996,34.11436462,-118.192482
+1076042,19595,2018-03-18 00:32,CASH,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Fan Shop,Toys,1,8.659999847,0.25,11.53999996,18.22846222,-66.03705597
+1076039,19592,2018-03-17 23:29,PAYMENT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Fan Shop,Toys,1,11.31000042,0.02,11.53999996,33.85414505,-118.191597
+1076035,19588,2018-03-17 22:05,DEBIT,First Class,1,Pacific Asia,Southeast Asia,Tailandia,Consumer,Fan Shop,Toys,1,10.90999985,0.059999999,11.53999996,18.22541809,-66.03705597
+1076034,19587,2018-03-17 21:44,CASH,First Class,1,Pacific Asia,Southeast Asia,Tailandia,Consumer,Fan Shop,Toys,1,10.72999954,0.07,11.53999996,34.01664734,-117.7035217
+1076030,19583,2018-03-17 20:20,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Fan Shop,Toys,1,10.03999996,0.129999995,11.53999996,35.13623428,-106.5444183
+1076008,19561,2018-03-17 12:38,PAYMENT,Second Class,2,Pacific Asia,Oceania,Australia,Corporate,Fan Shop,Toys,1,9.460000038,0.180000007,11.53999996,18.23207855,-66.03704834
+1075994,19547,2018-03-17 07:43,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Malasia,Corporate,Fan Shop,Toys,1,10.03999996,0.129999995,11.53999996,18.23877907,-66.03705597
+1075986,19539,2018-03-17 04:55,PAYMENT,Second Class,2,Pacific Asia,South Asia,Pakistán,Consumer,Fan Shop,Toys,1,11.42000008,0.01,11.53999996,18.25960732,-66.03705597
+1075974,19527,2018-03-17 00:43,PAYMENT,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Fan Shop,Toys,1,9.68999958,0.159999996,11.53999996,18.29524994,-66.03705597
+1075940,19493,2018-03-16 12:48,DEBIT,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Fan Shop,Toys,1,10.03999996,0.129999995,11.53999996,38.25131607,-122.0456543
+1073472,17025,2018-02-08 12:09,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Home Office,Fan Shop,Toys,1,9.579999924,0.170000002,11.53999996,18.22293091,-66.03704834
+1073466,17019,2018-02-08 10:03,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Fan Shop,Toys,1,11.31000042,0.02,11.53999996,18.2385807,-66.03705597
+1073457,17010,2018-02-08 06:54,PAYMENT,First Class,1,Pacific Asia,Southeast Asia,Indonesia,Consumer,Fan Shop,Toys,1,10.03999996,0.129999995,11.53999996,41.13984299,-112.0788116
+1073437,16990,2018-02-07 23:54,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Vietnam,Consumer,Fan Shop,Toys,1,9.68999958,0.159999996,11.53999996,43.40317917,-83.9552536
+1073394,16947,2018-02-07 08:50,CASH,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Fan Shop,Toys,1,11.31000042,0.02,11.53999996,18.22502136,-66.0370636
+1073385,16938,2018-02-07 05:41,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Fan Shop,Toys,1,10.03999996,0.129999995,11.53999996,18.23347092,-66.0370636
+1073378,16931,2018-02-07 03:13,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Fan Shop,Toys,1,11.53999996,0.0,11.53999996,18.24787712,-66.03705597
+1073376,16929,2018-02-07 02:31,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Fan Shop,Toys,1,11.31000042,0.02,11.53999996,18.25859642,-66.03705597
+1073370,16923,2018-02-07 00:25,PAYMENT,Standard Class,4,Pacific Asia,South Asia,Bangladés,Consumer,Fan Shop,Toys,1,10.5,0.090000004,11.53999996,33.9956665,-117.8156967
+1073361,16914,2018-02-06 21:16,TRANSFER,First Class,1,Pacific Asia,Oceania,Australia,Home Office,Fan Shop,Toys,1,8.659999847,0.25,11.53999996,40.62195587,-111.9332733
+1073333,16886,2018-02-06 11:27,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Fan Shop,Toys,1,10.39000034,0.100000001,11.53999996,18.24428368,-66.03705597
+1073308,16861,2018-02-06 02:42,DEBIT,Second Class,2,Pacific Asia,Southeast Asia,Indonesia,Corporate,Fan Shop,Toys,1,9.229999542,0.200000003,11.53999996,18.21238899,-66.03704834
+1073289,16842,2018-02-05 20:03,DEBIT,First Class,1,Pacific Asia,South Asia,Bangladés,Corporate,Fan Shop,Toys,1,8.659999847,0.25,11.53999996,18.27635384,-66.03705597
+1073284,16837,2018-02-05 18:17,DEBIT,First Class,1,Pacific Asia,South Asia,India,Consumer,Fan Shop,Toys,1,11.07999992,0.039999999,11.53999996,33.90219879,-84.15373993
+1073281,16834,2018-02-05 17:14,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Fan Shop,Toys,1,10.72999954,0.07,11.53999996,34.13932037,-117.9074402
+1073277,16830,2018-02-05 15:50,PAYMENT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Fan Shop,Toys,1,10.03999996,0.129999995,11.53999996,40.3957901,-111.5488815
+1073275,16828,2018-02-05 15:08,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Fan Shop,Toys,1,9.68999958,0.159999996,11.53999996,18.21474838,-66.03705597
+1073266,16819,2018-02-05 11:59,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Fan Shop,Toys,1,11.07999992,0.039999999,11.53999996,42.52365494,-85.69445801
+1073263,16816,2018-02-05 10:56,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Corporate,Fan Shop,Toys,1,10.72999954,0.07,11.53999996,18.23358917,-66.0370636
+1073257,16810,2018-02-05 08:50,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Consumer,Fan Shop,Toys,1,9.68999958,0.159999996,11.53999996,18.23182678,-66.0370636
+1073256,16809,2018-02-05 08:29,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Home Office,Fan Shop,Toys,1,9.579999924,0.170000002,11.53999996,43.16891098,-78.69216156
+1073246,16799,2018-02-05 04:59,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Fan Shop,Toys,1,10.90999985,0.059999999,11.53999996,18.2364502,-66.03705597
+1073238,16791,2018-02-05 02:11,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,China,Home Office,Fan Shop,Toys,1,9.579999924,0.170000002,11.53999996,33.76652145,-117.9461899
+1075013,18566,2018-03-03 00:02,PAYMENT,First Class,1,Pacific Asia,South Asia,India,Consumer,Discs Shop,DVDs,1,144.6499939,0.119999997,164.3800049,18.29794121,-66.03704834
+1074148,17701,2018-02-18 08:59,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Apparel,Baby ,1,57.31000137,0.029999999,59.08000183,45.44815064,-122.7694931
+1074476,18029,2018-02-23 03:54,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Apparel,Children's Clothing,1,342.8200073,0.039999999,357.1000061,33.53771973,-112.2307434
+1075237,18790,2018-03-06 06:31,CASH,Second Class,2,Pacific Asia,South Asia,India,Home Office,Health and Beauty ,Health and Beauty,1,287.1799927,0.02,293.0400085,33.98581696,-118.0808716
+1074783,18336,2018-02-27 15:27,CASH,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Home Office,Apparel,Crafts,1,456.8699951,0.01,461.480011,40.77587891,-73.98165894
+1075633,19186,2018-03-12 01:15,DEBIT,Second Class,2,Pacific Asia,South Asia,India,Consumer,Pet Shop,Pet Supplies,1,73.43000031,0.129999995,84.40000153,38.25131607,-122.0456543
+1073782,17335,2018-02-13 00:46,DEBIT,Second Class,2,Pacific Asia,Oceania,Australia,Consumer,Apparel,Women's Clothing,1,189.9199982,0.119999997,215.8200073,33.50244904,-117.1325531
+1073980,17533,2018-02-15 22:08,DEBIT,Second Class,2,Pacific Asia,Eastern Asia,China,Consumer,Book Shop,Books ,1,28.28000069,0.090000004,31.07999992,33.06927109,-116.5786438
+1076706,20259,2018-03-27 17:10,PAYMENT,Second Class,2,Pacific Asia,South Asia,India,Corporate,Discs Shop,Video Games,1,38.95999908,0.02,39.75,18.28821373,-66.03704834
+1076769,20322,2018-03-28 15:14,PAYMENT,Second Class,2,Pacific Asia,Oceania,Australia,Corporate,Discs Shop,Video Games,1,34.58000183,0.129999995,39.75,18.25351143,-66.0370636
+1077149,20702,2018-04-03 04:22,TRANSFER,First Class,1,Pacific Asia,Southeast Asia,Myanmar (Birmania),Corporate,Apparel,Women's Clothing,1,179.1300049,0.170000002,215.8200073,41.09803391,-111.9948654
+1075218,18771,2018-03-05 23:51,TRANSFER,Second Class,2,Pacific Asia,Oceania,Australia,Corporate,Health and Beauty ,Health and Beauty,1,284.25,0.029999999,293.0400085,41.36125946,-82.11012268
+1075600,19153,2018-03-11 13:41,TRANSFER,Second Class,2,Pacific Asia,Eastern Asia,China,Corporate,Pet Shop,Pet Supplies,1,76.80000305,0.090000004,84.40000153,40.35264587,-74.647789
+1073966,17519,2018-02-15 17:14,TRANSFER,Second Class,2,Pacific Asia,Southeast Asia,Tailandia,Corporate,Apparel,Women's Clothing,1,203.9499969,0.059999999,215.8200073,29.52998352,-98.60829163
+1075062,18615,2018-03-03 17:12,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Discs Shop,DVDs,1,134.7899933,0.180000007,164.3800049,41.96846008,-87.65660858
+1074638,18191,2018-02-25 12:39,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Technology,Consumer Electronics,1,252.8800049,0.0,252.8800049,33.40356064,-112.0214005
+1072964,16517,2018-02-01 02:11,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,Japón,Corporate,Pet Shop,Pet Supplies,1,81.01999664,0.039999999,84.40000153,32.81010819,-96.68649292
+1075506,19059,2018-03-10 04:45,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,China,Corporate,Pet Shop,Pet Supplies,1,71.73999786,0.150000006,84.40000153,37.16918945,-76.54801178
+1073871,17424,2018-02-14 07:57,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Apparel,Women's Clothing,1,187.7599945,0.129999995,215.8200073,40.73192978,-73.8688736
+1077075,20628,2018-04-02 02:27,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Corporate,Apparel,Women's Clothing,1,172.6600037,0.200000003,215.8200073,32.73230743,-97.47290802
+1073511,17064,2018-02-09 01:49,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,Corea del Sur,Corporate,Discs Shop,Video Games,1,39.34999847,0.01,39.75,26.15128136,-80.21017456
+1074079,17632,2018-02-17 08:49,TRANSFER,Standard Class,4,Pacific Asia,South Asia,India,Corporate,Apparel,Baby ,1,59.08000183,0.0,59.08000183,33.80229187,-118.1892242
+1074205,17758,2018-02-19 04:57,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Discs Shop,CDs ,1,10.27000046,0.090000004,11.28999996,25.74613953,-80.39176178
+1074918,18471,2018-03-01 14:45,PAYMENT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Apparel,Crafts,1,406.1000061,0.119999997,461.480011,43.16891098,-78.69216156
+1074672,18225,2018-02-26 00:34,PAYMENT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Technology,Consumer Electronics,1,247.8200073,0.02,252.8800049,37.00850678,-121.5172653
+1077179,20732,2018-04-03 14:53,PAYMENT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Apparel,Women's Clothing,1,211.5,0.02,215.8200073,42.20660782,-83.1534729
+1073772,17325,2018-02-12 21:16,PAYMENT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Apparel,Women's Clothing,1,211.5,0.02,215.8200073,36.54824066,-87.37922669
+1073942,17495,2018-02-15 08:49,PAYMENT,Standard Class,4,Pacific Asia,Eastern Asia,Corea del Sur,Consumer,Apparel,Women's Clothing,1,183.4499969,0.150000006,215.8200073,33.9956665,-117.8156967
+1077025,20578,2018-04-01 08:56,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Apparel,Women's Clothing,1,183.4499969,0.150000006,215.8200073,34.03303146,-117.6386414
+1073707,17260,2018-02-11 22:29,PAYMENT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Apparel,Women's Clothing,1,181.2899933,0.159999996,215.8200073,34.12992477,-117.2789154
+1077060,20613,2018-04-01 21:12,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Apparel,Women's Clothing,1,181.2899933,0.159999996,215.8200073,33.93463516,-84.18406677
+1074931,18484,2018-03-01 19:18,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Apparel,Crafts,1,378.4100037,0.180000007,461.480011,40.65559006,-73.9330368
+1073994,17547,2018-02-16 03:02,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Consumer,Book Shop,Books ,1,26.42000008,0.150000006,31.07999992,39.65353012,-78.76384735
+1076575,20128,2018-03-25 19:16,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Consumer,Discs Shop,Video Games,1,36.97000122,0.07,39.75,29.83435631,-95.33792877
+1073533,17086,2018-02-09 09:32,PAYMENT,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Discs Shop,Video Games,1,32.59999847,0.180000007,39.75,41.50521088,-87.64087677
+1075380,18933,2018-03-08 08:37,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Discs Shop,Music,1,213.7299957,0.180000007,260.6499939,41.51570129,-81.57466888
+1076993,20546,2018-03-31 21:43,PAYMENT,Standard Class,4,Pacific Asia,South Asia,Pakistán,Corporate,Apparel,Women's Clothing,1,196.3999939,0.090000004,215.8200073,18.20612717,-66.0370636
+1073797,17350,2018-02-13 06:01,PAYMENT,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Apparel,Women's Clothing,1,181.2899933,0.159999996,215.8200073,18.20804215,-66.03704834
+1074735,18288,2018-02-26 22:38,PAYMENT,Standard Class,4,Pacific Asia,South Asia,Bangladés,Corporate,Apparel,Crafts,1,387.6400146,0.159999996,461.480011,18.20600128,-66.03705597
+1076381,19934,2018-03-22 23:18,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Singapur,Corporate,Discs Shop,Video Games,1,38.56000137,0.029999999,39.75,18.2063179,-66.03705597
+1074562,18115,2018-02-24 10:02,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Technology,Computers,1,1440.0,0.039999999,1500.0,41.44094086,-81.70545197
+1075652,19205,2018-03-12 07:54,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Pet Shop,Pet Supplies,1,74.26999664,0.119999997,84.40000153,42.33019257,-83.39046478
+1075243,18796,2018-03-06 08:37,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Health and Beauty ,Health and Beauty,1,243.2200012,0.170000002,293.0400085,33.76652145,-117.9461899
+1073773,17326,2018-02-12 21:37,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Apparel,Women's Clothing,1,213.6600037,0.01,215.8200073,33.4926796,-112.2088623
+1073862,17415,2018-02-14 04:47,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Apparel,Women's Clothing,1,211.5,0.02,215.8200073,33.63584137,-117.9041443
+1074958,18511,2018-03-02 04:46,DEBIT,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Apparel,Crafts,1,436.1000061,0.059999999,461.480011,42.90983582,-85.68525696
+1073870,17423,2018-02-14 07:36,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Apparel,Women's Clothing,1,183.4499969,0.150000006,215.8200073,34.40839386,-117.304985
+1074875,18428,2018-02-28 23:41,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Consumer,Apparel,Crafts,1,346.1099854,0.25,461.480011,33.0319519,-96.84738159
+1075406,18959,2018-03-08 17:43,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Discs Shop,Music,1,242.3999939,0.07,260.6499939,42.72396851,-71.18476868
+1076790,20343,2018-03-28 22:36,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Singapur,Consumer,Discs Shop,Video Games,1,36.16999817,0.090000004,39.75,42.34844208,-83.43744659
+1073855,17408,2018-02-14 02:20,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Apparel,Women's Clothing,1,194.2400055,0.100000001,215.8200073,40.32811356,-79.70446014
+1076755,20308,2018-03-28 10:20,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Discs Shop,Video Games,1,36.97000122,0.07,39.75,42.52627564,-70.92703247
+1074344,17897,2018-02-21 05:39,DEBIT,First Class,1,Pacific Asia,Southeast Asia,Singapur,Home Office,Technology,Cameras ,1,447.519989,0.01,452.0400085,34.19534683,-118.4487534
+1075317,18870,2018-03-07 10:32,DEBIT,First Class,1,Pacific Asia,Southeast Asia,Filipinas,Home Office,Apparel,Men's Clothing,1,189.7700043,0.100000001,210.8500061,36.70795059,-121.6539993
+1075722,19275,2018-03-13 08:26,DEBIT,Same Day,0,Pacific Asia,Oceania,Australia,Home Office,Pet Shop,Pet Supplies,1,71.73999786,0.150000006,84.40000153,35.68884659,-86.81004334
+1075309,18862,2018-03-07 07:44,DEBIT,Same Day,0,Pacific Asia,Southeast Asia,Indonesia,Home Office,Apparel,Men's Clothing,1,158.1399994,0.25,210.8500061,39.70932007,-104.8145828
+1077035,20588,2018-04-01 12:26,DEBIT,Second Class,2,Pacific Asia,South Asia,India,Home Office,Apparel,Women's Clothing,1,211.5,0.02,215.8200073,25.8127842,-80.19547272
+1076741,20294,2018-03-28 05:26,DEBIT,Second Class,2,Pacific Asia,Eastern Asia,China,Home Office,Discs Shop,Video Games,1,38.56000137,0.029999999,39.75,34.94900131,-120.4456711
+1076248,19801,2018-03-21 00:43,DEBIT,Second Class,2,Pacific Asia,South Asia,India,Home Office,Discs Shop,Video Games,1,34.97999954,0.119999997,39.75,45.45874023,-122.5946426
+1074168,17721,2018-02-18 16:00,TRANSFER,First Class,1,Pacific Asia,Oceania,Australia,Consumer,Apparel,Baby ,1,58.49000168,0.01,59.08000183,43.8122406,-91.24485779
+1074863,18416,2018-02-28 19:29,TRANSFER,First Class,1,Pacific Asia,Eastern Asia,China,Consumer,Apparel,Crafts,1,401.4899902,0.129999995,461.480011,27.50759506,-99.45747376
+1073005,16558,2018-02-01 16:33,TRANSFER,Same Day,0,Pacific Asia,Oceania,Australia,Consumer,Pet Shop,Pet Supplies,1,63.29999924,0.25,84.40000153,41.8952179,-87.73325348
+1074311,17864,2018-02-20 18:06,TRANSFER,Same Day,0,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,CDs ,1,9.93999958,0.119999997,11.28999996,33.98643494,-84.16007996
+1073638,17191,2018-02-10 22:19,TRANSFER,Second Class,2,Pacific Asia,Eastern Asia,Japón,Consumer,Discs Shop,Video Games,1,39.75,0.0,39.75,33.84784699,-118.1253738
+1073757,17310,2018-02-12 16:00,TRANSFER,Second Class,2,Pacific Asia,Southeast Asia,Indonesia,Consumer,Apparel,Women's Clothing,1,161.8699951,0.25,215.8200073,45.37810135,-122.5930786
+1076251,19804,2018-03-21 01:46,TRANSFER,Second Class,2,Pacific Asia,Southeast Asia,Indonesia,Consumer,Discs Shop,Video Games,1,36.97000122,0.07,39.75,32.99586868,-96.72872162
+1073822,17375,2018-02-13 14:47,TRANSFER,Second Class,2,Pacific Asia,Eastern Asia,China,Consumer,Apparel,Women's Clothing,1,203.9499969,0.059999999,215.8200073,40.78577042,-73.97601318
+1073978,17531,2018-02-15 21:26,TRANSFER,Same Day,0,Pacific Asia,South Asia,Pakistán,Corporate,Book Shop,Books ,1,27.35000038,0.119999997,31.07999992,18.23389816,-66.03705597
+1074409,17962,2018-02-22 04:26,TRANSFER,Second Class,2,Pacific Asia,Eastern Asia,Corea del Sur,Corporate,Apparel,Children's Clothing,1,267.8299866,0.25,357.1000061,18.22830963,-66.03705597
+1076347,19900,2018-03-22 11:24,TRANSFER,Second Class,2,Pacific Asia,Southeast Asia,Tailandia,Corporate,Discs Shop,Video Games,1,39.34999847,0.01,39.75,18.21895409,-66.03705597
+1073580,17133,2018-02-10 02:00,TRANSFER,Standard Class,4,Pacific Asia,South Asia,India,Corporate,Discs Shop,Video Games,1,38.15999985,0.039999999,39.75,18.29731369,-66.03704834
+1074544,18097,2018-02-24 03:43,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Technology,Computers,1,1440.0,0.039999999,1500.0,18.26224327,-66.03705597
+1073507,17060,2018-02-09 00:25,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Corporate,Discs Shop,Video Games,1,37.75999832,0.050000001,39.75,18.24854279,-66.03705597
+1075453,19006,2018-03-09 10:11,TRANSFER,Standard Class,4,Pacific Asia,South Asia,Bangladés,Corporate,Discs Shop,Music,1,216.3399963,0.170000002,260.6499939,18.40143013,-65.97364807
+1074487,18040,2018-02-23 07:45,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,China,Corporate,Technology,Computers,1,1395.0,0.07,1500.0,18.24945068,-66.0370636
+1076289,19842,2018-03-21 15:05,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Corporate,Discs Shop,Video Games,1,37.75999832,0.050000001,39.75,18.25056839,-66.03705597
+1074081,17634,2018-02-17 09:31,PAYMENT,Second Class,2,Pacific Asia,South Asia,India,Consumer,Apparel,Baby ,1,47.25999832,0.200000003,59.08000183,18.22016716,-66.03705597
+1075003,18556,2018-03-02 20:32,PAYMENT,Second Class,2,Pacific Asia,South Asia,India,Consumer,Discs Shop,DVDs,1,161.0899963,0.02,164.3800049,18.25259018,-66.0370636
+1076753,20306,2018-03-28 09:38,PAYMENT,Second Class,2,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,Video Games,1,35.77999878,0.100000001,39.75,18.28887367,-66.03705597
+1074707,18260,2018-02-26 12:50,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Malasia,Consumer,Technology,Consumer Electronics,1,245.2899933,0.029999999,252.8800049,18.20723534,-66.0370636
+1077072,20625,2018-04-02 01:24,PAYMENT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Apparel,Women's Clothing,1,213.6600037,0.01,215.8200073,18.21559906,-66.03705597
+1074145,17698,2018-02-18 07:56,PAYMENT,Standard Class,4,Pacific Asia,South Asia,Pakistán,Consumer,Apparel,Baby ,1,55.83000183,0.059999999,59.08000183,18.24164581,-66.03705597
+1074456,18009,2018-02-22 20:54,PAYMENT,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Apparel,Children's Clothing,1,337.4599915,0.059999999,357.1000061,18.23051643,-66.03705597
+1075156,18709,2018-03-05 02:08,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,Japón,Consumer,Outdoors,Garden,1,468.6700134,0.119999997,532.5800171,40.81129837,-73.94896698
+1074743,18296,2018-02-27 01:27,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Apparel,Crafts,1,438.4100037,0.050000001,461.480011,41.75909424,-87.56176758
+1073836,17389,2018-02-13 19:41,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Consumer,Apparel,Women's Clothing,1,189.9199982,0.119999997,215.8200073,40.0032196,-75.20815277
+1076651,20204,2018-03-26 21:54,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,Video Games,1,38.56000137,0.029999999,39.75,33.99850845,-84.2793808
+1076522,20075,2018-03-25 00:42,TRANSFER,Standard Class,4,Pacific Asia,South Asia,Afganistán,Consumer,Discs Shop,Video Games,1,37.56000137,0.059999999,39.75,33.64875412,-117.6374283
+1076499,20052,2018-03-24 16:39,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,Corea del Sur,Consumer,Discs Shop,Video Games,1,34.58000183,0.129999995,39.75,41.68772507,-86.94359589
+1075534,19087,2018-03-10 14:34,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Pet Shop,Pet Supplies,1,82.70999908,0.02,84.40000153,39.74662018,-104.8164368
+1074421,17974,2018-02-22 08:38,TRANSFER,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Apparel,Children's Clothing,1,339.25,0.050000001,357.1000061,36.83275986,-121.5656433
+1077058,20611,2018-04-01 20:29,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Apparel,Women's Clothing,1,176.9700012,0.180000007,215.8200073,30.35342217,-81.51309204
+1074036,17589,2018-02-16 17:45,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Book Shop,Books ,1,29.37000084,0.059999999,31.07999992,28.55625916,-81.27587128
+1073598,17151,2018-02-10 08:18,TRANSFER,Standard Class,4,Pacific Asia,South Asia,Pakistán,Consumer,Discs Shop,Video Games,1,38.15999985,0.039999999,39.75,36.78103638,-76.11266327
+1073503,17056,2018-02-08 23:01,TRANSFER,Standard Class,4,Pacific Asia,South Asia,Sri Lanka,Consumer,Discs Shop,Video Games,1,35.77999878,0.100000001,39.75,38.77690125,-104.8097305
+1074166,17719,2018-02-18 15:18,CASH,First Class,1,Pacific Asia,Oceania,Australia,Home Office,Apparel,Baby ,1,57.31000137,0.029999999,59.08000183,18.29352188,-66.03705597
+1075552,19105,2018-03-10 20:52,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Home Office,Pet Shop,Pet Supplies,1,82.70999908,0.02,84.40000153,18.26646042,-66.0370636
+1076646,20199,2018-03-26 20:09,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Home Office,Discs Shop,Video Games,1,36.16999817,0.090000004,39.75,18.21338844,-66.0370636
+1073481,17034,2018-02-08 15:19,CASH,Standard Class,4,Pacific Asia,Southeast Asia,Tailandia,Home Office,Discs Shop,Video Games,1,33.38999939,0.159999996,39.75,18.37199974,-66.09887695
+1074190,17743,2018-02-18 23:42,DEBIT,First Class,1,Pacific Asia,Oceania,Australia,Home Office,Apparel,Baby ,1,48.45000076,0.180000007,59.08000183,18.25778198,-66.03704834
+1072983,16536,2018-02-01 08:50,DEBIT,Same Day,0,Pacific Asia,South Asia,India,Home Office,Pet Shop,Pet Supplies,1,81.87000275,0.029999999,84.40000153,18.23775864,-66.03705597
+1076996,20549,2018-03-31 22:46,DEBIT,Second Class,2,Pacific Asia,South Asia,Pakistán,Home Office,Apparel,Women's Clothing,1,205.0299988,0.050000001,215.8200073,18.2566185,-66.0370636
+1075248,18801,2018-03-06 10:22,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Home Office,Health and Beauty ,Health and Beauty,1,263.7399902,0.100000001,293.0400085,18.28056526,-66.03704834
+1074055,17608,2018-02-17 00:24,DEBIT,Standard Class,4,Pacific Asia,Oceania,Australia,Home Office,Book Shop,Books ,1,29.53000069,0.050000001,31.07999992,18.25328064,-66.0370636
+1073739,17292,2018-02-12 09:42,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Home Office,Apparel,Women's Clothing,1,161.8699951,0.25,215.8200073,18.27865601,-66.03705597
+1076988,20541,2018-03-31 19:58,PAYMENT,First Class,1,Pacific Asia,Southeast Asia,Vietnam,Home Office,Apparel,Women's Clothing,1,181.2899933,0.159999996,215.8200073,18.24621201,-66.03705597
+1073849,17402,2018-02-14 00:14,PAYMENT,First Class,1,Pacific Asia,Southeast Asia,Indonesia,Home Office,Apparel,Women's Clothing,1,176.9700012,0.180000007,215.8200073,18.20464516,-66.03704834
+1076757,20310,2018-03-28 11:02,PAYMENT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Discs Shop,Video Games,1,37.75999832,0.050000001,39.75,18.24598503,-66.0370636
+1074293,17846,2018-02-20 11:47,PAYMENT,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Discs Shop,CDs ,1,9.93999958,0.119999997,11.28999996,18.25060654,-66.03705597
+1076641,20194,2018-03-26 18:24,PAYMENT,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Discs Shop,Video Games,1,33.38999939,0.159999996,39.75,18.22695541,-66.03704834
+1075471,19024,2018-03-09 16:30,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Discs Shop,Music,1,216.3399963,0.170000002,260.6499939,18.27450371,-66.03705597
+1076492,20045,2018-03-24 14:12,TRANSFER,First Class,1,Pacific Asia,South Asia,India,Consumer,Discs Shop,Video Games,1,39.75,0.0,39.75,18.24071503,-66.03704834
+1073750,17303,2018-02-12 13:33,TRANSFER,First Class,1,Pacific Asia,Eastern Asia,Corea del Sur,Consumer,Apparel,Women's Clothing,1,203.9499969,0.059999999,215.8200073,18.21692848,-66.0370636
+1076621,20174,2018-03-26 11:23,TRANSFER,Second Class,2,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,Video Games,1,32.59999847,0.180000007,39.75,18.28388596,-66.03705597
+1075113,18666,2018-03-04 11:04,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,China,Consumer,Outdoors,Garden,1,399.4400024,0.25,532.5800171,18.29260635,-66.03705597
+1074644,18197,2018-02-25 14:46,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Technology,Consumer Electronics,1,214.9499969,0.150000006,252.8800049,18.25605011,-66.03704834
+1077087,20640,2018-04-02 06:39,TRANSFER,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Apparel,Women's Clothing,1,207.1900024,0.039999999,215.8200073,18.23427391,-66.0370636
+1076808,20361,2018-03-29 04:54,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,Video Games,1,36.16999817,0.090000004,39.75,18.20012093,-66.03705597
+1076717,20270,2018-03-27 21:01,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,Video Games,1,35.77999878,0.100000001,39.75,18.23091888,-66.0370636
+1075475,19028,2018-03-09 17:54,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Discs Shop,Music,1,229.3699951,0.119999997,260.6499939,18.29302597,-66.03705597
+1076656,20209,2018-03-26 23:39,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,Video Games,1,31.79999924,0.200000003,39.75,18.21455002,-66.03705597
+1077192,20745,2018-04-03 19:26,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Apparel,Women's Clothing,1,200.7100067,0.07,215.8200073,18.22604752,-66.0370636
+1074361,17914,2018-02-21 11:37,TRANSFER,Standard Class,4,Pacific Asia,South Asia,India,Consumer,Apparel,Children's Clothing,1,310.6799927,0.129999995,357.1000061,18.2800293,-66.03705597
+1075306,18859,2018-03-07 06:41,DEBIT,Standard Class,4,Pacific Asia,South Asia,India,Home Office,Health and Beauty ,Health and Beauty,1,278.3900146,0.050000001,293.0400085,31.851717,-106.4588165
+1073792,17345,2018-02-13 04:16,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Home Office,Apparel,Women's Clothing,1,215.8200073,0.0,215.8200073,26.16252518,-97.98887634
+1075114,18667,2018-03-04 11:25,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Home Office,Outdoors,Garden,1,426.0599976,0.200000003,532.5800171,40.84042358,-73.87844849
+1076318,19871,2018-03-22 01:14,DEBIT,Standard Class,4,Pacific Asia,Eastern Asia,China,Home Office,Discs Shop,Video Games,1,33.79000092,0.150000006,39.75,41.7155838,-87.64321137
+1073640,17193,2018-02-10 23:01,DEBIT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Home Office,Discs Shop,Video Games,1,31.79999924,0.200000003,39.75,32.8139267,-96.95181274
+1074155,17708,2018-02-18 11:26,PAYMENT,Same Day,0,Pacific Asia,Oceania,Australia,Home Office,Apparel,Baby ,1,49.04000092,0.170000002,59.08000183,34.26791382,-118.6712112
+1076834,20387,2018-03-29 14:01,PAYMENT,Second Class,2,Pacific Asia,Southeast Asia,Filipinas,Home Office,Apparel,Women's Clothing,1,205.0299988,0.050000001,215.8200073,32.85623932,-116.975441
+1074462,18015,2018-02-22 23:00,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Home Office,Apparel,Children's Clothing,1,357.1000061,0.0,357.1000061,37.05174255,-76.40163422
+1076835,20388,2018-03-29 14:22,PAYMENT,Standard Class,4,Pacific Asia,South Asia,India,Home Office,Apparel,Women's Clothing,1,207.1900024,0.039999999,215.8200073,42.32353973,-83.17635346
+1072999,16552,2018-02-01 14:27,PAYMENT,Standard Class,4,Pacific Asia,Oceania,Australia,Home Office,Pet Shop,Pet Supplies,1,80.18000031,0.050000001,84.40000153,42.03330612,-88.29245758
+1075699,19252,2018-03-13 00:22,PAYMENT,Standard Class,4,Pacific Asia,Oceania,Australia,Home Office,Pet Shop,Pet Supplies,1,63.29999924,0.25,84.40000153,42.49619293,-88.99088287
+1073736,17289,2018-02-12 08:39,PAYMENT,Standard Class,4,Pacific Asia,Eastern Asia,China,Home Office,Apparel,Women's Clothing,1,211.5,0.02,215.8200073,40.84625626,-73.84725189
+1075105,18658,2018-03-04 08:16,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Home Office,Outdoors,Garden,1,495.2999878,0.07,532.5800171,42.01158905,-88.2883606
+1074321,17874,2018-02-20 21:36,PAYMENT,Standard Class,4,Pacific Asia,South Asia,Pakistán,Home Office,Discs Shop,CDs ,1,11.28999996,0.0,11.28999996,35.80388641,-77.47067261
+1075365,18918,2018-03-08 03:21,PAYMENT,Standard Class,4,Pacific Asia,Eastern Asia,China,Home Office,Discs Shop,Music,1,221.5500031,0.150000006,260.6499939,25.92886925,-80.16287231
+1074232,17785,2018-02-19 14:25,PAYMENT,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Home Office,Discs Shop,CDs ,1,8.470000267,0.25,11.28999996,40.1901207,-105.1010666
+1073844,17397,2018-02-13 22:29,TRANSFER,Second Class,2,Pacific Asia,South Asia,India,Home Office,Apparel,Women's Clothing,1,211.5,0.02,215.8200073,39.92808151,-82.98953247
+1073920,17473,2018-02-15 01:07,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,Japón,Home Office,Apparel,Women's Clothing,1,172.6600037,0.200000003,215.8200073,33.81931305,-84.17552948
+1073548,17101,2018-02-09 14:47,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Vietnam,Home Office,Discs Shop,Video Games,1,39.75,0.0,39.75,34.03247452,-118.3267975
+1072979,16532,2018-02-01 07:26,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Singapur,Home Office,Pet Shop,Pet Supplies,1,78.48999786,0.07,84.40000153,40.66978836,-73.93567658
+1076875,20428,2018-03-30 04:23,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Filipinas,Home Office,Apparel,Women's Clothing,1,215.8200073,0.0,215.8200073,40.00374222,-105.2868195
+1074060,17613,2018-02-17 02:09,TRANSFER,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Home Office,Book Shop,Books ,1,31.07999992,0.0,31.07999992,42.34777069,-88.2697525
+1076682,20235,2018-03-27 08:46,TRANSFER,Standard Class,4,Pacific Asia,Eastern Asia,China,Home Office,Discs Shop,Video Games,1,36.16999817,0.090000004,39.75,26.21649933,-97.59871674
+1076709,20262,2018-03-27 18:13,TRANSFER,Standard Class,4,Pacific Asia,Oceania,Australia,Home Office,Discs Shop,Video Games,1,29.80999947,0.25,39.75,47.58953095,-122.3880615
+1073992,17545,2018-02-16 02:20,TRANSFER,Standard Class,4,Pacific Asia,South Asia,Pakistán,Home Office,Book Shop,Books ,1,25.79999924,0.170000002,31.07999992,28.63298988,-81.45418549
+1074960,18513,2018-03-02 05:28,CASH,Second Class,2,Pacific Asia,South Asia,India,Consumer,Apparel,Crafts,1,443.019989,0.039999999,461.480011,18.20392036,-66.03705597
+1075428,18981,2018-03-09 01:26,CASH,Second Class,2,Pacific Asia,Southeast Asia,Myanmar (Birmania),Consumer,Discs Shop,Music,1,252.8300018,0.029999999,260.6499939,18.25423241,-66.0370636
+1076632,20185,2018-03-26 15:15,CASH,Second Class,2,Pacific Asia,Southeast Asia,Filipinas,Consumer,Discs Shop,Video Games,1,38.15999985,0.039999999,39.75,18.20666313,-66.03704834
+1076283,19836,2018-03-21 12:58,CASH,Second Class,2,Pacific Asia,Southeast Asia,Indonesia,Consumer,Discs Shop,Video Games,1,34.58000183,0.129999995,39.75,18.28874779,-66.03705597
+1074564,18117,2018-02-24 10:44,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Technology,Computers,1,1470.0,0.02,1500.0,18.22766495,-66.0370636
+1074588,18141,2018-02-24 19:08,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Technology,Consumer Electronics,1,209.8899994,0.170000002,252.8800049,18.215662,-66.03704834
+1075510,19063,2018-03-10 06:09,CASH,Standard Class,4,Pacific Asia,South Asia,Pakistán,Consumer,Pet Shop,Pet Supplies,1,76.80000305,0.090000004,84.40000153,18.23884392,-66.03705597
+1076845,20398,2018-03-29 17:52,CASH,Standard Class,4,Pacific Asia,Southeast Asia,Indonesia,Consumer,Apparel,Women's Clothing,1,183.4499969,0.150000006,215.8200073,18.23911476,-66.03705597
+1073519,17072,2018-02-09 04:37,CASH,Standard Class,4,Pacific Asia,Oceania,Australia,Consumer,Discs Shop,Video Games,1,34.58000183,0.129999995,39.75,18.26740265,-66.03705597
+1076900,20453,2018-03-30 13:08,DEBIT,First Class,1,Pacific Asia,Southeast Asia,Filipinas,Consumer,Apparel,Women's Clothing,1,187.7599945,0.129999995,215.8200073,18.29574776,-66.0370636
+1076711,20264,2018-03-27 18:55,DEBIT,First Class,1,Pacific Asia,Eastern Asia,Corea del Sur,Consumer,Discs Shop,Video Games,1,32.59999847,0.180000007,39.75,18.44484711,-66.38641357
+1076539,20092,2018-03-25 06:40,DEBIT,Same Day,0,Pacific Asia,South Asia,India,Consumer,Discs Shop,Video Games,1,36.97000122,0.07,39.75,18.21053696,-66.03704834
+1074341,17894,2018-02-21 04:36,PAYMENT,Second Class,2,Pacific Asia,Oceania,Australia,Home Office,Technology,Cameras ,1,433.9599915,0.039999999,452.0400085,18.20105743,-66.03704834
+1075493,19046,2018-03-10 00:12,PAYMENT,Second Class,2,Pacific Asia,South Asia,India,Home Office,Pet Shop,Pet Supplies,1,78.48999786,0.07,84.40000153,18.21409988,-66.03704834
